@@ -1,0 +1,75 @@
+name: Compilar Windows x64 - POC 004
+
+on:
+  push:
+    branches: [poc004-charizard-hd]
+    paths:
+      - 'game/**'
+      - 'src/**'
+      - 'libultraship/**'
+      - 'hippodrome-utils/**'
+      - 'CMakeLists.txt'
+      - 'cmake/**'
+      - 'tools/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  LLVM_MINGW: llvm-mingw-20261006-ucrt-ubuntu-22.04-x86_64
+  SDL3_VERSION: 3.4.18
+  APPIMAGETOOL_VERSION: 1.9.1
+  # release.yml passes the release version; every job turns it into $VERSION (a leading "v" dropped; the project version
+  # if empty), gives it
+  # to CMake (-DPORT_VERSION: Windows file version) and to the packaging (AppImage, Info.plist)
+  INPUT_VERSION: ${{ inputs.version }}
+
+
+jobs:
+  windows:
+    # Cross-compiled with llvm-mingw (clang + lld + libc++), the setup the Windows version is tested with
+    # (cmake/toolchain-mingw-clang.cmake); dependencies from vcpkg's static mingw triplets. x64 and arm64.
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        include:
+          - arch: x64
+            triple: x86_64-w64-mingw32
+            vcpkg: x64-mingw-static
+    env:
+      MINGW_TRIPLE: ${{ matrix.triple }}
+    steps:
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ninja-build pkg-config autoconf automake libtool zip unzip
+          curl -sSLf -o llvm-mingw.tar.xz \
+            "https://github.com/mstorsjo/llvm-mingw/releases/download/20261006/${LLVM_MINGW}.tar.xz"
+          tar xf llvm-mingw.tar.xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/$LLVM_MINGW/bin" >> "$GITHUB_PATH"
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Dependencies (vcpkg)
+        run: |
+          "$VCPKG_INSTALLATION_ROOT/vcpkg" install "sdl3[core,vulkan]" glew libzip nlohmann-json tinyxml2 spdlog zlib bzip2 glslang \
+            --triplet ${{ matrix.vcpkg }} --host-triplet x64-linux
+      - name: Build
+        run: |
+          VERSION=${INPUT_VERSION#v}; VERSION=${VERSION:-$(grep -oE 'project\([A-Za-z]+ VERSION [0-9.]+' CMakeLists.txt | grep -oE '[0-9.]+$')}
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo \
+            -DCMAKE_TOOLCHAIN_FILE="$VCPKG_INSTALLATION_ROOT/scripts/buildsystems/vcpkg.cmake" \
+            -DVCPKG_TARGET_TRIPLET=${{ matrix.vcpkg }} \
+            -DVCPKG_CHAINLOAD_TOOLCHAIN_FILE="$PWD/cmake/toolchain-mingw-clang.cmake" -DPORT_VERSION="$VERSION"
+          cmake --build build
+      - name: Audit build paths
+        run: python3 -I tools/check_build_paths.py build/stadion.exe
+      - name: Strip
+        # no debug info and no symbol table in the shipped exe (a symbol table after the last section reads as an
+        # appended blob, which antivirus heuristics count against the file)
+        run: llvm-strip --strip-all build/stadion.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stadion-windows-${{ matrix.arch }}
+          path: build/stadion.exe
