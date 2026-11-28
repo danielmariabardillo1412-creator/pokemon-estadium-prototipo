@@ -137,6 +137,8 @@ void* Port_DescAt(void* base, int idx, size_t hostStride);
 void Port_GfxFlushCache(void);
 // A RAM range was freed: forget render targets that lived in it (libultraship fork, interpreter.cpp).
 void Port_GfxForgetRenderTargets(const void* start, size_t size);
+// POC004: opt-in diagnostic for the external model envelope; never replaces a game asset.
+void Port_ProbeExternalModel(int32_t species_id);
 // Frame interpolation (src/port/interp.cpp): a new frame's display-list buffer, the scene-graph node being drawn.
 void Port_InterpBeginFrame(const void* dlStart);
 void Port_InterpNode(const void* node);

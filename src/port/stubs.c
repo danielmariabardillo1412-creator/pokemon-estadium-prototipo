@@ -186,3 +186,56 @@ void bzero(void* p, int n) {
 }
 #endif
 
+
+// POC004: read-only N64M envelope probe. The experimental converter writes
+// little-endian uint32 header fields and pairs of uint64 command words.
+// This is not a validation of command semantics, vertex remapping or animation.
+static uint32_t external_model_le32(const unsigned char* p) {
+    return (uint32_t)p[0] | ((uint32_t)p[1] << 8) |
+           ((uint32_t)p[2] << 16) | ((uint32_t)p[3] << 24);
+}
+
+void Port_ProbeExternalModel(int32_t species_id) {
+    const char* enabled = getenv("PORT_EXTERNAL_MODELS");
+    char path[128];
+    unsigned char header[28];
+    FILE* f;
+    uint32_t version, vtx_size, tris_size, dl_size, n_verts, n_tris;
+    uint64_t expected_size;
+    long actual_size;
+    if (enabled == NULL || strcmp(enabled, "1") != 0 || species_id != 6) return;
+
+    snprintf(path, sizeof(path), "mods/pokemon/%03d/model.bin", (int)species_id);
+    f = fopen(path, "rb");
+    if (f == NULL) {
+        fprintf(stderr, "[poc004] external model not found: %s; original retained\n", path);
+        return;
+    }
+    if (fread(header, 1, sizeof(header), f) != sizeof(header) ||
+        memcmp(header, "N64M", 4) != 0) goto invalid;
+
+    version = external_model_le32(header + 4);
+    vtx_size = external_model_le32(header + 8);
+    tris_size = external_model_le32(header + 12);
+    dl_size = external_model_le32(header + 16);
+    n_verts = external_model_le32(header + 20);
+    n_tris = external_model_le32(header + 24);
+    expected_size = UINT64_C(28) + vtx_size + tris_size + dl_size;
+
+    if (version != 1 || !n_verts || !n_tris || !dl_size ||
+        (uint64_t)n_verts * 16 != vtx_size ||
+        (uint64_t)n_tris * 6 != tris_size ||
+        dl_size % 16 != 0 ||
+        expected_size > UINT64_C(16777216)) goto invalid;
+    if (fseek(f, 0, SEEK_END) != 0) goto invalid;
+    actual_size = ftell(f);
+    if (actual_size < 0 || (uint64_t)actual_size != expected_size) goto invalid;
+
+    fclose(f);
+    fprintf(stderr, "[poc004] N64M envelope OK: species=%d vertices=%u triangles=%u command_bytes=%u; original retained, geometry NOT validated\n",
+            (int)species_id, (unsigned)n_verts, (unsigned)n_tris, (unsigned)dl_size);
+    return;
+invalid:
+    fclose(f);
+    fprintf(stderr, "[poc004] invalid N64M envelope: %s; original retained\n", path);
+}

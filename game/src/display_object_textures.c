@@ -647,6 +647,11 @@ unk_D_86002F30* Model_LoadForPokemon(BattleMon* arg0) {
     unk_D_86002F30* sp24 = NULL;
     MainPoolState* sp20;
 
+    /* POC004: probe only. Keep the original model and animation bank. */
+    if (arg0->species.id == 6) {
+        Port_ProbeExternalModel(6);
+    }
+
     sp2C = BinArchive_GetFile(D_800ABE10.unk_A04.unk_00, arg0->species.id - 1);
     if (sp2C != NULL) {
         sp20 = MainPool_AllocState(main_pool_get_available(), 0);
