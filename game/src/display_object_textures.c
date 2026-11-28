@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "src/geo_layout.h"
+#include "src/geo_node.h"
 #include "src/dma.h"
 #include "src/memmap.h"
 #include "src/memory.h"
@@ -641,6 +642,45 @@ unk_D_86002F30* Model_LoadByArchiveIndex(s32 arg0) {
     return sp24;
 }
 
+/* POC004: original model bank retained; attach only an opt-in synthetic marker.
+ * Use native GBI macros and graph constructors, not guessed binary encodings.
+ * Allocations belong to the same arena as the original bank. */
+static Vtx sPoc004MarkerVertices[] = {
+    {{{-60, 120, 0}, 0, {0, 0}, {255, 0, 255, 255}}},
+    {{{60, 120, 0}, 0, {0, 0}, {255, 0, 255, 255}}},
+    {{{0, 220, 0}, 0, {0, 0}, {255, 255, 0, 255}}},
+};
+
+static void Poc004_AttachMarker(MainPoolState* pool, ModelAnimationBank* bank) {
+    const char* enabled = getenv("PORT_POC004_MARKER");
+    Gfx* dl;
+    unk_func_80011B94* part;
+    if (enabled == NULL || enabled[0] != '1' || enabled[1] != '\0') return;
+    if (pool == NULL || bank == NULL || bank->modelCount == 0 ||
+        bank->nodes == NULL || bank->nodes[0] == NULL) return;
+
+    dl = MainPool_AllocAligned(pool, 8 * sizeof(Gfx), 8);
+    if (dl == NULL) return;
+    part = GeoNode_CreateDisplayList(pool, NULL, 0, dl);
+    if (part == NULL) return;
+
+    gDPPipeSync(&dl[0]);
+    gSPClearGeometryMode(&dl[1], G_LIGHTING | G_CULL_BOTH);
+    gSPTexture(&dl[2], 0, 0, 0, G_TX_RENDERTILE, G_OFF);
+    gDPSetCombineMode(&dl[3], G_CC_SHADE, G_CC_SHADE);
+    gSPVertex(&dl[4], sPoc004MarkerVertices, 3, 0);
+    gSP1Triangle(&dl[5], 0, 1, 2, 0);
+    gDPPipeSync(&dl[6]);
+    gSPEndDisplayList(&dl[7]);
+
+    GraphNode_AppendChild((GraphNode*)bank->nodes[0], (GraphNode*)part);
+    fprintf(stderr, "[poc004] marker attached: Gfx=%u Vtx=%u VTX=%llx TRI=%llx END=%llx; original bank retained\n",
+            (unsigned)sizeof(Gfx), (unsigned)sizeof(Vtx),
+            (unsigned long long)dl[4].words.w0,
+            (unsigned long long)dl[5].words.w0,
+            (unsigned long long)dl[7].words.w0);
+}
+
 unk_D_86002F30* Model_LoadForPokemon(BattleMon* arg0) {
     Fragment* sp2C;
     arg1_func_80010CA8 sp28;
@@ -657,6 +697,7 @@ unk_D_86002F30* Model_LoadForPokemon(BattleMon* arg0) {
         sp20 = MainPool_AllocState(main_pool_get_available(), 0);
         Model_ComputeNicknameColorVariant(&sp28, arg0);
         sp24 = Fragment_ProcessGeoLayout(sp20, sp2C, sp28);
+        if (arg0->species.id == 6) Poc004_AttachMarker(sp20, sp24);
         MainPool_FinalizeAllocation(sp20);
     }
     return sp24;
