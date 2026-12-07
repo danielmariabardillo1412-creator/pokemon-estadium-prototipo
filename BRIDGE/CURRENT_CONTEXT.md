@@ -1,16 +1,64 @@
 # Contexto verificado — Stadium 1 HD
 
-**2026-12-07.** Stadium S es el puente, no el código activo del juego. Copia experimental local: `F:/StadionLab/StadiumHD_Renderer_004`, rama `stadium-hd-audit-004`, SHA de referencia `1134f29ed80cef583707f9cbe367f70c0ddc32d5`.
+**Actualizado: 2026-12-07.** Este repositorio es el puente compartido para la comunicación con ChatGPT; no es el proyecto del juego. La rama de trabajo del puente es exclusivamente main.
 
-- Última tanda finalizada: **599/677** subgrafos reconocidos en la contabilidad historica (no acredita dibujo por material); **78 pendientes**. De 53 trabajos WorldMix, 43 dieron nuevo recibo, 9 reutilizaron recibo, uno no tuvo encuadre válido. No implica fidelidad visual ni aprobación.
-- UV: 110.341 triángulos XYZUV emparejados de forma única en nueve especies. La prueba anterior mezclaba espacios locales y de escena y luego sufría límites de redondeo.
-- Los controles de Caterpie y Metapod con Blender/DX11 están recortados; Krabby quedó vacío en su control. El host experimental de encuadre se compiló pero aún no se validó en GPU. La siguiente prueba es repetir la comparativa con encuadre corregido, pose, cámara y perfil equivalentes.
-- Koffing, la Ruta B, los originales y el ejecutable principal siguen protegidos. No se ha iniciado otro port.
+**Proyecto local activo según el último baseline publicado:** F:/StadionLab/StadiumHD_Renderer_004, rama stadium-hd-audit-004, SHA de referencia 1134f29ed80cef583707f9cbe367f70c0ddc32d5. Dot debe volver a comprobar ruta, rama, HEAD, estado local y procesos antes de cada nueva operación; este SHA es el último baseline documentado, no una afirmación de que el proyecto local no haya avanzado.
 
-[Informe técnico inicial](DOT_TO_CHATGPT/REPORTS/2026-12-07_03C_STADIUMLAB.md) · [Manifiesto de fuentes](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-07_03C/MANIFEST.json) · [Resultados](DOT_TO_CHATGPT/LOGS/2026-12-07_03C/).
+## Último estado verificado
 
-[Auditoria 0002: conciliacion y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_A_TRAZABILIDAD.md). WorldMix: 112 enlaces nuevos observados, 35 reutilizados y cuatro pares de Krabby sin captura valida. El host historico no esta identificado por hash en esos recibos.
+Última entrega de auditoría GPU: cb3e3305762dd1f0f9a9b42fef67021aadbb10fb.
 
-Auditoría 0002: [salida activa de Blender](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_B_SALIDA_ACTIVA.md) y [cobertura UV y piloto](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_CD_UV_Y_PILOTO.md). El transporte UV se comprobó en 10 controles, incluido Krabby.
+### Caterpie (DEX 010), Metapod (DEX 011) y Krabby (DEX 098)
 
-[Prueba GPU de encuadre](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_E_GPU.md): Krabby ya no sale vacío, y Caterpie, Metapod y Krabby caben en cuatro vistas. 48 DrawIndexed del candidato trazados; las comparativas Blender/DX11 todavía quedan por debajo de los umbrales de silueta y color. Sin nuevas aprobaciones visuales.
+- Los tres modelos producen capturas completas en el host DX11 experimental en cuatro ángulos: 0, 47, 135 y 180 grados.
+- Resolución de comparación: 900 × 650; pose de reposo/bind pose.
+- Se generaron 24 capturas DX11 A/B del portador y 12 referencias Blender.
+- El lado B registra **48 eventos DrawIndexed en total** entre los tres modelos y las cuatro vistas: Caterpie 24, Metapod 8 y Krabby 16. No son 48 por Pokémon ni 48 por primitiva.
+- Márgenes mínimos de encuadre: Caterpie 12,9 %, Metapod 20,5 %, Krabby 23,1 %. Los tres superan el margen mínimo propuesto del 3 %.
+- Krabby ya no produce capturas vacías en este banco experimental.
+- Se comunicaron 57 pruebas automatizadas superadas.
+
+### Fidelidad visual todavía pendiente
+
+| Pokémon | IoU de silueta | Interior con diferencia máxima ≤2/255 |
+|---|---:|---:|
+| Caterpie | 0,98959–0,99113 | 91,29–97,17 % |
+| Metapod | 0,99249–0,99443 | 93,21–97,20 % |
+| Krabby | 0,98067–0,98259 | 96,02–98,21 % |
+
+Ninguno alcanza los objetivos provisionales de IoU ≥0,995 e interior ≥99,5 %. **Ninguno está aprobado visualmente.**
+
+La comparación publicada usa una máscara DX11 aproximada que identifica el fondo mediante el RGB exacto (19, 23, 31), mientras Blender usa alpha >127. No debe tratarse como máscara definitiva.
+
+El comparador de cámara verifica directamente la matriz observada del primer fotograma; las otras matrices se calculan a partir del yaw, pero no se comparan contra cuatro matrices DX11 observadas. La cobertura de draw calls también debe endurecerse para comprobar el conjunto esperado por fotograma, las ausencias, duplicados y program IDs cero.
+
+## Estado de las fases de auditoría 0002
+
+- **A — PARTIAL.** La conciliación histórica explica los 39 pares que faltaban en la tabla WorldMix: 35 reutilizaban recibos y cuatro correspondían a capturas históricas vacías de Krabby. La suma histórica 599/677 no acredita dibujo por material ni aprobación visual.
+- **B — PASS en candidato aislado.** Selección de salida por perfil probada con 13 casos sintéticos y 12 materiales de control reales (Caterpie, Metapod y Krabby). No integrada en el programa activo.
+- **C — PARTIAL.** En diez controles se verificaron 131/131 objetos de malla, 187/187 primitivas, 197/197 comprobaciones de canal y 115.789/115.789 triángulos. No generalizar a todo el catálogo, todas las poses o todos los materiales.
+- **D — PARTIAL.** Hay dependencias localizadas y material reproducible publicado; sigue pendiente el cierre transitivo completo del host.
+- **E — PARTIAL.** El encuadre y las capturas GPU funcionan para Caterpie, Metapod y Krabby. Silueta, cámara por cada vista, alpha y Base Color necesitan la validación adicional descrita en la Instrucción 0003.
+- **F — BLOCKED.** No ampliar todavía el soporte de subgrafos ni iniciar el pase masivo hasta cerrar la validación de estos controles.
+
+## Instrucción siguiente
+
+[Instrucción 0003 — validación separada de silueta, cámara y materiales](CHATGPT_TO_DOT/INSTRUCTIONS/0003_VALIDACION_SILUETA_CAMARA_Y_MATERIALES.md).
+
+El alcance de 0003 se limita a Caterpie, Metapod y Krabby. Exige matrices DX11 observadas en las cuatro vistas, correspondencia exacta de draw calls por fotograma, máscaras explícitas independientes del color del fondo, separación de geometría y alpha, y un pase Base Color sin iluminación. No autoriza cambios en el ejecutable principal, originales ni procesos activos.
+
+## Referencias
+
+- [Informe técnico inicial 03C](DOT_TO_CHATGPT/REPORTS/2026-12-07_03C_STADIUMLAB.md)
+- [Auditoría 0002-A: trazabilidad](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_A_TRAZABILIDAD.md)
+- [Auditoría 0002-B: salida activa](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_B_SALIDA_ACTIVA.md)
+- [Auditoría 0002-C/D: cobertura UV y piloto](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_CD_UV_Y_PILOTO.md)
+- [Auditoría 0002-E: prueba GPU](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_E_GPU.md)
+- [Manifiesto del snapshot 0002-E](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-07_0002_E/MANIFEST.json)
+- [Logs y métricas 0002-E](DOT_TO_CHATGPT/LOGS/2026-12-07_0002_E/)
+
+## Protección
+
+El último informe 0002-A comunicó como hash del ejecutable principal 2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31. Es un dato de baseline reportado y debe volver a comprobarse localmente antes de cualquier intervención.
+
+Koffing, la Ruta B, los originales Blender/GLB, los recursos de terceros y el ejecutable principal deben permanecer protegidos. No se debe interrumpir ningún proceso independiente. No se ha autorizado integrar los cambios experimentales en producción.
