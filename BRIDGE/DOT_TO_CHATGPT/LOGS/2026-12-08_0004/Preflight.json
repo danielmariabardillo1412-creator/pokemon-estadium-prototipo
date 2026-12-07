@@ -1,0 +1,19 @@
+{
+  "project": "F:/StadionLab/StadiumHD_Renderer_004",
+  "branch": "stadium-hd-audit-004",
+  "commit": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "git_status": [
+    "?? hd004/Audit004_CommonLighting/USUM/SmokeDx11/NativeDraw/ShaderBridge/"
+  ],
+  "active_executable_before": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "active_executable_after": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "gpu": "NVIDIA GeForce GTX 1660 Ti, 596.36",
+  "free_ram_preflight_KiB": 2306888,
+  "vram_preflight_free_MiB": 4001,
+  "initial_gpu_percent": 14,
+  "preflight_process_names": [
+    "opencode",
+    "opencode-cli"
+  ],
+  "phase_storage": "F:/Stadium03C-0004; redirected only new 0004 artifacts after C: ran out of capacity"
+}

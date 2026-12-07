@@ -1,0 +1,260 @@
+{
+  "010": [
+    {
+      "material": "Body00",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    },
+    {
+      "material": "Body01",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    },
+    {
+      "material": "Body02",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    },
+    {
+      "material": "BodySpc",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    },
+    {
+      "material": "BodyVco00",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    },
+    {
+      "material": "BodyVco01",
+      "slot": 0,
+      "source_texture_sha256": "87a02a273c4e01f2a1efa65518164f6e80f4628078a1dbaa52d0d514596d50c3",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "SRGB_ENCODED_AFTER"
+    }
+  ],
+  "011": [
+    {
+      "material": "BodySpc",
+      "slot": 0,
+      "source_texture_sha256": "af465aeeff011be3568a1cc4bfc71304f1a7f7aa5399960faa8077a829309e11",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "Eye",
+      "slot": 0,
+      "source_texture_sha256": "6949f32004db48286ed870db19dd1e70570539264559f65a988b2e3b3c1947e8",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    }
+  ],
+  "098": [
+    {
+      "material": "Body00",
+      "slot": 0,
+      "source_texture_sha256": "eaa6addcc90d18f255171a81296ae27f08b21ceea4e503b189ee6ebb25b7f7f7",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "Body01",
+      "slot": 0,
+      "source_texture_sha256": "eaa6addcc90d18f255171a81296ae27f08b21ceea4e503b189ee6ebb25b7f7f7",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "CLAMP",
+        "wrap_v": "CLAMP",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "EyeL",
+      "slot": 0,
+      "source_texture_sha256": "7f9bf54f6ca3f86653af8a2520670355c686575ccb4260451959d7c47ae55a79",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "EyeL",
+      "slot": 1,
+      "source_texture_sha256": "09dc1f17aba9ded69e595e3d5b0d918c893b64377274108c17f6f3c9f21ebedb",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "EyeR",
+      "slot": 0,
+      "source_texture_sha256": "7f9bf54f6ca3f86653af8a2520670355c686575ccb4260451959d7c47ae55a79",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    },
+    {
+      "material": "EyeR",
+      "slot": 1,
+      "source_texture_sha256": "09dc1f17aba9ded69e595e3d5b0d918c893b64377274108c17f6f3c9f21ebedb",
+      "source_metadata": {
+        "encoding": "SRGB",
+        "filter_domain": "UNKNOWN",
+        "decode_stage": "UNKNOWN",
+        "min_mag": "LINEAR",
+        "wrap_u": "REPEAT",
+        "wrap_v": "REPEAT",
+        "lod": "MIP_0",
+        "alpha": "UNKNOWN",
+        "evidence": "authoring sidecar labels and observed single-mip audit view; domain and alpha mode not certified"
+      },
+      "automatic_profile": "BLOCKED",
+      "audit_override": "UNKNOWN"
+    }
+  ]
+}

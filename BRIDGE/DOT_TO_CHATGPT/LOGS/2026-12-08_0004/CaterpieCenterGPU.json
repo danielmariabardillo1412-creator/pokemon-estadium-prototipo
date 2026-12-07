@@ -1,0 +1,44 @@
+[
+  {
+    "pass_type": "normal",
+    "program": null,
+    "depth": 0.9951724410057068,
+    "rgba": [
+      141,
+      198,
+      105,
+      255
+    ],
+    "sha256": "af9e07c5aade4d98475d262b7e8639bd04cbf72145acf1b0312966b77f45f54a",
+    "host": "f984418c304e7cdc0d7c20ae0b57f40520a2f7e9d04dfa4beea2125469e866c2",
+    "dll": "9a6f61fc7551735a579d36518a964fb3116340cdff67e88fd5f8a181e34ffa85"
+  },
+  {
+    "pass_type": "rival-03",
+    "program": 3,
+    "depth": 0.9951724410057068,
+    "rgba": [
+      253,
+      235,
+      150,
+      255
+    ],
+    "sha256": "7e65754402dbee4d6e2674a6f8b03c40c1f69aba0e3672fce1ce3f08b13e4a4e",
+    "host": "f984418c304e7cdc0d7c20ae0b57f40520a2f7e9d04dfa4beea2125469e866c2",
+    "dll": "9a6f61fc7551735a579d36518a964fb3116340cdff67e88fd5f8a181e34ffa85"
+  },
+  {
+    "pass_type": "rival-06",
+    "program": 6,
+    "depth": 0.9951724410057068,
+    "rgba": [
+      141,
+      198,
+      105,
+      255
+    ],
+    "sha256": "af9e07c5aade4d98475d262b7e8639bd04cbf72145acf1b0312966b77f45f54a",
+    "host": "f984418c304e7cdc0d7c20ae0b57f40520a2f7e9d04dfa4beea2125469e866c2",
+    "dll": "9a6f61fc7551735a579d36518a964fb3116340cdff67e88fd5f8a181e34ffa85"
+  }
+]

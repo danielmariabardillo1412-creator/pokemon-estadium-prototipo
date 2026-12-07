@@ -1,0 +1,344 @@
+{
+  "base": "fad2d7690d3fa3555a3e5ecde199c9e02d410b30",
+  "files": [
+    {
+      "path": "regression_baseline_0004.py",
+      "sha256": "d1fbfc93825618a59f99a018de5d865bb6d5867b36e1968fa57ba88eedbce5c2",
+      "source_sha256": "d1fbfc93825618a59f99a018de5d865bb6d5867b36e1968fa57ba88eedbce5c2",
+      "origin": "F:/Stadium03C-0004/regression_baseline_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Reproduce immutable 0003 receipts, camera, coverage and color.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "msaa_readback_0004.hpp",
+      "sha256": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "source_sha256": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "origin": "F:/Stadium03C-0004/msaa_readback_0004.hpp",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Position and GPU per-sample readback, typed byte/depth record.",
+      "dependencies": [
+        "0003/source assets pinned locally",
+        "D3D11/Win32"
+      ]
+    },
+    {
+      "path": "msaa_fixture_0004.cpp",
+      "sha256": "1c96a0241a847eae93587d19857975350e72f49fab48da0405e24c36b9c73e8a",
+      "source_sha256": "1c96a0241a847eae93587d19857975350e72f49fab48da0405e24c36b9c73e8a",
+      "origin": "F:/Stadium03C-0004/msaa_fixture_0004.cpp",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Independent edge pattern and resolve sweep fixture.",
+      "dependencies": [
+        "0003/source assets pinned locally",
+        "D3D11/Win32"
+      ]
+    },
+    {
+      "path": "verify_fixture_0004.py",
+      "sha256": "34e22a98e99dd6cfc2905a5a5fc3f611b5f30acd79492ef06b7c444e791d2121",
+      "source_sha256": "34e22a98e99dd6cfc2905a5a5fc3f611b5f30acd79492ef06b7c444e791d2121",
+      "origin": "F:/Stadium03C-0004/verify_fixture_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Check edge and resolve fixture without using game assets.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "capture_host_0004.py",
+      "sha256": "b8d7dfb619a782d1a7c31e61d0b805fb8b19bfe8c6f5ee676e7c9a8718716242",
+      "source_sha256": "a70cfcd52e68e983cc21a4a36a5e49a0273d8966d9a5b2e9f05a5a6d650adc9a",
+      "origin": "F:/Stadium03C-0004/capture_host_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Create isolated GPU host and verify same draw before/after.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "verify_model_samples_0004.py",
+      "sha256": "fff10d80bfe99639a3e293d7e82c32beb465902cc1a421477e9eda41dd2aa135",
+      "source_sha256": "fff10d80bfe99639a3e293d7e82c32beb465902cc1a421477e9eda41dd2aa135",
+      "origin": "F:/Stadium03C-0004/verify_model_samples_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Measure hardware resolve and depth coverage in twelve views.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "blender_samples_0004.py",
+      "sha256": "b9e85b35c7db98b26215c89493620b186882dd45f1ded42d5aef73bcc546b50f",
+      "source_sha256": "b9e85b35c7db98b26215c89493620b186882dd45f1ded42d5aef73bcc546b50f",
+      "origin": "F:/Stadium03C-0004/blender_samples_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Observed displaced cameras, analytic fixture and four color planes.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs",
+        "Blender 5.1.2"
+      ]
+    },
+    {
+      "path": "launch_reference_0004.py",
+      "sha256": "da8563ed0e8b41b3414f6dc15746379b7584d160f2f8b7144fbdc97b0b50d40b",
+      "source_sha256": "da8563ed0e8b41b3414f6dc15746379b7584d160f2f8b7144fbdc97b0b50d40b",
+      "origin": "F:/Stadium03C-0004/launch_reference_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Launch pinned source references with auto-execution disabled.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs",
+        "Blender 5.1.2"
+      ]
+    },
+    {
+      "path": "compare_reference_0004.py",
+      "sha256": "bea3796c3631be74fb19f160cd406d8944c1c39174656e94b6e3241fb73643ae",
+      "source_sha256": "bea3796c3631be74fb19f160cd406d8944c1c39174656e94b6e3241fb73643ae",
+      "origin": "F:/Stadium03C-0004/compare_reference_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Compare reference/GPU by sample, resolve, alpha and erosion.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "color_profile_0004.py",
+      "sha256": "2520ebe9c39fe151098007be20f7430e2046df61006a72617c7bba328794c908",
+      "source_sha256": "2520ebe9c39fe151098007be20f7430e2046df61006a72617c7bba328794c908",
+      "origin": "F:/Stadium03C-0004/color_profile_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Explicit texture profile check, independent of identity.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "texture_fixture_0004.cpp",
+      "sha256": "5a4860f325559bf0581ac53933ce580d7cd160476273e414a262106c3dfcfd1f",
+      "source_sha256": "5a4860f325559bf0581ac53933ce580d7cd160476273e414a262106c3dfcfd1f",
+      "origin": "F:/Stadium03C-0004/texture_fixture_0004.cpp",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Compare three GPU texture transfer filter routes.",
+      "dependencies": [
+        "0003/source assets pinned locally",
+        "D3D11/Win32"
+      ]
+    },
+    {
+      "path": "verify_texture_0004.py",
+      "sha256": "a2e7074c5540812b32576451f132a5e17ccd0262bc45f864aee90fb6476fe531",
+      "source_sha256": "a2e7074c5540812b32576451f132a5e17ccd0262bc45f864aee90fb6476fe531",
+      "origin": "F:/Stadium03C-0004/verify_texture_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Validate texture swatches and report known/unknown metadata.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "sample_frequency_0004.py",
+      "sha256": "bb4a8741fcb687f37d6ddd2c7fffbf609925006d1cd7b4f286b96e96c3cb66fd",
+      "source_sha256": "bb4a8741fcb687f37d6ddd2c7fffbf609925006d1cd7b4f286b96e96c3cb66fd",
+      "origin": "F:/Stadium03C-0004/sample_frequency_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Isolated sample-frequency ablation.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "sample_rank_0004.py",
+      "sha256": "a45dfab6ebb7479be2d3ecabff87738def12bccb59a126e8bddd53b0c0d5ac2c",
+      "source_sha256": "a45dfab6ebb7479be2d3ecabff87738def12bccb59a126e8bddd53b0c0d5ac2c",
+      "origin": "F:/Stadium03C-0004/sample_rank_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Check order sensitivity and report residual examples.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "trace_residue_0004.py",
+      "sha256": "52508117fab251e4fb8f10055c51ead5a81e412ba5376d8b8d9144f54b36684b",
+      "source_sha256": "52508117fab251e4fb8f10055c51ead5a81e412ba5376d8b8d9144f54b36684b",
+      "origin": "F:/Stadium03C-0004/trace_residue_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Recover source triangles, perspective UV and atlas taps for maximum.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "trace_center_gpu_0004.py",
+      "sha256": "5dd4e38bae373b5777a6fa35d8d448a8a5a41e49ca3d4bbb2f25a42a9087c2ae",
+      "source_sha256": "5dd4e38bae373b5777a6fa35d8d448a8a5a41e49ca3d4bbb2f25a42a9087c2ae",
+      "origin": "F:/Stadium03C-0004/trace_center_gpu_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Capture D32FS8 at center and separate rival materials.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "depth_tie_fixture_0004.cpp",
+      "sha256": "1e84261337c320dd192ddede6aa5f2acd07df6903022dd04922fd3c59eaa62dd",
+      "source_sha256": "1e84261337c320dd192ddede6aa5f2acd07df6903022dd04922fd3c59eaa62dd",
+      "origin": "F:/Stadium03C-0004/depth_tie_fixture_0004.cpp",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Synthetic D32FS8 depth tie and draw order control.",
+      "dependencies": [
+        "0003/source assets pinned locally",
+        "D3D11/Win32"
+      ]
+    },
+    {
+      "path": "capture_draw_ids_0004.py",
+      "sha256": "006535e38034fdd5dd8e257650f621b77153dba84fd48466d8191e56998febd6",
+      "source_sha256": "006535e38034fdd5dd8e257650f621b77153dba84fd48466d8191e56998febd6",
+      "origin": "F:/Stadium03C-0004/capture_draw_ids_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Read GPU primitive/program IDs before resolve.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "material_metrics_0004.py",
+      "sha256": "e44fbcc5ac193639db32d3fbc021094ee0bc4c1b17447aca930275117b4a8e23",
+      "source_sha256": "e44fbcc5ac193639db32d3fbc021094ee0bc4c1b17447aca930275117b4a8e23",
+      "origin": "F:/Stadium03C-0004/material_metrics_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Split metrics by draw/material without fabricating IDs.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "test_0004.py",
+      "sha256": "e994e594b11c8b0cd9437eb2393b0cd74e439e9b6e9727a8011f9a0781929556",
+      "source_sha256": "e994e594b11c8b0cd9437eb2393b0cd74e439e9b6e9727a8011f9a0781929556",
+      "origin": "F:/Stadium03C-0004/test_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Independent synthetic negative and positive checks.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "experiment_profile_0004.json",
+      "sha256": "88ccde10290eebe72ba5f08a8022795766a669966ef5099778d470727ecc7e6f",
+      "source_sha256": "88ccde10290eebe72ba5f08a8022795766a669966ef5099778d470727ecc7e6f",
+      "origin": "F:/Stadium03C-0004/experiment_profile_0004.json",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Explicit experimental treatment; never used as automatic metadata.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "record_preflight_0004.py",
+      "sha256": "f9b1e6ede661f3713f704d371766302f661a5c93a5a18ee5a11f231f59662864",
+      "source_sha256": "f9b1e6ede661f3713f704d371766302f661a5c93a5a18ee5a11f231f59662864",
+      "origin": "F:/Stadium03C-0004/record_preflight_0004.py",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Recheck primary executable and quantify rerender variation.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    },
+    {
+      "path": "REPRODUCIR.md",
+      "sha256": "2d5bd02d064fbc2cf7f4c43d8ab03f4b74b49eb3bfd51d236579b5bc7ab03a95",
+      "source_sha256": "2d5bd02d064fbc2cf7f4c43d8ab03f4b74b49eb3bfd51d236579b5bc7ab03a95",
+      "origin": "F:/Stadium03C-0004/REPRODUCIR.md",
+      "source_checkout": "stadium-hd-audit-004@1134f29ed80cef583707f9cbe367f70c0ddc32d5 (never modified)",
+      "copied": "2026-12-08 CET",
+      "purpose": "Audit reproduction and tool dependencies.",
+      "dependencies": [
+        "Python 3.12",
+        "NumPy",
+        "Pillow",
+        "0003 local verified inputs"
+      ]
+    }
+  ]
+}

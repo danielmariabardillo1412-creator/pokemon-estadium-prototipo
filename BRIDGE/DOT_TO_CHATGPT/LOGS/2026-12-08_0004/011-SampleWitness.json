@@ -1,0 +1,38 @@
+[
+  {
+    "label": "0_0",
+    "draws": 2,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "d113afb162752cee48cd06e74a044c2646f244d047ea14dcd4b2d5311c0a3e43",
+    "sample_sha256": "c212751db6ddb45c5d7de897c26bb757abd3a5a7bd21dbb4d4a15198590c5517",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "1_0",
+    "draws": 2,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "b94d0fd2f34e568b96cae63cabb557f6bae8406ac5f3a5eee7ffebc9c309103d",
+    "sample_sha256": "c7dc69538ddea54e33ee9f5bfda62f51c40d8338e4313ed4f98d6ce32ba6dd6a",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "2_0",
+    "draws": 2,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "cdd46de616323d9505ed2600cbb12185e8db9e5be298f5f2374352ccde88325a",
+    "sample_sha256": "d0daf4d0c9ce44e0482c366c09416bf708c8bfd78a2cef953344e1efc63e0270",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "3_0",
+    "draws": 2,
+    "byte_identical_with_0003": true,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "42984758f8cbed1dc1d0658a57dda7bdfb6445676d9ff462578b843eb54e07b0",
+    "sample_sha256": "04ce75939559aaadea30b5cf33528162b456ab7d7e1cf33f8ed81c2e4b02b334",
+    "sample_bytes": 37440000
+  }
+]

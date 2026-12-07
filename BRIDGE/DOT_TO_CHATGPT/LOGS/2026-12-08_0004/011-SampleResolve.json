@@ -1,0 +1,142 @@
+[
+  {
+    "label": "0_0",
+    "tick": 1,
+    "draws": 2,
+    "coverage": [
+      43159,
+      43159,
+      43154,
+      43156
+    ],
+    "coverage_sample_xor_depth": 0,
+    "depth_ranges": [
+      [
+        0.9939225912094116,
+        0.9950868487358093
+      ],
+      [
+        0.99392169713974,
+        0.9950591325759888
+      ],
+      [
+        0.99392169713974,
+        0.9950789213180542
+      ],
+      [
+        0.9939225912094116,
+        0.9950423836708069
+      ]
+    ],
+    "reconstructed_exact": 2340000,
+    "reconstructed_nonexact": 0,
+    "delta_max": 0,
+    "hash_samples": "c212751db6ddb45c5d7de897c26bb757abd3a5a7bd21dbb4d4a15198590c5517",
+    "hash_resolved": "d113afb162752cee48cd06e74a044c2646f244d047ea14dcd4b2d5311c0a3e43"
+  },
+  {
+    "label": "1_0",
+    "tick": 2,
+    "draws": 2,
+    "coverage": [
+      52627,
+      52624,
+      52631,
+      52627
+    ],
+    "coverage_sample_xor_depth": 0,
+    "depth_ranges": [
+      [
+        0.9943510293960571,
+        0.9960507750511169
+      ],
+      [
+        0.9943512678146362,
+        0.9960442185401917
+      ],
+      [
+        0.9943509697914124,
+        0.9960587620735168
+      ],
+      [
+        0.9943512678146362,
+        0.9960498213768005
+      ]
+    ],
+    "reconstructed_exact": 2340000,
+    "reconstructed_nonexact": 0,
+    "delta_max": 0,
+    "hash_samples": "c7dc69538ddea54e33ee9f5bfda62f51c40d8338e4313ed4f98d6ce32ba6dd6a",
+    "hash_resolved": "b94d0fd2f34e568b96cae63cabb557f6bae8406ac5f3a5eee7ffebc9c309103d"
+  },
+  {
+    "label": "2_0",
+    "tick": 3,
+    "draws": 2,
+    "coverage": [
+      45268,
+      45295,
+      45297,
+      45280
+    ],
+    "coverage_sample_xor_depth": 0,
+    "depth_ranges": [
+      [
+        0.9944964647293091,
+        0.9958534240722656
+      ],
+      [
+        0.9944959878921509,
+        0.9958510398864746
+      ],
+      [
+        0.9944958686828613,
+        0.9958568811416626
+      ],
+      [
+        0.9944961071014404,
+        0.9958544373512268
+      ]
+    ],
+    "reconstructed_exact": 2340000,
+    "reconstructed_nonexact": 0,
+    "delta_max": 0,
+    "hash_samples": "d0daf4d0c9ce44e0482c366c09416bf708c8bfd78a2cef953344e1efc63e0270",
+    "hash_resolved": "cdd46de616323d9505ed2600cbb12185e8db9e5be298f5f2374352ccde88325a"
+  },
+  {
+    "label": "3_0",
+    "tick": 4,
+    "draws": 2,
+    "coverage": [
+      33106,
+      33119,
+      33118,
+      33118
+    ],
+    "coverage_sample_xor_depth": 0,
+    "depth_ranges": [
+      [
+        0.9940241575241089,
+        0.9960322976112366
+      ],
+      [
+        0.9940235614776611,
+        0.996029794216156
+      ],
+      [
+        0.9940239191055298,
+        0.9960345029830933
+      ],
+      [
+        0.9940248131752014,
+        0.9960348010063171
+      ]
+    ],
+    "reconstructed_exact": 2340000,
+    "reconstructed_nonexact": 0,
+    "delta_max": 0,
+    "hash_samples": "04ce75939559aaadea30b5cf33528162b456ab7d7e1cf33f8ed81c2e4b02b334",
+    "hash_resolved": "42984758f8cbed1dc1d0658a57dda7bdfb6445676d9ff462578b843eb54e07b0"
+  }
+]

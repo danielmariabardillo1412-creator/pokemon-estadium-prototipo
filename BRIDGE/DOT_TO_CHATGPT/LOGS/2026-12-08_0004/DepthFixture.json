@@ -1,0 +1,1 @@
+{"depth":0.9951724410057068,"order":[{"depth_func":"LESS_EQUAL","draws":[3,6],"rgba":[141,198,105,255]},{"depth_func":"LESS_EQUAL","draws":[6,3],"rgba":[253,235,150,255]},{"depth_func":"LESS","draws":[3,6],"rgba":[253,235,150,255]},{"depth_func":"LESS","draws":[6,3],"rgba":[141,198,105,255]}]}

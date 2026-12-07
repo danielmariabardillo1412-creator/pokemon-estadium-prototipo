@@ -1,0 +1,38 @@
+[
+  {
+    "label": "0_0",
+    "draws": 6,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "d3e7ea38e9cdfedf835cb55cd7d1c5807cf29619dcead2829671452622090dc8",
+    "sample_sha256": "d9aff5374e6e41d6d0a56ad4a8d6d216c661006677d6842ab6a1885dd73a52ef",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "1_0",
+    "draws": 6,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "f8fb78c2b79374d29e3ce87e54c014ca95e38c8be1f3260a01f18f0fe18d02e8",
+    "sample_sha256": "2ffe3120d2f91962c2a73687e00ac1273daaaeb48bd280d97cd04ace75d730c1",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "2_0",
+    "draws": 6,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "048da4fbcfcd4231b76e027b144b89e004197e63f6f0eadb05feae66a135dc91",
+    "sample_sha256": "aa049fdd1205a459629d2d6afb87e95efa7480a74c1a8a768f9e9f6159731328",
+    "sample_bytes": 37440000
+  },
+  {
+    "label": "3_0",
+    "draws": 6,
+    "byte_identical_with_0003": false,
+    "same_draw_before_after_equal": true,
+    "rgba_sha256": "b4e19b129cd66fdbae41c0b70af8f2054414b7284ccab4a2b90410e5363da4e6",
+    "sample_sha256": "8b37d2b4c2b02302930b9ac831e200fa2c87c53b25401e906285e1ec34ce79c9",
+    "sample_bytes": 37440000
+  }
+]

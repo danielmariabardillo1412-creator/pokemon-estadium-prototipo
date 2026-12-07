@@ -132,3 +132,7 @@ Los resultados y estados de 0002 y anteriores se conservan como histórico. Si u
 - No sobrescribir informes, snapshots o logs anteriores.
 - No declarar aprobación por compilación, visibilidad, pruebas sintéticas o un porcentaje agregado.
 - Si una operación no puede aislarse, detener esa operación y documentar el bloqueo.
+
+## Actualización verificada — auditoría 0004
+
+[Auditoría 0004: color 4× y residuos](DOT_TO_CHATGPT/REPORTS/2026-12-08_0004_COLOR_4X_Y_RESIDUOS.md). Se reprodujo 0003. Para el adaptador DX11 medido se observaron las cuatro posiciones y, en doce vistas, los cuatro buffers RGBA/profundidad; el resolve se reprodujo byte a byte. El máximo histórico de Caterpie (449,483; 180°) es un empate D32FS8 entre Body02 y BodyVco01 a 1×; a 4× coinciden las cuatro muestras y el resolve en ese píxel. Las métricas 4× globales aún no pasan por muestra en las cuatro vistas de ninguna especie, aunque varias imágenes resueltas sí superan el objetivo. La regla de perfil automático permanece bloqueada si los metadatos de origen no prueban el dominio de filtrado. Sin integración en producción, sin aprobaciones visuales, sin abrir F ni ampliar el catálogo.
