@@ -1,0 +1,318 @@
+[
+  {
+    "label": "0_0",
+    "yaw": 0,
+    "sample_buffer_sha256": "00c3c1b9506e0589d212c639ef3445b57be742a6bbfe7df23fe0c6f0bdd5d196",
+    "points": [
+      {
+        "x": 499,
+        "y": 338,
+        "sample": 1,
+        "red_sample_level_grad": [
+          229,
+          229,
+          229
+        ],
+        "depth_match": true,
+        "reference_red": 234
+      },
+      {
+        "x": 499,
+        "y": 352,
+        "sample": 3,
+        "red_sample_level_grad": [
+          208,
+          208,
+          208
+        ],
+        "depth_match": true,
+        "reference_red": 207
+      },
+      {
+        "x": 503,
+        "y": 349,
+        "sample": 0,
+        "red_sample_level_grad": [
+          207,
+          207,
+          207
+        ],
+        "depth_match": true,
+        "reference_red": 206
+      },
+      {
+        "x": 422,
+        "y": 360,
+        "sample": 2,
+        "red_sample_level_grad": [
+          207,
+          207,
+          207
+        ],
+        "depth_match": true,
+        "reference_red": 206
+      },
+      {
+        "x": 434,
+        "y": 360,
+        "sample": 2,
+        "red_sample_level_grad": [
+          211,
+          211,
+          211
+        ],
+        "depth_match": true,
+        "reference_red": 210
+      },
+      {
+        "x": 502,
+        "y": 350,
+        "sample": 1,
+        "red_sample_level_grad": [
+          204,
+          204,
+          204
+        ],
+        "depth_match": true,
+        "reference_red": 203
+      }
+    ]
+  },
+  {
+    "label": "1_0",
+    "yaw": 47,
+    "sample_buffer_sha256": "81618b5fb6e03db24b491bb67d4f17c8dbe0e6db72a33828f4c02a9234ad84ee",
+    "points": [
+      {
+        "x": 450,
+        "y": 355,
+        "sample": 3,
+        "red_sample_level_grad": [
+          215,
+          215,
+          215
+        ],
+        "depth_match": true,
+        "reference_red": 201
+      },
+      {
+        "x": 451,
+        "y": 355,
+        "sample": 0,
+        "red_sample_level_grad": [
+          205,
+          205,
+          205
+        ],
+        "depth_match": true,
+        "reference_red": 218
+      },
+      {
+        "x": 451,
+        "y": 355,
+        "sample": 3,
+        "red_sample_level_grad": [
+          205,
+          205,
+          205
+        ],
+        "depth_match": true,
+        "reference_red": 197
+      },
+      {
+        "x": 450,
+        "y": 355,
+        "sample": 0,
+        "red_sample_level_grad": [
+          215,
+          215,
+          215
+        ],
+        "depth_match": true,
+        "reference_red": 226
+      },
+      {
+        "x": 449,
+        "y": 355,
+        "sample": 3,
+        "red_sample_level_grad": [
+          228,
+          228,
+          228
+        ],
+        "depth_match": true,
+        "reference_red": 221
+      },
+      {
+        "x": 451,
+        "y": 355,
+        "sample": 1,
+        "red_sample_level_grad": [
+          205,
+          205,
+          205
+        ],
+        "depth_match": true,
+        "reference_red": 201
+      }
+    ]
+  },
+  {
+    "label": "2_0",
+    "yaw": 135,
+    "sample_buffer_sha256": "49bf039e31612fa2a304415dd3731997674d9de0998551c4768318fa9678c97c",
+    "points": [
+      {
+        "x": 404,
+        "y": 332,
+        "sample": 3,
+        "red_sample_level_grad": [
+          210,
+          210,
+          210
+        ],
+        "depth_match": true,
+        "reference_red": 209
+      },
+      {
+        "x": 411,
+        "y": 329,
+        "sample": 0,
+        "red_sample_level_grad": [
+          209,
+          209,
+          209
+        ],
+        "depth_match": true,
+        "reference_red": 208
+      },
+      {
+        "x": 398,
+        "y": 334,
+        "sample": 0,
+        "red_sample_level_grad": [
+          211,
+          211,
+          211
+        ],
+        "depth_match": true,
+        "reference_red": 210
+      },
+      {
+        "x": 402,
+        "y": 333,
+        "sample": 0,
+        "red_sample_level_grad": [
+          217,
+          217,
+          217
+        ],
+        "depth_match": true,
+        "reference_red": 216
+      },
+      {
+        "x": 407,
+        "y": 332,
+        "sample": 0,
+        "red_sample_level_grad": [
+          217,
+          217,
+          217
+        ],
+        "depth_match": true,
+        "reference_red": 216
+      },
+      {
+        "x": 407,
+        "y": 332,
+        "sample": 1,
+        "red_sample_level_grad": [
+          201,
+          201,
+          201
+        ],
+        "depth_match": true,
+        "reference_red": 200
+      }
+    ]
+  },
+  {
+    "label": "3_0",
+    "yaw": 180,
+    "sample_buffer_sha256": "aadc885e5fabec46ebb8d5eec25d3d90765c96d834436aa243ca18ccd4069e80",
+    "points": [
+      {
+        "x": 418,
+        "y": 328,
+        "sample": 3,
+        "red_sample_level_grad": [
+          211,
+          211,
+          211
+        ],
+        "depth_match": true,
+        "reference_red": 209
+      },
+      {
+        "x": 415,
+        "y": 329,
+        "sample": 0,
+        "red_sample_level_grad": [
+          213,
+          213,
+          213
+        ],
+        "depth_match": true,
+        "reference_red": 212
+      },
+      {
+        "x": 480,
+        "y": 328,
+        "sample": 3,
+        "red_sample_level_grad": [
+          211,
+          211,
+          211
+        ],
+        "depth_match": true,
+        "reference_red": 209
+      },
+      {
+        "x": 484,
+        "y": 329,
+        "sample": 0,
+        "red_sample_level_grad": [
+          213,
+          213,
+          213
+        ],
+        "depth_match": true,
+        "reference_red": 212
+      },
+      {
+        "x": 491,
+        "y": 329,
+        "sample": 3,
+        "red_sample_level_grad": [
+          207,
+          207,
+          207
+        ],
+        "depth_match": true,
+        "reference_red": 206
+      },
+      {
+        "x": 419,
+        "y": 328,
+        "sample": 3,
+        "red_sample_level_grad": [
+          209,
+          209,
+          209
+        ],
+        "depth_match": true,
+        "reference_red": 208
+      }
+    ]
+  }
+]

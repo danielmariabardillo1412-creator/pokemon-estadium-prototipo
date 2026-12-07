@@ -1,0 +1,101 @@
+{
+  "base": "7c86cd52edb2d008c3ef7e279476445db37b268d",
+  "dependencies": [
+    "0004 local pinned inputs",
+    "DX11",
+    "Blender 5.1.2",
+    "Python 3.12, NumPy, Pillow"
+  ],
+  "files": [
+    {
+      "path": "residues_0005.py",
+      "sha256": "99998dbdbac112c84ed5cfe3fef041ff5b0df66a851db597ec8d8ef42f332313",
+      "source_sha256": "99998dbdbac112c84ed5cfe3fef041ff5b0df66a851db597ec8d8ef42f332313",
+      "origin": "F:/Stadium03C-0005/residues_0005.py"
+    },
+    {
+      "path": "run_matrix_0005.py",
+      "sha256": "868b32b771eef246b5ebc3d847c060db8f9a4c73433c2ffe6cd4f7af18fcea31",
+      "source_sha256": "868b32b771eef246b5ebc3d847c060db8f9a4c73433c2ffe6cd4f7af18fcea31",
+      "origin": "F:/Stadium03C-0005/run_matrix_0005.py"
+    },
+    {
+      "path": "score_matrix_0005.py",
+      "sha256": "0ed8f3812aad110a99bd2b8061911212865e7d091f93db5f681078ab69f1684b",
+      "source_sha256": "0ed8f3812aad110a99bd2b8061911212865e7d091f93db5f681078ab69f1684b",
+      "origin": "F:/Stadium03C-0005/score_matrix_0005.py"
+    },
+    {
+      "path": "trace_shader_0005.py",
+      "sha256": "a1e9be2465c6a4ab07b1a844d28baae51050354bc38872757e413a9af5a23911",
+      "source_sha256": "a1e9be2465c6a4ab07b1a844d28baae51050354bc38872757e413a9af5a23911",
+      "origin": "F:/Stadium03C-0005/trace_shader_0005.py"
+    },
+    {
+      "path": "blender_uv_0005.py",
+      "sha256": "089b18446ca32f13e2307889eee686b542cbf270b5622fd6700049a4ee3d3c72",
+      "source_sha256": "089b18446ca32f13e2307889eee686b542cbf270b5622fd6700049a4ee3d3c72",
+      "origin": "F:/Stadium03C-0005/blender_uv_0005.py"
+    },
+    {
+      "path": "join_texture_trace_0005.py",
+      "sha256": "a920942f402934680902ba9d4ec9c83f91a8e61efdf80cf4f3fdc5e216b41ed0",
+      "source_sha256": "a920942f402934680902ba9d4ec9c83f91a8e61efdf80cf4f3fdc5e216b41ed0",
+      "origin": "F:/Stadium03C-0005/join_texture_trace_0005.py"
+    },
+    {
+      "path": "level_candidate_0005.py",
+      "sha256": "51dc618d2a6996a1691c96cb5bd7140d8c669a0be008ede5af2d58c4edc3290a",
+      "source_sha256": "51dc618d2a6996a1691c96cb5bd7140d8c669a0be008ede5af2d58c4edc3290a",
+      "origin": "F:/Stadium03C-0005/level_candidate_0005.py"
+    },
+    {
+      "path": "snapped_candidate_0005.py",
+      "sha256": "debed290d6ec3fbaa81de5e4ec35625f1384220285db05922c3af15ee8795f83",
+      "source_sha256": "debed290d6ec3fbaa81de5e4ec35625f1384220285db05922c3af15ee8795f83",
+      "origin": "F:/Stadium03C-0005/snapped_candidate_0005.py"
+    },
+    {
+      "path": "score_snapped_0005.py",
+      "sha256": "333db667421e59613bc94b48382e6b0a93b2efb2ea74053e660362e956b4e4dd",
+      "source_sha256": "333db667421e59613bc94b48382e6b0a93b2efb2ea74053e660362e956b4e4dd",
+      "origin": "F:/Stadium03C-0005/score_snapped_0005.py"
+    },
+    {
+      "path": "same_invocation_0005.py",
+      "sha256": "10061b28c0028c30dbb8c983ef47636f83da7d6d9fff833cd41ef03c829cdd57",
+      "source_sha256": "10061b28c0028c30dbb8c983ef47636f83da7d6d9fff833cd41ef03c829cdd57",
+      "origin": "F:/Stadium03C-0005/same_invocation_0005.py"
+    },
+    {
+      "path": "summarize_sampler_0005.py",
+      "sha256": "7ea73e697a0467e7c3fdf82d37f7239348af5355895683009ed1e43901df9564",
+      "source_sha256": "7ea73e697a0467e7c3fdf82d37f7239348af5355895683009ed1e43901df9564",
+      "origin": "F:/Stadium03C-0005/summarize_sampler_0005.py"
+    },
+    {
+      "path": "body00_candidate_0005.py",
+      "sha256": "65e64526da4b44040b384207a5ee85a5358d3bad716a73b8b3a369dce393e03f",
+      "source_sha256": "65e64526da4b44040b384207a5ee85a5358d3bad716a73b8b3a369dce393e03f",
+      "origin": "F:/Stadium03C-0005/body00_candidate_0005.py"
+    },
+    {
+      "path": "score_body00_0005.py",
+      "sha256": "be6af2e2f2d0af11552d1f15f4030b50efd143c191b45044e131b2c8e1ee74b7",
+      "source_sha256": "be6af2e2f2d0af11552d1f15f4030b50efd143c191b45044e131b2c8e1ee74b7",
+      "origin": "F:/Stadium03C-0005/score_body00_0005.py"
+    },
+    {
+      "path": "tests_0005.py",
+      "sha256": "21ccb22b40eaa3cea1c83ca58ef06099e28cf81eea1335fde5036adfb772f100",
+      "source_sha256": "21ccb22b40eaa3cea1c83ca58ef06099e28cf81eea1335fde5036adfb772f100",
+      "origin": "F:/Stadium03C-0005/tests_0005.py"
+    },
+    {
+      "path": "REPRODUCIR.md",
+      "sha256": "4cde4baadfc42dfee844fbe2ed2ffebcd5dcc188f11517e666806c6e8bb9a75b",
+      "source_sha256": "4cde4baadfc42dfee844fbe2ed2ffebcd5dcc188f11517e666806c6e8bb9a75b",
+      "origin": "F:/Stadium03C-0005/REPRODUCIR.md"
+    }
+  ]
+}
