@@ -1,0 +1,24 @@
+{
+  "baseline": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "files": [
+    {
+      "sha256": "40f4acca321e079768d908e1d15359fe327c43cab3174a671b91401f6c70d3ba",
+      "origin": "isolated/0002/reconcile_uv_draws_0002.py",
+      "path": "reconcile_uv_draws_0002.py",
+      "source_sha256": "28627fb3a8be52b85d6283f2f7760b7469da71625afdc4ded0b521559a38fd47"
+    },
+    {
+      "sha256": "efe5e77b99fb783b9caaac89a491d7b8c070e51e7f8e5e00aa9df3a42bca7b7b",
+      "origin": "isolated/0002/test_reconcile_uv_draws_0002.py",
+      "path": "test_reconcile_uv_draws_0002.py",
+      "source_sha256": "6e7d28a000262f83734eeb6f564148684d0a6cc49ca2b37507975202d2a19cb0"
+    },
+    {
+      "sha256": "718a302c26131b58b55cebfb44dd2a210d817ba920ff3fa6726f1bdab280b41f",
+      "origin": "isolated/0002/probe_blender_outputs.py",
+      "path": "probe_blender_outputs.py",
+      "source_sha256": "767b984d68eee1908d96905eaebe5a8fbc5ee61c6f2bfa7b280e42c00539a330"
+    }
+  ],
+  "origin": "Auditoria 0002, parche aislado; no aplicado al arbol activo"
+}

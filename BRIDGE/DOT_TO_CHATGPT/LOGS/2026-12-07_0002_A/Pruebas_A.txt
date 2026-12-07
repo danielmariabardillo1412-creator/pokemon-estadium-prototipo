@@ -1,0 +1,27 @@
+test_absolute_path_escape (test_reconcile_uv_draws_0002.Receipts.test_absolute_path_escape) ... ok
+test_bad_dll (test_reconcile_uv_draws_0002.Receipts.test_bad_dll) ... ok
+test_blank_with_zero_exit (test_reconcile_uv_draws_0002.Receipts.test_blank_with_zero_exit) ... ok
+test_conflict (test_reconcile_uv_draws_0002.Receipts.test_conflict) ... ok
+test_duplicate (test_reconcile_uv_draws_0002.Receipts.test_duplicate) ... ok
+test_empty_job (test_reconcile_uv_draws_0002.Receipts.test_empty_job) ... ok
+test_invalid_list (test_reconcile_uv_draws_0002.Receipts.test_invalid_list) ... ok
+test_invalid_receipt (test_reconcile_uv_draws_0002.Receipts.test_invalid_receipt) ... ok
+test_invalid_witness (test_reconcile_uv_draws_0002.Receipts.test_invalid_witness) ... ok
+test_missing_receipt (test_reconcile_uv_draws_0002.Receipts.test_missing_receipt) ... ok
+test_missing_witness (test_reconcile_uv_draws_0002.Receipts.test_missing_witness) ... ok
+test_no_runtime_binding_for_eye (test_reconcile_uv_draws_0002.Receipts.test_no_runtime_binding_for_eye) ... ok
+test_path_escape (test_reconcile_uv_draws_0002.Receipts.test_path_escape) ... ok
+test_receipt_digest (test_reconcile_uv_draws_0002.Receipts.test_receipt_digest) ... ok
+test_relative_path (test_reconcile_uv_draws_0002.Receipts.test_relative_path) ... ok
+test_valid (test_reconcile_uv_draws_0002.Receipts.test_valid) ... ok
+test_valid_receipt_material_not_configured (test_reconcile_uv_draws_0002.Receipts.test_valid_receipt_material_not_configured) ... ok
+test_valid_reuse (test_reconcile_uv_draws_0002.Receipts.test_valid_reuse) ... ok
+test_wrong_geo (test_reconcile_uv_draws_0002.Receipts.test_wrong_geo) ... ok
+test_wrong_model_reuse (test_reconcile_uv_draws_0002.Receipts.test_wrong_model_reuse) ... ok
+test_wrong_species (test_reconcile_uv_draws_0002.Receipts.test_wrong_species) ... ok
+test_wrong_status (test_reconcile_uv_draws_0002.Receipts.test_wrong_status) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.803s
+
+OK

@@ -1,0 +1,170 @@
+{
+  "version": "5.1.2",
+  "engine": "BLENDER_EEVEE",
+  "synthetic": {
+    "all_only": {
+      "outputs": [
+        {
+          "name": "general",
+          "target": "ALL",
+          "active": true,
+          "surface": []
+        }
+      ],
+      "selected": {
+        "ALL": "general",
+        "CYCLES": "general",
+        "EEVEE": "general"
+      }
+    },
+    "specific_vs_all": {
+      "outputs": [
+        {
+          "name": "general",
+          "target": "ALL",
+          "active": true,
+          "surface": []
+        },
+        {
+          "name": "specific",
+          "target": "CYCLES",
+          "active": false,
+          "surface": []
+        }
+      ],
+      "selected": {
+        "ALL": "general",
+        "CYCLES": "specific",
+        "EEVEE": "general"
+      }
+    },
+    "three_targets": {
+      "outputs": [
+        {
+          "name": "general",
+          "target": "ALL",
+          "active": true,
+          "surface": []
+        },
+        {
+          "name": "cycle",
+          "target": "CYCLES",
+          "active": false,
+          "surface": []
+        },
+        {
+          "name": "eevee",
+          "target": "EEVEE",
+          "active": false,
+          "surface": []
+        }
+      ],
+      "selected": {
+        "ALL": "general",
+        "CYCLES": "cycle",
+        "EEVEE": "eevee"
+      }
+    },
+    "two_cycle": {
+      "outputs": [
+        {
+          "name": "cycle1",
+          "target": "CYCLES",
+          "active": false,
+          "surface": []
+        },
+        {
+          "name": "cycle2",
+          "target": "CYCLES",
+          "active": true,
+          "surface": []
+        }
+      ],
+      "selected": {
+        "ALL": null,
+        "CYCLES": "cycle2",
+        "EEVEE": null
+      }
+    },
+    "cycles_only": {
+      "outputs": [
+        {
+          "name": "cycle",
+          "target": "CYCLES",
+          "active": true,
+          "surface": []
+        }
+      ],
+      "selected": {
+        "ALL": null,
+        "CYCLES": "cycle",
+        "EEVEE": null
+      }
+    },
+    "empty": {
+      "outputs": [],
+      "selected": {
+        "ALL": null,
+        "CYCLES": null,
+        "EEVEE": null
+      }
+    },
+    "group": {
+      "one": false,
+      "two": true
+    }
+  },
+  "real": {
+    "Dots Stroke": {
+      "outputs": [
+        {
+          "name": "Material Output",
+          "target": "EEVEE",
+          "active": true,
+          "surface": [
+            [
+              "ShaderNodeBsdfPrincipled",
+              "BSDF"
+            ]
+          ]
+        },
+        {
+          "name": "Material Output.001",
+          "target": "CYCLES",
+          "active": false,
+          "surface": [
+            [
+              "ShaderNodeBsdfDiffuse",
+              "BSDF"
+            ]
+          ]
+        }
+      ],
+      "selected": {
+        "ALL": null,
+        "CYCLES": "Material Output.001",
+        "EEVEE": "Material Output"
+      }
+    },
+    "Material": {
+      "outputs": [
+        {
+          "name": "Material Output",
+          "target": "ALL",
+          "active": true,
+          "surface": [
+            [
+              "ShaderNodeBsdfPrincipled",
+              "BSDF"
+            ]
+          ]
+        }
+      ],
+      "selected": {
+        "ALL": "Material Output",
+        "CYCLES": "Material Output",
+        "EEVEE": "Material Output"
+      }
+    }
+  }
+}
