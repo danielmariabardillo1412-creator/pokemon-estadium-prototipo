@@ -1,0 +1,21 @@
+{
+  "scope": "Matched lab projection, neutral base color, bind/rest only; no visual approval.",
+  "dex": 11,
+  "viewport": {
+    "dx11": {
+      "pixels": 206479,
+      "touches_edge": true
+    },
+    "blender": {
+      "pixels": 206196,
+      "touches_edge": true
+    }
+  },
+  "viewport_ok": false,
+  "state": "blocked_blank_or_clipped",
+  "silhouette_iou": 0.9986294005685808,
+  "common_interior": 203496,
+  "interior_within_2": 1.0,
+  "note": "DX11 clear-color mask is approximate; exact clear-colored surfaces can be missed. Excludes Blender partial coverage and 2 px of silhouette edges. Color delta is diagnostic, not pass/fail.",
+  "visually_approved": false
+}

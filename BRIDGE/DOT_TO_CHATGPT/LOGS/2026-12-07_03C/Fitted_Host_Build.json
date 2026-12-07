@@ -1,0 +1,6 @@
+{
+  "baseline_source_sha": "a82441e474ae2c8f74a9696071aa592526320e7bc2defbdba592885499370d00",
+  "source_sha": "3bae0b6eade13f3d942550537ac781b5b84bcc77d77e163d7ae8a5b2eed15fb2",
+  "exe_sha": "d717ecbd81bb189b5a547e6ee2a4d2954af31357b31ccfb45ebc177ba730dfb9",
+  "scope": "build only, experimental framing; unverified on GPU"
+}

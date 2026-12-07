@@ -1,0 +1,87 @@
+{
+  "scope": "XYZUV corner diagnostic and bijection of triangle multisets ignoring winding; no visual approval",
+  "tolerance_xyz_uv": 1e-06,
+  "by_species": {
+    "3": {
+      "primitives": 33,
+      "triangles": 19754,
+      "matched": 19754,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "40eaa8076c993c5d22f78a94002bc21efd66f139227892e52593c7cdb9f3a37e",
+      "carrier_sha256": "c83872b7ab3608ca514dfc0e085797931f650aac60ba820965bcdda2fd283521"
+    },
+    "10": {
+      "primitives": 6,
+      "triangles": 4366,
+      "matched": 4366,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+      "carrier_sha256": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74"
+    },
+    "11": {
+      "primitives": 2,
+      "triangles": 3718,
+      "matched": 3718,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "carrier_sha256": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292"
+    },
+    "17": {
+      "primitives": 6,
+      "triangles": 5618,
+      "matched": 5618,
+      "ambiguous": 0,
+      "max_abs_error": 1.1920928955078125e-07,
+      "source_sha256": "ebe2fb4d7c6a394b677abbbb8f97a1f6ccb95e7071add871928c985145ba01d2",
+      "carrier_sha256": "faad601a4301d9675c526db4bfad434f5d8af2ba8157a1f76d3d37ccf4da4fc4"
+    },
+    "25": {
+      "primitives": 78,
+      "triangles": 39684,
+      "matched": 39684,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "d28e0a734e70a51173b7a8eb1cd1229d9e7955074baec07964fc66ca11d0f7e7",
+      "carrier_sha256": "3c9c559942adc15315153397455a5e7b084a494691ca7f7dd05e2dedcb7d26a1"
+    },
+    "26": {
+      "primitives": 17,
+      "triangles": 17998,
+      "matched": 17998,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "6a6f85e295926cb86cbe134f066d6aef5f46619157bbd1a0d0ae242fa958893a",
+      "carrier_sha256": "d99390b87c59508329f943f40dbc65a50a2e3dd15e7bb5ed7f59531ac4da771b"
+    },
+    "45": {
+      "primitives": 8,
+      "triangles": 8176,
+      "matched": 8176,
+      "ambiguous": 0,
+      "max_abs_error": 2.9802322387695312e-08,
+      "source_sha256": "c3618005c322c8ddf4d6ca2f762804c20c707de4d9ea6fc71af7a305afa5aa23",
+      "carrier_sha256": "3dbb004b72d81914a4195c1527aa173fcc9fa755b85cbd6bfffd252d02469725"
+    },
+    "77": {
+      "primitives": 17,
+      "triangles": 5182,
+      "matched": 5182,
+      "ambiguous": 0,
+      "max_abs_error": 1.1920928955078125e-07,
+      "source_sha256": "00fc87f759ac601ff840b09343be0a072d3b425bd524a39b2a73bd90efd90ceb",
+      "carrier_sha256": "27953df71e5881bf1f6fb0d3c138bf494c69844daa375a49212ce5402e529f5c"
+    },
+    "78": {
+      "primitives": 16,
+      "triangles": 5845,
+      "matched": 5845,
+      "ambiguous": 0,
+      "max_abs_error": 2.384185791015625e-07,
+      "source_sha256": "cff2c05d83910c81deaab592a808f4ab06ae105014ef5cca2a389dbdac8141b9",
+      "carrier_sha256": "5df65dbe59ce73d5df13516208f732043d14404bfb809d3aab33c9f5cc6e4bf8"
+    }
+  }
+}

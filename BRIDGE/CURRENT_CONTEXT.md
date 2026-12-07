@@ -1,25 +1,10 @@
-# Contexto inicial — Stadium 1 HD
+# Contexto verificado — Stadium 1 HD
 
-Este contexto procede del último informe comunicado por Dot al usuario. No se ha verificado todavía contra los archivos locales de StadiumLab.
+**2026-12-07.** Stadium S es el puente, no el código activo del juego. Copia experimental local: `F:/StadionLab/StadiumHD_Renderer_004`, rama `stadium-hd-audit-004`, SHA de referencia `1134f29ed80cef583707f9cbe367f70c0ddc32d5`.
 
-## Último estado comunicado
+- Última tanda finalizada: **599/677** subgrafos de materiales comprobados en DX11; **78 pendientes**. De 53 trabajos WorldMix, 43 dieron nuevo recibo, 9 reutilizaron recibo, uno no tuvo encuadre válido. No implica fidelidad visual ni aprobación.
+- UV: 110.341 triángulos XYZUV emparejados de forma única en nueve especies. La prueba anterior mezclaba espacios locales y de escena y luego sufría límites de redondeo.
+- Los controles de Caterpie y Metapod con Blender/DX11 están recortados; Krabby quedó vacío en su control. El host experimental de encuadre se compiló pero aún no se validó en GPU. La siguiente prueba es repetir la comparativa con encuadre corregido, pose, cámara y perfil equivalentes.
+- Koffing, la Ruta B, los originales y el ejecutable principal siguen protegidos. No se ha iniciado otro port.
 
-- 599/677 subgrafos de materiales comprobados en DX11.
-- 78 subgrafos pendientes.
-- Ningún modelo nuevo aprobado visualmente en el cierre de esa tanda.
-- La validación visual sigue separada de la comprobación técnica de subgrafos.
-- Se corrigió un falso error del verificador UV: antes comparaba posiciones locales de Blender con posiciones transformadas del GLB.
-- La comparación posterior debe mantener el mismo espacio de coordenadas.
-- La prueba de encuadre en Caterpie y Metapod mostró que el banco de pruebas corta los modelos; la siguiente corrección debe ser común y no retocar texturas.
-- Los originales y el ejecutable principal deben permanecer intactos.
-
-## Identificadores comunicados
-
-- `cd2789b`: punto de recuperación comunicado.
-- `2ae0f33`, `0996318`, `e3521c1`: identificadores comunicados por Dot; verificar en el repositorio local antes de tratarlos como commits publicados.
-
-## Próxima prioridad conocida
-
-Corregir el encuadre del banco de pruebas de forma común, repetir las comparativas Blender/DX11 en el mismo espacio de coordenadas, pose, cámara e iluminación, y continuar la validación sin confundir subgrafos reconocidos con Pokémon aprobados.
-
-Dot debe actualizar este archivo cuando confirme el estado local actual.
+[Informe técnico inicial](DOT_TO_CHATGPT/REPORTS/2026-12-07_03C_STADIUMLAB.md) · [Manifiesto de fuentes](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-07_03C/MANIFEST.json) · [Resultados](DOT_TO_CHATGPT/LOGS/2026-12-07_03C/).

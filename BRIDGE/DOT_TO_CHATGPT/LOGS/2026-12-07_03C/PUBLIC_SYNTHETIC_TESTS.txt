@@ -1,0 +1,15 @@
+test_exact_and_swapped_corners (test_primitive_uv.PrimitiveWitness.test_exact_and_swapped_corners) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.026s
+
+OK
+
+test_factor_and_result_clamps_are_different (test_mix_uv.Operations.test_factor_and_result_clamps_are_different) ... ok
+test_rgba_mix_interpolates_alpha (test_mix_uv.Operations.test_rgba_mix_interpolates_alpha) ... ok
+test_uv_orientation_and_mapping_order (test_mix_uv.Operations.test_uv_orientation_and_mapping_order) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

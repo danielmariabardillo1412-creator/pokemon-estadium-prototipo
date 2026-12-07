@@ -1,0 +1,285 @@
+{
+  "snapshot_commit": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "source_scope": "Selective project-authored experimental code, not a standalone distribution",
+  "files": [
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03/extract.py",
+      "source_commit": "4077997049de6d105eea36d6a00854520a99321b",
+      "source_sha256": "96d87607ccf4491aa363d4169512fa8959f91957a53462bc7628a3d27500b953",
+      "published_sha256": "96d87607ccf4491aa363d4169512fa8959f91957a53462bc7628a3d27500b953",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Extraccion de Blender y contrato del portador"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoSidecarDX11/build_route_b.py",
+      "source_commit": "678f021ccbd79800ceaa4450309866d96ca9a969",
+      "source_sha256": "67bba2ce227ee94b86acf21cc8d87e3dd9ff1905aaf330c781c9c9c95b5aa7bd",
+      "published_sha256": "67bba2ce227ee94b86acf21cc8d87e3dd9ff1905aaf330c781c9c9c95b5aa7bd",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Enlace Ruta B de recursos y shader"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoSidecarDX11/map_bind.inc",
+      "source_commit": "372a54d8a72076a65e44842773aeca9d9383a59f",
+      "source_sha256": "2f0bd48b8f2ca0eabb9735b94abada06c9cb0acec975dcfb2f50638067057792",
+      "published_sha256": "2f0bd48b8f2ca0eabb9735b94abada06c9cb0acec975dcfb2f50638067057792",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Enlace Ruta B de recursos y shader"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/compile_graph.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "1a701147afe8f8e41de03ee53ad0ca6067a34cd345a58a17439f5afeef30b48d",
+      "published_sha256": "1a701147afe8f8e41de03ee53ad0ca6067a34cd345a58a17439f5afeef30b48d",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interprete AST, HLSL y pruebas sinteticas de operaciones"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/uv_program.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "db8b9c4a583beadab725b2ee651998cf23412c77cbf2fb60feb2fefd9eb4cb3d",
+      "published_sha256": "db8b9c4a583beadab725b2ee651998cf23412c77cbf2fb60feb2fefd9eb4cb3d",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interprete AST, HLSL y pruebas sinteticas de operaciones"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/test_mix_uv.py",
+      "source_commit": "2be5f9d91c1907b25a313ad876762e584c3d1829",
+      "source_sha256": "ff219f1039d44387526d7c13452eaed1b5fc89c0e46e50767ce36590fff831e5",
+      "published_sha256": "ff219f1039d44387526d7c13452eaed1b5fc89c0e46e50767ce36590fff831e5",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interprete AST, HLSL y pruebas sinteticas de operaciones"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/test_graph.py",
+      "source_commit": "4347667464503f0f2520bfc1b13775c68a1ea9f2",
+      "source_sha256": "e325a48d27d0a6db68d9d532c3301a5f319e41d56b0c0bfb34f2797dec7a5389",
+      "published_sha256": "e325a48d27d0a6db68d9d532c3301a5f319e41d56b0c0bfb34f2797dec7a5389",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interprete AST, HLSL y pruebas sinteticas de operaciones"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/test_group.py",
+      "source_commit": "d3a534d603fe5d4a331d4ab20ca6e1e07296a299",
+      "source_sha256": "e69d790b2529f69e05c37f7cea0ccdce6d3911f29e760fa3c035353455f42f82",
+      "published_sha256": "e69d790b2529f69e05c37f7cea0ccdce6d3911f29e760fa3c035353455f42f82",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interprete AST, HLSL y pruebas sinteticas de operaciones"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/extract_contract.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "315e141b9c24290d9ab0b13c1fa4b46e7f86152ec128eb51df80d0740548d249",
+      "published_sha256": "315e141b9c24290d9ab0b13c1fa4b46e7f86152ec128eb51df80d0740548d249",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/uv_witness.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "07b53b7a4921c26d04c02d91db0084780390982c74284fd64712d806f0420d85",
+      "published_sha256": "07b53b7a4921c26d04c02d91db0084780390982c74284fd64712d806f0420d85",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/compare_uv_channels.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "cde347012d629e1273083a7d04f6ab6b2d7b567be5a49a7470ef441c8291d8df",
+      "published_sha256": "cde347012d629e1273083a7d04f6ab6b2d7b567be5a49a7470ef441c8291d8df",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/diagnose_uv_coordinates.py",
+      "source_commit": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "source_sha256": "5fdbe472f4bf232cace84d7e2a54d5a9ba20b12ac2976ce198839350ecf3c203",
+      "published_sha256": "5fdbe472f4bf232cace84d7e2a54d5a9ba20b12ac2976ce198839350ecf3c203",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/diagnose_triangle_residuals.py",
+      "source_commit": "2ae0f33d8f8e7652b3b089f3e31dc5838c01e2e6",
+      "source_sha256": "fbe5d8c1c964dea3aed81e0c007cfb6c5fcf5cd9dfa275e16dd12220ffa31141",
+      "published_sha256": "fbe5d8c1c964dea3aed81e0c007cfb6c5fcf5cd9dfa275e16dd12220ffa31141",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/test_primitive_uv.py",
+      "source_commit": "d60a3a2b55814f07074f9d2b79c10b1487b0c06a",
+      "source_sha256": "edaf1983ca3006ea8fb3c8ee7558aad41e02c215c6c180c6e46a46ee669bbfc2",
+      "published_sha256": "edaf1983ca3006ea8fb3c8ee7558aad41e02c215c6c180c6e46a46ee669bbfc2",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/reconcile_uv_draws.py",
+      "source_commit": "71c07e1eaad9be6b06060e3e5322ae6386eeb7be",
+      "source_sha256": "1851cb0fbee37a04dd3d5ee6d7a0e5d0691c59ee41a3e160592f8218a296e5b9",
+      "published_sha256": "1851cb0fbee37a04dd3d5ee6d7a0e5d0691c59ee41a3e160592f8218a296e5b9",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/prepare_matched_reference.py",
+      "source_commit": "0996318c884c385c5184cfac0691645a8f1283bf",
+      "source_sha256": "9b6cf1db27073f22aceb5d5efd894ac5c5b29d59edb039526097ea3f851917f8",
+      "published_sha256": "9b6cf1db27073f22aceb5d5efd894ac5c5b29d59edb039526097ea3f851917f8",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/render_matched_reference_blender.py",
+      "source_commit": "0996318c884c385c5184cfac0691645a8f1283bf",
+      "source_sha256": "9c6a93ef15249719298ad66bf6c5c064bf2d4539c93283b3d14cdb28cea9fc74",
+      "published_sha256": "9c6a93ef15249719298ad66bf6c5c064bf2d4539c93283b3d14cdb28cea9fc74",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/score_matched_reference.py",
+      "source_commit": "0996318c884c385c5184cfac0691645a8f1283bf",
+      "source_sha256": "8acce02a7db7fd6573f0c283363b263c8442773591584cb46293708c6ab3f10b",
+      "published_sha256": "8acce02a7db7fd6573f0c283363b263c8442773591584cb46293708c6ab3f10b",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/preview_frame_fit.py",
+      "source_commit": "d57d8f28e45271472f724adea0be473c5d075b77",
+      "source_sha256": "80229ba9176721a9f0dba1e7af7cc6354bb2f0066b1ae4b8741c3822489f99ca",
+      "published_sha256": "80229ba9176721a9f0dba1e7af7cc6354bb2f0066b1ae4b8741c3822489f99ca",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/build_fitted_catalog_host.py",
+      "source_commit": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+      "source_sha256": "5a47fa5c7566acd5c17f59d4b80f9893fa3144356cd6417facae9907c09518b7",
+      "published_sha256": "5a47fa5c7566acd5c17f59d4b80f9893fa3144356cd6417facae9907c09518b7",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Pruebas, evidencia de UV, comparacion y host aislado"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoReusePilot/compare_family.py",
+      "source_commit": "2be5f9d91c1907b25a313ad876762e584c3d1829",
+      "source_sha256": "cf2aa05b36bc5e64a0eff7df0b9e2797dad953a2c591fc304e9e0057fc4bf03f",
+      "published_sha256": "cf2aa05b36bc5e64a0eff7df0b9e2797dad953a2c591fc304e9e0057fc4bf03f",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Comparador DX11 A/B"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoKoffingClose/ModernLight/light.hlsl",
+      "source_commit": "dae9a4a5ade809f5822a616a61b4cc5e7e0d36af",
+      "source_sha256": "5e8ebfec8b95bff86d6eeb49ad793cf59d2449d8f97b6ce0f6be873de0a10f1c",
+      "published_sha256": "5e8ebfec8b95bff86d6eeb49ad793cf59d2449d8f97b6ce0f6be873de0a10f1c",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Adaptador HLSL y configuracion de luz del piloto; no bibliotecas"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoKoffingClose/ModernLight/light_env.h",
+      "source_commit": "dae9a4a5ade809f5822a616a61b4cc5e7e0d36af",
+      "source_sha256": "e83dcb2be2315200909fee21991b2e3092113361750ae949e2c6899fb556d296",
+      "published_sha256": "e83dcb2be2315200909fee21991b2e3092113361750ae949e2c6899fb556d296",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Adaptador HLSL y configuracion de luz del piloto; no bibliotecas"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoKoffingClose/DiligentPilot/interop.cpp",
+      "source_commit": "faedcc4b653877604b4e67d64d57b38420d9e833",
+      "source_sha256": "28511334e3f46762b9700b34dc935b1bb170b3ae965e3e280ccd7a9b6e369d6a",
+      "published_sha256": "28511334e3f46762b9700b34dc935b1bb170b3ae965e3e280ccd7a9b6e369d6a",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interop DX11 y ABI; no dependencias externas"
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoKoffingClose/DiligentPilot/mesh_abi.h",
+      "source_commit": "678f021ccbd79800ceaa4450309866d96ca9a969",
+      "source_sha256": "ee7dce23bc897190057fd7b30928f209900cd47828c3f17b4fd6f49191277f3b",
+      "published_sha256": "ee7dce23bc897190057fd7b30928f209900cd47828c3f17b4fd6f49191277f3b",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Interop DX11 y ABI; no dependencias externas"
+    },
+    {
+      "path": "hd004/Continuidad/Campaign005A/LiveEditor004/overlay/editor_overlay.cpp",
+      "source_commit": "96de041a1a3e8af7d1f06ab622c30c05a8745c1d",
+      "source_sha256": "b2ffb393ac892c71e588a3d7f491a1a7b2c45d33f4893ea7f8a5e00d89d7c0d8",
+      "published_sha256": "b2ffb393ac892c71e588a3d7f491a1a7b2c45d33f4893ea7f8a5e00d89d7c0d8",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Controles del editor de laboratorio"
+    },
+    {
+      "path": "hd004/Renderer/native_roles_dx11.cpp",
+      "source_commit": "81c242234026695ef55ee709c2904dc146b71aeb",
+      "source_sha256": "31ccc994efc1b4a3d316500173cba47db6e61c44b366bf75772f3c31ff7a99fe",
+      "published_sha256": "31ccc994efc1b4a3d316500173cba47db6e61c44b366bf75772f3c31ff7a99fe",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Renderer experimental, pose y estado DX11"
+    },
+    {
+      "path": "hd004/Renderer/pose_sampler.hpp",
+      "source_commit": "881161a75fd17e1976794ffbca735dece8b75d7f",
+      "source_sha256": "c16b5e3db9ec2c53f60680ae2fc6836f62d89461e9e9e3b111c96f1a9434e63e",
+      "published_sha256": "c16b5e3db9ec2c53f60680ae2fc6836f62d89461e9e9e3b111c96f1a9434e63e",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Renderer experimental, pose y estado DX11"
+    },
+    {
+      "path": "hd004/Renderer/material_state_dx11.hpp",
+      "source_commit": "881161a75fd17e1976794ffbca735dece8b75d7f",
+      "source_sha256": "8f958203b4db6f0d45dc4f549ccff4634e5cdddb792b39980bf52d1b4307855f",
+      "published_sha256": "8f958203b4db6f0d45dc4f549ccff4634e5cdddb792b39980bf52d1b4307855f",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Renderer experimental, pose y estado DX11"
+    },
+    {
+      "path": "hd004/Renderer/scoped_pipeline_dx11.hpp",
+      "source_commit": "881161a75fd17e1976794ffbca735dece8b75d7f",
+      "source_sha256": "62270743aeae8ea8fe7b6d5c587a3d47413e97c5da23c7da30a70a7243a49610",
+      "published_sha256": "62270743aeae8ea8fe7b6d5c587a3d47413e97c5da23c7da30a70a7243a49610",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Renderer experimental, pose y estado DX11"
+    },
+    {
+      "path": "hd004/Renderer/vertex_streams.hpp",
+      "source_commit": "881161a75fd17e1976794ffbca735dece8b75d7f",
+      "source_sha256": "8bb1c3c4e623cd5ccd7e318007597241ab4fcfad951c24111686aa25c62ff0a0",
+      "published_sha256": "8bb1c3c4e623cd5ccd7e318007597241ab4fcfad951c24111686aa25c62ff0a0",
+      "redacted": false,
+      "date": "2026-12-07",
+      "purpose": "Renderer experimental, pose y estado DX11"
+    }
+  ]
+}
