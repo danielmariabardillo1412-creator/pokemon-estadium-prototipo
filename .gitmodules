@@ -1,6 +1,0 @@
-[submodule "libultraship"]
-	path = libultraship
-	url = https://github.com/team-hippodrome/libultraship
-[submodule "hippodrome-utils"]
-	path = hippodrome-utils
-	url = https://github.com/team-hippodrome/hippodrome-utils
