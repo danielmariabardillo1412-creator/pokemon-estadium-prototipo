@@ -1,0 +1,29 @@
+{
+  "dex": 98,
+  "host_sha256": "d717ecbd81bb189b5a547e6ee2a4d2954af31357b31ccfb45ebc177ba730dfb9",
+  "dll_sha256": "5f525ecd3911566e1cff72bae3c8d74fa2ced730d0a31632bee6fca1c5b0a8df",
+  "source_sha256": "75af1cf2a83c905f8dffa3c52143058d6ca5c2f43541e051000b3a31d0f73508",
+  "geometry_sha256": "1ad4c00641f4720f6b7842895a18cdf4d79724eef8ccd64f83a04e4c39c0ef75",
+  "fit": {
+    "model_scale": 0.009160783278672887,
+    "model_translation": [
+      0.0,
+      261.4884537674649,
+      -44.24395070290268
+    ],
+    "center": [
+      0.0,
+      0.38216682327265517,
+      0.029255636036396027
+    ],
+    "radius": 0.6610861027818773,
+    "renderer_origin": [
+      0.0,
+      -0.00213204,
+      0.00382167
+    ],
+    "renderer_units": 189892.234,
+    "points": 3788
+  },
+  "scope": "build only"
+}

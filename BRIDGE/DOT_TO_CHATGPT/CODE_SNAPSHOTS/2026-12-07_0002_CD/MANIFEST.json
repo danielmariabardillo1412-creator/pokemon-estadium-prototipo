@@ -1,0 +1,29 @@
+{
+  "baseline": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "files": [
+    {
+      "origin": "isolated/0002/CD/coverage_uv_0002.py",
+      "path": "coverage_uv_0002.py",
+      "source_sha256": "90a54c0c29cb63cb0ac6c12034062b226523ded7df875e63615a6484f3d96d66",
+      "published_sha256": "affb192521d6abf20af7fd99750eec79adb3f1a6b499e690824930693e3207d8"
+    },
+    {
+      "origin": "isolated/0002/CD/test_coverage_uv_0002.py",
+      "path": "test_coverage_uv_0002.py",
+      "source_sha256": "00fd0d5b7bf24c20aba347f4764020c1ec210b7a9edf55df8883c43d8636917e",
+      "published_sha256": "00fd0d5b7bf24c20aba347f4764020c1ec210b7a9edf55df8883c43d8636917e"
+    },
+    {
+      "origin": "isolated/0002/CD/diagnose_uv_coordinates.py",
+      "path": "diagnose_uv_coordinates.py",
+      "source_sha256": "c1a4f1ee3a44dfad232d3e09c117f51077055e3830aee91fdbb292a306920a3c",
+      "published_sha256": "fa83f93dd19363d80fd741bb9781736790aa113b3f4034fa01a49c051db6b6cc"
+    },
+    {
+      "origin": "isolated/0002/CD/fit_draw_probe.py",
+      "path": "fit_draw_probe.py",
+      "source_sha256": "aeecfa84f2ae0eca059c245721e8f5bb90d7f52a12669805762f16aa260a0ed8",
+      "published_sha256": "a23ca9cc3eba02482db3935fac53ee1289fa623add1a7a3eb2a73f092041be96"
+    }
+  ]
+}

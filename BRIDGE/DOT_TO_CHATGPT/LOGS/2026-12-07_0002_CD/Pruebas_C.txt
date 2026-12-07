@@ -1,0 +1,27 @@
+test_bad_offset (test_coverage_uv_0002.Fixtures.test_bad_offset) ... ok
+test_bad_stride (test_coverage_uv_0002.Fixtures.test_bad_stride) ... ok
+test_coincident_position_distinct_uv (test_coverage_uv_0002.Fixtures.test_coincident_position_distinct_uv) ... ok
+test_duplicate_node (test_coverage_uv_0002.Fixtures.test_duplicate_node) ... ok
+test_duplicate_or_missing_triangle_not_bijective (test_coverage_uv_0002.Fixtures.test_duplicate_or_missing_triangle_not_bijective) ... ok
+test_exact_and_axis_flip (test_coverage_uv_0002.Fixtures.test_exact_and_axis_flip) ... ok
+test_exact_discovery_distinct_maps (test_coverage_uv_0002.Fixtures.test_exact_discovery_distinct_maps) ... ok
+test_identical_maps_are_ambiguous (test_coverage_uv_0002.Fixtures.test_identical_maps_are_ambiguous) ... ok
+test_invalid_index (test_coverage_uv_0002.Fixtures.test_invalid_index) ... ok
+test_material_wrong (test_coverage_uv_0002.Fixtures.test_material_wrong) ... ok
+test_missing_object (test_coverage_uv_0002.Fixtures.test_missing_object) ... ok
+test_multilayer_without_proof (test_coverage_uv_0002.Fixtures.test_multilayer_without_proof) ... ok
+test_non_skinned_different_space (test_coverage_uv_0002.Fixtures.test_non_skinned_different_space) ... ok
+test_nonindexed (test_coverage_uv_0002.Fixtures.test_nonindexed) ... ok
+test_source_pose_diff (test_coverage_uv_0002.Fixtures.test_source_pose_diff) ... ok
+test_sparse (test_coverage_uv_0002.Fixtures.test_sparse) ... ok
+test_two_candidates_ambiguous (test_coverage_uv_0002.Fixtures.test_two_candidates_ambiguous) ... ok
+test_unreachable_mesh (test_coverage_uv_0002.Fixtures.test_unreachable_mesh) ... ok
+test_uv1_explicit (test_coverage_uv_0002.Fixtures.test_uv1_explicit) ... ok
+test_winding_inverted (test_coverage_uv_0002.Fixtures.test_winding_inverted) ... ok
+test_wrong_topology (test_coverage_uv_0002.Fixtures.test_wrong_topology) ... ok
+test_wrong_uv (test_coverage_uv_0002.Fixtures.test_wrong_uv) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.026s
+
+OK

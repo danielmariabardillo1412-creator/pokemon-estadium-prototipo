@@ -1,0 +1,113 @@
+{
+  "source_commit": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "scope": "Requested dependency checklist and direct paths, not full transitive dependency closure",
+  "dependencies": [
+    {
+      "path": "hd004/Continuidad/BiochaoMaterialGraph/extract_sample.py",
+      "git_last_change": "db0cdb29376c4872b6a9e640662521a837b482f5",
+      "sha256": "986d698020e7fa56cc2384684a7f53831b6ac836925b6084a85e32517a3909b7",
+      "consumer": "BiochaoPhase03/extract.py",
+      "role": "Read Blender material nodes and image metadata",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoAudit/blend_inventory.py",
+      "git_last_change": "05f34c4aa868bf863fff2f5ceaad74da3d77dfde",
+      "sha256": "15dd557b72314962447778681481fe2a0dbcc8dd37013e38b007062e5c42fb10",
+      "consumer": "BiochaoPhase03/extract.py; BiochaoMaterialGraph/extract_sample.py",
+      "role": "Blender inventory and export context",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03B/run.py",
+      "git_last_change": "2be5f9d91c1907b25a313ad876762e584c3d1829",
+      "sha256": "91159b4496da14ed7487e9ede5a8faef42947c0e870d44a92301e39299a0acd0",
+      "consumer": "BiochaoPhase03C/run_mix.py; run_channel_diagnosis.py",
+      "role": "Guarded runner and registry for QA batches",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoDX11/compare_koffing.py",
+      "git_last_change": "4b3658ce3952248c42962181dc2ef07d445338ef",
+      "sha256": "998b2beb4d30602410db7b1dd809b0ecc4067128d999d7d8628511cb9d444fff",
+      "consumer": "BiochaoReusePilot/compare_family.py; BiochaoDX11/compare_catalog.py",
+      "role": "Preview fixture staging helper",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoDX11/compare_catalog.py",
+      "git_last_change": "4b3658ce3952248c42962181dc2ef07d445338ef",
+      "sha256": "1b8c8d83c8546c720904abc96c36ba15d4ed118b597483cacacdb08f2261b955",
+      "consumer": "BiochaoReusePilot/compare_family.py",
+      "role": "Catalog host location and DX11 compare helpers",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoKoffingClose/DiligentPilot/mesh.cpp",
+      "git_last_change": "7e72e2820ab6d5610fdc84c44936b54ba9277762",
+      "sha256": "0c2327d8cfd4b9ffa8e37237d0f7132cfba63c8ae177e2cdb466ea8bdfe39ba3",
+      "consumer": "Diligent interop pilot; not imported by baseline compare_family.py",
+      "role": "Optional Diligent DX11 resource/draw implementation",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Renderer/hd_scene.hpp",
+      "git_last_change": "6ecff1919d54fe9040d515302e7703c6cea7573f",
+      "sha256": "dda51d9306fb58b181e7c61ca78bfa01e0dca22c062c2eaf4c48cc43ac01ca2a",
+      "consumer": "HD scene loader; fastgltf/core.hpp and tools.hpp",
+      "role": "GLB scene tables and policies",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Renderer/texture_binding.hpp",
+      "git_last_change": "881161a75fd17e1976794ffbca735dece8b75d7f",
+      "sha256": "51ed6296fa380221c2c2fbb37e07655a9a5a71db411ed166b82b49beb7b315e3",
+      "consumer": "Renderer/hd_scene.hpp",
+      "role": "fastgltf texture binding metadata",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03/run_phase03.py",
+      "git_last_change": "1bcd4c6b297455091a31abff09bcf890b3537156",
+      "sha256": "b0854c0a11e7486cdc64ef748a04a44983be0ee73b6e400f5df97a321c8d43b5",
+      "consumer": "BiochaoPhase03B/run.py",
+      "role": "Phase 03 artifact paths, budgets and source checks",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03/route_b_pass.py",
+      "git_last_change": "4077997049de6d105eea36d6a00854520a99321b",
+      "sha256": "9fee0324c7baae6f5ea97903a191911e1a7987bfd096211d7e0969234a8f826a",
+      "consumer": "BiochaoPhase03B/run.py",
+      "role": "Shared experimental material compare entry point",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    },
+    {
+      "path": "hd004/Continuidad/BiochaoPhase03C/diagnose_uv_coordinates.py",
+      "git_last_change": "cd2789bf6d5a15c367cb7c9958396eeb662a1eae",
+      "sha256": "5fdbe472f4bf232cace84d7e2a54d5a9ba20b12ac2976ce198839350ecf3c203",
+      "consumer": "BiochaoPhase03C/run_channel_diagnosis.py",
+      "role": "UV/triangle extraction used by coverage fixtures",
+      "copied_unmodified": false,
+      "why": "Reference located and hashed; bridge not a standalone host build. Redistribution audit or complete dependency closure pending."
+    }
+  ],
+  "diagnostic_dependencies": {
+    "SciPy": "1.18.1",
+    "Pillow": "12.2.0",
+    "Blender": "5.1.2 ec6e62d40fa9",
+    "NumPy": "2.4.4",
+    "Python": "3.12.10",
+    "OS": "Windows 10 19045"
+  }
+}
