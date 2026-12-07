@@ -1,0 +1,583 @@
+[
+  {
+    "label": "0_0",
+    "yaw": 0,
+    "both": 40986,
+    "positive_id_agreement": 40984,
+    "different_ids": 0,
+    "excluded_id_mix_or_unknown": 2,
+    "color_fail_total": 149,
+    "color_fail_same_id": 149,
+    "color_fail_different_id": 0,
+    "color_fail_id_excluded": 0,
+    "per_material": [
+      {
+        "material": "BodySpc",
+        "program": 1,
+        "metrics": {
+          "pixels": 39636,
+          "within_2": 0.997628418609345,
+          "mae": [
+            0.056463820768997884,
+            0.04871833686547583,
+            0.06234231506711071
+          ],
+          "max": [
+            13,
+            15,
+            14
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 0.0,
+            "95": 1.0,
+            "99": 2.0
+          }
+        },
+        "worst": [
+          {
+            "x": 389,
+            "y": 457,
+            "dx": [
+              101,
+              128,
+              49
+            ],
+            "blender": [
+              114,
+              143,
+              63
+            ]
+          },
+          {
+            "x": 403,
+            "y": 435,
+            "dx": [
+              138,
+              168,
+              83
+            ],
+            "blender": [
+              129,
+              159,
+              76
+            ]
+          },
+          {
+            "x": 496,
+            "y": 435,
+            "dx": [
+              138,
+              168,
+              83
+            ],
+            "blender": [
+              129,
+              159,
+              76
+            ]
+          }
+        ]
+      },
+      {
+        "material": "Eye",
+        "program": 2,
+        "metrics": {
+          "pixels": 1348,
+          "within_2": 0.9591988130563798,
+          "mae": [
+            0.24777448071216618,
+            0.1980712166172107,
+            0.4332344213649852
+          ],
+          "max": [
+            13,
+            12,
+            14
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 1.0,
+            "95": 2.0,
+            "99": 7.529999999999973
+          }
+        },
+        "worst": [
+          {
+            "x": 385,
+            "y": 278,
+            "dx": [
+              124,
+              143,
+              89
+            ],
+            "blender": [
+              118,
+              141,
+              75
+            ]
+          },
+          {
+            "x": 514,
+            "y": 278,
+            "dx": [
+              124,
+              143,
+              89
+            ],
+            "blender": [
+              119,
+              141,
+              75
+            ]
+          },
+          {
+            "x": 517,
+            "y": 286,
+            "dx": [
+              136,
+              133,
+              136
+            ],
+            "blender": [
+              123,
+              121,
+              123
+            ]
+          }
+        ]
+      }
+    ],
+    "image_hashes": {
+      "DX_color": "6f9a0993d9a27fbb05f1bff645397dcbe97d5cfd34e3756d608566f116218dc1",
+      "DX_ID": "d8055458f0eb5c606c4d1b225f13a4a16fa1aec8a97c63b9639d4ca42aeb91fc",
+      "BL_color": "8705e368c726e3c731c8d59b80062cd3404581c39e0a165cc04de3233ff39485",
+      "BL_ID": "82b67ea91702db07a9128cf11f20ad67d77c48a83354cf80a0cb2d542ba595c9"
+    }
+  },
+  {
+    "label": "1_0",
+    "yaw": 47,
+    "both": 50031,
+    "positive_id_agreement": 50029,
+    "different_ids": 0,
+    "excluded_id_mix_or_unknown": 2,
+    "color_fail_total": 206,
+    "color_fail_same_id": 206,
+    "color_fail_different_id": 0,
+    "color_fail_id_excluded": 0,
+    "per_material": [
+      {
+        "material": "BodySpc",
+        "program": 1,
+        "metrics": {
+          "pixels": 46328,
+          "within_2": 0.9978630633742014,
+          "mae": [
+            0.05111379727162839,
+            0.04310568122949404,
+            0.05653168710067346
+          ],
+          "max": [
+            15,
+            17,
+            12
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 0.0,
+            "95": 1.0,
+            "99": 2.0
+          }
+        },
+        "worst": [
+          {
+            "x": 281,
+            "y": 380,
+            "dx": [
+              181,
+              215,
+              115
+            ],
+            "blender": [
+              166,
+              198,
+              103
+            ]
+          },
+          {
+            "x": 422,
+            "y": 440,
+            "dx": [
+              143,
+              169,
+              83
+            ],
+            "blender": [
+              133,
+              159,
+              75
+            ]
+          },
+          {
+            "x": 360,
+            "y": 459,
+            "dx": [
+              181,
+              215,
+              118
+            ],
+            "blender": [
+              172,
+              205,
+              111
+            ]
+          }
+        ]
+      },
+      {
+        "material": "Eye",
+        "program": 2,
+        "metrics": {
+          "pixels": 3701,
+          "within_2": 0.9710888948932721,
+          "mae": [
+            0.18400432315590382,
+            0.16022696568495,
+            0.2958659821669819
+          ],
+          "max": [
+            9,
+            10,
+            17
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 1.0,
+            "95": 2.0,
+            "99": 6.0
+          }
+        },
+        "worst": [
+          {
+            "x": 365,
+            "y": 300,
+            "dx": [
+              151,
+              165,
+              117
+            ],
+            "blender": [
+              145,
+              161,
+              100
+            ]
+          },
+          {
+            "x": 371,
+            "y": 278,
+            "dx": [
+              142,
+              157,
+              115
+            ],
+            "blender": [
+              136,
+              154,
+              101
+            ]
+          },
+          {
+            "x": 372,
+            "y": 278,
+            "dx": [
+              121,
+              140,
+              89
+            ],
+            "blender": [
+              116,
+              138,
+              75
+            ]
+          }
+        ]
+      }
+    ],
+    "image_hashes": {
+      "DX_color": "729907d59124ff5ee3b1165a68b1404d2927dd3252ddedc64b64471daf05a5d6",
+      "DX_ID": "35057affd0024cba247c0574f0001b4c6db8c780acd27b1f5cde1f6abbb54446",
+      "BL_color": "7a19485228f9d936d39d84fe5e99d0379f9c501523d95b9ef5d5d2435d2e460c",
+      "BL_ID": "a46b04d8cf212ac08fee1f2f1b5a1c0b9927b38ac0b0d44066aa60230cd9cb4a"
+    }
+  },
+  {
+    "label": "2_0",
+    "yaw": 135,
+    "both": 42683,
+    "positive_id_agreement": 42680,
+    "different_ids": 0,
+    "excluded_id_mix_or_unknown": 3,
+    "color_fail_total": 71,
+    "color_fail_same_id": 71,
+    "color_fail_different_id": 0,
+    "color_fail_id_excluded": 0,
+    "per_material": [
+      {
+        "material": "BodySpc",
+        "program": 1,
+        "metrics": {
+          "pixels": 41381,
+          "within_2": 0.9989125444044368,
+          "mae": [
+            0.030883738913994346,
+            0.025760614774896693,
+            0.032937821705613685
+          ],
+          "max": [
+            22,
+            23,
+            18
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 0.0,
+            "95": 0.0,
+            "99": 1.0
+          }
+        },
+        "worst": [
+          {
+            "x": 316,
+            "y": 299,
+            "dx": [
+              118,
+              149,
+              67
+            ],
+            "blender": [
+              140,
+              172,
+              85
+            ]
+          },
+          {
+            "x": 491,
+            "y": 415,
+            "dx": [
+              135,
+              164,
+              77
+            ],
+            "blender": [
+              130,
+              160,
+              73
+            ]
+          },
+          {
+            "x": 550,
+            "y": 487,
+            "dx": [
+              144,
+              173,
+              85
+            ],
+            "blender": [
+              139,
+              168,
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "material": "Eye",
+        "program": 2,
+        "metrics": {
+          "pixels": 1299,
+          "within_2": 0.9799846035411856,
+          "mae": [
+            0.1562740569668976,
+            0.13394919168591224,
+            0.2040030792917629
+          ],
+          "max": [
+            11,
+            12,
+            11
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 1.0,
+            "95": 1.0,
+            "99": 4.0
+          }
+        },
+        "worst": [
+          {
+            "x": 325,
+            "y": 278,
+            "dx": [
+              100,
+              99,
+              100
+            ],
+            "blender": [
+              89,
+              87,
+              89
+            ]
+          },
+          {
+            "x": 333,
+            "y": 288,
+            "dx": [
+              154,
+              173,
+              123
+            ],
+            "blender": [
+              150,
+              170,
+              112
+            ]
+          },
+          {
+            "x": 321,
+            "y": 269,
+            "dx": [
+              148,
+              160,
+              127
+            ],
+            "blender": [
+              144,
+              158,
+              117
+            ]
+          }
+        ]
+      }
+    ],
+    "image_hashes": {
+      "DX_color": "d9f43c0e0b02aeb0eeaf270f27935d1ecc9e84d33744c278679be2855961d4d4",
+      "DX_ID": "b3aa3fdbc039da884b3b7969eaefb1379e5baf1f032e16397ba1ef67c5dc0d87",
+      "BL_color": "701f059f77dfc85a14ef93baacab4c38787d26be19a8f21f0b7c90efc4da7cf9",
+      "BL_ID": "74b944045aebe7bb615908b566887cddabc6f561eb1499f17ed366c1c6016c8e"
+    }
+  },
+  {
+    "label": "3_0",
+    "yaw": 180,
+    "both": 31156,
+    "positive_id_agreement": 31155,
+    "different_ids": 0,
+    "excluded_id_mix_or_unknown": 1,
+    "color_fail_total": 17,
+    "color_fail_same_id": 17,
+    "color_fail_different_id": 0,
+    "color_fail_id_excluded": 0,
+    "per_material": [
+      {
+        "material": "BodySpc",
+        "program": 1,
+        "metrics": {
+          "pixels": 30965,
+          "within_2": 0.9994509930566768,
+          "mae": [
+            0.01847246891651865,
+            0.01627644114322622,
+            0.019344421120620056
+          ],
+          "max": [
+            9,
+            9,
+            7
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 0.0,
+            "95": 0.0,
+            "99": 1.0
+          }
+        },
+        "worst": [
+          {
+            "x": 414,
+            "y": 469,
+            "dx": [
+              117,
+              147,
+              62
+            ],
+            "blender": [
+              126,
+              156,
+              69
+            ]
+          },
+          {
+            "x": 485,
+            "y": 469,
+            "dx": [
+              117,
+              147,
+              62
+            ],
+            "blender": [
+              126,
+              156,
+              69
+            ]
+          },
+          {
+            "x": 428,
+            "y": 421,
+            "dx": [
+              129,
+              161,
+              75
+            ],
+            "blender": [
+              124,
+              156,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "material": "Eye",
+        "program": 2,
+        "metrics": {
+          "pixels": 190,
+          "within_2": 1.0,
+          "mae": [
+            0.07894736842105263,
+            0.04736842105263158,
+            0.05263157894736842
+          ],
+          "max": [
+            2,
+            1,
+            1
+          ],
+          "percentiles": {
+            "50": 0.0,
+            "90": 1.0,
+            "95": 1.0,
+            "99": 1.1099999999999852
+          }
+        },
+        "worst": []
+      }
+    ],
+    "image_hashes": {
+      "DX_color": "286d70e1fa080e0e7e7dc37b4451f1db98573453badd1b016cd0c622ce883b39",
+      "DX_ID": "8c3c13b4e31eb20a2ace18adf24c06e607382cacaca347001a67a63a6c11f517",
+      "BL_color": "8e6dc6f32a1844457468749f0f64c305095a7cdced3a28ccbd9d6cc90f598419",
+      "BL_ID": "32173704b648602ec3c645f52769c87f51e14d9317935e050c0e29d37943fd32"
+    }
+  }
+]

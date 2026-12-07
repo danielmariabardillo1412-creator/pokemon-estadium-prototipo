@@ -1,0 +1,193 @@
+{
+  "scope": "three controls, bind/rest pose only",
+  "passed_synthetic": {
+    "0002A": 22,
+    "0002B": 13,
+    "0002C": 22,
+    "0003": 35
+  },
+  "total_synthetic": 92,
+  "dx11_capture_count": 72,
+  "drawindexed_submissions_all_passes": 288,
+  "drawindexed_per_pass": 48,
+  "blender_capture_count": 52,
+  "geometric_matched_sampling": "PASS for twelve views",
+  "visual_final": "PARTIAL",
+  "protected_exe_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "species": [
+    {
+      "dex": 10,
+      "name": "Caterpie",
+      "views": [
+        {
+          "yaw": 0,
+          "expected": 6,
+          "real": 6,
+          "projection_px": 9.048126935340406e-05,
+          "cross_camera_iou": 0.9930557607635708,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 0,
+          "default_base": 0.9409310424126942,
+          "matched_before_candidate": 0.9874634350188048,
+          "matched_after_candidate": 0.9997749847311067
+        },
+        {
+          "yaw": 47,
+          "expected": 6,
+          "real": 6,
+          "projection_px": 0.0002947939718354122,
+          "cross_camera_iou": 0.9933621849230949,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 0.9999705639938773,
+          "different_alpha_bytes": 2,
+          "default_base": 0.9129002804408791,
+          "matched_before_candidate": 0.9719244512506381,
+          "matched_after_candidate": 0.9997128637059725
+        },
+        {
+          "yaw": 135,
+          "expected": 6,
+          "real": 6,
+          "projection_px": 0.0002501921277831907,
+          "cross_camera_iou": 0.9938643462739848,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 0.9999719400639766,
+          "different_alpha_bytes": 2,
+          "default_base": 0.9390842445328031,
+          "matched_before_candidate": 0.9776892914678258,
+          "matched_after_candidate": 0.9998176236359768
+        },
+        {
+          "yaw": 180,
+          "expected": 6,
+          "real": 6,
+          "projection_px": 0.00015550055322845362,
+          "cross_camera_iou": 0.9941357162803686,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 1,
+          "default_base": 0.9718787579784773,
+          "matched_before_candidate": 0.9895134481716531,
+          "matched_after_candidate": 0.999909338168631
+        }
+      ]
+    },
+    {
+      "dex": 11,
+      "name": "Metapod",
+      "views": [
+        {
+          "yaw": 0,
+          "expected": 2,
+          "real": 2,
+          "projection_px": 9.283270145488132e-05,
+          "cross_camera_iou": 0.9957885968159941,
+          "true_strict_pass": true,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 0,
+          "default_base": 0.9320366754813039,
+          "matched_before_candidate": 0.9963646123066413,
+          "matched_after_candidate": 0.9963646123066413
+        },
+        {
+          "yaw": 47,
+          "expected": 2,
+          "real": 2,
+          "projection_px": 0.0002601572402320298,
+          "cross_camera_iou": 0.9964684438368648,
+          "true_strict_pass": true,
+          "equal_sampling_iou": 0.9999809458481003,
+          "different_alpha_bytes": 2,
+          "default_base": 0.9360276855824496,
+          "matched_before_candidate": 0.9958825528172534,
+          "matched_after_candidate": 0.9958825528172534
+        },
+        {
+          "yaw": 135,
+          "expected": 2,
+          "real": 2,
+          "projection_px": 0.0002258385065099008,
+          "cross_camera_iou": 0.9949493835601332,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 0.9999556678636343,
+          "different_alpha_bytes": 2,
+          "default_base": 0.9592477234361254,
+          "matched_before_candidate": 0.9983365742801584,
+          "matched_after_candidate": 0.9983365742801584
+        },
+        {
+          "yaw": 180,
+          "expected": 2,
+          "real": 2,
+          "projection_px": 0.0001206235920632673,
+          "cross_camera_iou": 0.9954450846128322,
+          "true_strict_pass": true,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 0,
+          "default_base": 0.9719714499885931,
+          "matched_before_candidate": 0.9994543587110027,
+          "matched_after_candidate": 0.9994543587110027
+        }
+      ]
+    },
+    {
+      "dex": 98,
+      "name": "Krabby",
+      "views": [
+        {
+          "yaw": 0,
+          "expected": 4,
+          "real": 4,
+          "projection_px": 9.197603063084595e-05,
+          "cross_camera_iou": 0.9864076095768254,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 0,
+          "default_base": 0.9628951916234625,
+          "matched_before_candidate": 0.9962548025699803,
+          "matched_after_candidate": 0.9962548025699803
+        },
+        {
+          "yaw": 47,
+          "expected": 4,
+          "real": 4,
+          "projection_px": 0.00028794161137353193,
+          "cross_camera_iou": 0.9873200213308052,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 2,
+          "default_base": 0.960229162816485,
+          "matched_before_candidate": 0.9965846273018556,
+          "matched_after_candidate": 0.9965846273018556
+        },
+        {
+          "yaw": 135,
+          "expected": 4,
+          "real": 4,
+          "projection_px": 0.0002444727368235827,
+          "cross_camera_iou": 0.9868459008827093,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 0.9999707687810582,
+          "different_alpha_bytes": 1,
+          "default_base": 0.9793877477607108,
+          "matched_before_candidate": 0.9990743914981145,
+          "matched_after_candidate": 0.9990743914981145
+        },
+        {
+          "yaw": 180,
+          "expected": 4,
+          "real": 4,
+          "projection_px": 0.00014394157522473045,
+          "cross_camera_iou": 0.9882292594692368,
+          "true_strict_pass": false,
+          "equal_sampling_iou": 1.0,
+          "different_alpha_bytes": 1,
+          "default_base": 0.9824702530584883,
+          "matched_before_candidate": 0.9990066649577032,
+          "matched_after_candidate": 0.9990066649577032
+        }
+      ]
+    }
+  ]
+}

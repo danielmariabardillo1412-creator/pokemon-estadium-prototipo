@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "encoding": "UTF-8 LF",
+  "baseline": "a68a79a728ffa903d857e276a000dd6079890a56",
+  "files": [
+    {
+      "path": "instrument_0003.py",
+      "sha256": "e2b1d3a6484d6cf59c01c5cbba323281a20eef99600c1888e045ba931813e4d3",
+      "source_sha256": "fcae56c0119c9f68d1bbc9a78679f1b5408d882df7dbb84443d6fdaf008c0614",
+      "origin": "Stadium03C-0003/instrument_0003.py"
+    },
+    {
+      "path": "run_audit_0003.py",
+      "sha256": "08f4a304b0e1cdb255abccc355953016a5559fff11b852579e69586c7970dd90",
+      "source_sha256": "d77838453f2ecbb18881b4a939838deff0bec697a6288df09cfcabf89ac24b33",
+      "origin": "Stadium03C-0003/run_audit_0003.py"
+    },
+    {
+      "path": "reference_overlay_0003.py",
+      "sha256": "58c9952128110c84e73a5d569ff72f7ac89b30e7c21a41d31ed97ce1859b3255",
+      "source_sha256": "a2c8625978c15d3e48b7c0127ca7e798889f0bc232bd58397f3b0c311fbea8bc",
+      "origin": "Stadium03C-0003/reference_overlay_0003.py"
+    },
+    {
+      "path": "render_controls_0003.py",
+      "sha256": "69a2f63017e7409c65a267f3285cbacb9bc0d4154dc98089ba8a1bad97399d92",
+      "source_sha256": "c7147c0173166dca30cbaca73eb579f93cac05641c7ca39ea65f44c9eaba89a9",
+      "origin": "Stadium03C-0003/render_controls_0003.py"
+    },
+    {
+      "path": "metrics_0003.py",
+      "sha256": "3f82409f82db0caece29ceae3f7b353844d2583846b850cb9aafbfa7520d4d99",
+      "source_sha256": "96c57620e06e0ffd3659ff3dac2597a1f6856237014d82844b6deb55ee21368a",
+      "origin": "Stadium03C-0003/metrics_0003.py"
+    },
+    {
+      "path": "raster_fingerprint_0003.py",
+      "sha256": "69c1748f58522c773098ac59d59c2b08be05d03e053558d7392da0eb80858c98",
+      "source_sha256": "09b10a04e48ac0dc7bbd6fb4be7d19a0fd1b9993b2bcb9aa39892b389cc1bcc8",
+      "origin": "Stadium03C-0003/raster_fingerprint_0003.py"
+    },
+    {
+      "path": "dx11_resolve_swatches_0003.cpp",
+      "sha256": "457cfae82f6bc7644ef47f930dc708541992a480603a700fbe2342c46106434d",
+      "source_sha256": "457cfae82f6bc7644ef47f930dc708541992a480603a700fbe2342c46106434d",
+      "origin": "Stadium03C-0003/dx11_resolve_swatches_0003.cpp"
+    },
+    {
+      "path": "test_audit_0003.py",
+      "sha256": "a001210e3906c1a22f68e1392ca28982872722444fdedfe12a8db89e4952a828",
+      "source_sha256": "a001210e3906c1a22f68e1392ca28982872722444fdedfe12a8db89e4952a828",
+      "origin": "Stadium03C-0003/test_audit_0003.py"
+    },
+    {
+      "path": "color_ablation_0003.py",
+      "sha256": "94f5bfe2363df0822c9d370da30cb1093126c967fa11a3d55c2499361ca0b4e6",
+      "source_sha256": "94f5bfe2363df0822c9d370da30cb1093126c967fa11a3d55c2499361ca0b4e6",
+      "origin": "Stadium03C-0003/color_ablation_0003.py"
+    },
+    {
+      "path": "single_sample_host_0003.py",
+      "sha256": "cd86d635afd9f15f825943a4e19b4cef304bbd6ea12d93519e3b2855903cff9f",
+      "source_sha256": "cd86d635afd9f15f825943a4e19b4cef304bbd6ea12d93519e3b2855903cff9f",
+      "origin": "Stadium03C-0003/single_sample_host_0003.py"
+    },
+    {
+      "path": "sampling_2x2_0003.py",
+      "sha256": "ab4178a2d5a9a73f920a8650bff9f70ab1d249623111dda1dd37f6c58c346ff8",
+      "source_sha256": "ab4178a2d5a9a73f920a8650bff9f70ab1d249623111dda1dd37f6c58c346ff8",
+      "origin": "Stadium03C-0003/sampling_2x2_0003.py"
+    },
+    {
+      "path": "id_compare_0003.py",
+      "sha256": "fcd3867ec3d57364fbc7d92ff5cf7ac59f43c85496ada7f3cc1326db9e0c7858",
+      "source_sha256": "fcd3867ec3d57364fbc7d92ff5cf7ac59f43c85496ada7f3cc1326db9e0c7858",
+      "origin": "Stadium03C-0003/id_compare_0003.py"
+    },
+    {
+      "path": "trace_uv_010_0003.py",
+      "sha256": "192ec0a2df6dbfc68c2a48e54c308a4a4ceba361e8f809a03a6e5d63669c0579",
+      "source_sha256": "192ec0a2df6dbfc68c2a48e54c308a4a4ceba361e8f809a03a6e5d63669c0579",
+      "origin": "Stadium03C-0003/trace_uv_010_0003.py"
+    },
+    {
+      "path": "read_uv_landmarks_blender_0003.py",
+      "sha256": "4542f0f11379465afb037c303ee4520a95c00d429cc51db562dc0b449d15a95e",
+      "source_sha256": "4542f0f11379465afb037c303ee4520a95c00d429cc51db562dc0b449d15a95e",
+      "origin": "Stadium03C-0003/read_uv_landmarks_blender_0003.py"
+    },
+    {
+      "path": "filter_order_0003.py",
+      "sha256": "92b22db4fe00d3f711aaa59cc30649b55271bb827f694c5e15c3e87371b2fd10",
+      "source_sha256": "92b22db4fe00d3f711aaa59cc30649b55271bb827f694c5e15c3e87371b2fd10",
+      "origin": "Stadium03C-0003/filter_order_0003.py"
+    },
+    {
+      "path": "filter_candidate_0003.py",
+      "sha256": "08967bdf71617bdfa1c7e0fb8fe8efb73e7312eea4b2e4fcb661695fc22cd5f2",
+      "source_sha256": "22784a88d42c1d9306c64d99843dc431ea9e9320929e4b2876bcd81ee6695232",
+      "origin": "Stadium03C-0003/filter_candidate_0003.py"
+    },
+    {
+      "path": "evaluate_filter_candidate_0003.py",
+      "sha256": "e35c0bb11344afce7b304416ed86e64cbcb6cc6e411374e18b8cc04b9f356a69",
+      "source_sha256": "e35c0bb11344afce7b304416ed86e64cbcb6cc6e411374e18b8cc04b9f356a69",
+      "origin": "Stadium03C-0003/evaluate_filter_candidate_0003.py"
+    },
+    {
+      "path": "contact_0003.py",
+      "sha256": "d6d7d4df766f56012fcaedd9cde53339a3f349fdcf1443568a9314f51f7454cb",
+      "source_sha256": "d6d7d4df766f56012fcaedd9cde53339a3f349fdcf1443568a9314f51f7454cb",
+      "origin": "Stadium03C-0003/contact_0003.py"
+    },
+    {
+      "path": "REPRODUCIR.md",
+      "sha256": "9e71622108ed6bded8bf55b8ad9c74ee6e3cb41bb2727aa17b4dec65b661445c",
+      "source_sha256": "9e71622108ed6bded8bf55b8ad9c74ee6e3cb41bb2727aa17b4dec65b661445c",
+      "origin": "Stadium03C-0003/REPRODUCIR.md"
+    }
+  ]
+}

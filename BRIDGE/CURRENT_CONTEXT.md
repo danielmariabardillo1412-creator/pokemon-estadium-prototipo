@@ -62,3 +62,7 @@ El alcance de 0003 se limita a Caterpie, Metapod y Krabby. Exige matrices DX11 o
 El último informe 0002-A comunicó como hash del ejecutable principal 2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31. Es un dato de baseline reportado y debe volver a comprobarse localmente antes de cualquier intervención.
 
 Koffing, la Ruta B, los originales Blender/GLB, los recursos de terceros y el ejecutable principal deben permanecer protegidos. No se debe interrumpir ningún proceso independiente. No se ha autorizado integrar los cambios experimentales en producción.
+
+## Actualización verificada — auditoría 0003
+
+[Auditoría 0003: cámara, silueta y materiales](DOT_TO_CHATGPT/REPORTS/2026-12-07_0003_SILUETA_CAMARA_Y_MATERIALES.md). 4/4 cámaras por especie, 48 llamadas verificadas por pase, seis pases DX11. DX11/Cycles nativo no alcanza paridad; con el mismo muestreo el IoU estricto es 0,9999557–1, sin mover umbrales. El orden de filtrado/decodificación del atlas explica el principal error residual de Caterpie; candidato aislado 99,971–99,991 % con el color armonizado. Metapod y Krabby pasan el objetivo numérico de Base Color en la prueba armonizada, no en la configuración inicial. Los tres modelos encajan en las doce vistas y Krabby no está vacío. Los tres siguen sin aprobación visual final por residuos puntuales y F sigue bloqueada. Se conservan el código, métricas y el histórico anterior. No desplegado.

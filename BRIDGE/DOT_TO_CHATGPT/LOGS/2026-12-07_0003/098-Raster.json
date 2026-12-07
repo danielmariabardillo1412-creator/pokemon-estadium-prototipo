@@ -1,0 +1,694 @@
+[
+  {
+    "label": "0_0",
+    "yaw": 0,
+    "triangles": 5448,
+    "hypothesis": "D3D11 standard 4x positions, 1/256 fixed-point snap, top-left fill and independently measured resolve bytes; Blender original triangle vertices and measured Blender camera",
+    "matched_sampling": {
+      "dx11": {
+        "pixels": 36505,
+        "bbox": [
+          266,
+          189,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.2907692307692308,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "blender": {
+        "pixels": 36505,
+        "bbox": [
+          266,
+          189,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.2907692307692308,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "strict_iou": 1.0,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 0,
+      "blender_only": 0,
+      "edge_1px_differences": 0,
+      "outside_1px": 0
+    },
+    "center_sampling": {
+      "dx11": {
+        "pixels": 36505,
+        "bbox": [
+          266,
+          189,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.2907692307692308,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "blender": {
+        "pixels": 36844,
+        "bbox": [
+          266,
+          188,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.28923076923076924,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "strict_iou": 0.9907450128918442,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 1,
+      "blender_only": 340,
+      "edge_1px_differences": 341,
+      "outside_1px": 0
+    },
+    "cycles_vs_center": {
+      "dx11": {
+        "pixels": 37004,
+        "bbox": [
+          266,
+          188,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.28923076923076924,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "blender": {
+        "pixels": 36844,
+        "bbox": [
+          266,
+          188,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.28923076923076924,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "strict_iou": 0.9950830744292855,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 171,
+      "blender_only": 11,
+      "edge_1px_differences": 182,
+      "outside_1px": 0
+    },
+    "cycles_vs_matched_sampling": {
+      "dx11": {
+        "pixels": 37004,
+        "bbox": [
+          266,
+          188,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.28923076923076924,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "blender": {
+        "pixels": 36505,
+        "bbox": [
+          266,
+          189,
+          633,
+          458
+        ],
+        "margins": [
+          0.29555555555555557,
+          0.2907692307692308,
+          0.29555555555555557,
+          0.29384615384615387
+        ]
+      },
+      "strict_iou": 0.9864076095768254,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 501,
+      "blender_only": 2,
+      "edge_1px_differences": 503,
+      "outside_1px": 0
+    },
+    "alpha_exact_error": 0,
+    "alpha_hist_dx11": {
+      "0": 547283,
+      "64": 489,
+      "127": 723,
+      "191": 530,
+      "255": 35975
+    },
+    "alpha_hist_matched": {
+      "0": 547283,
+      "64": 489,
+      "127": 723,
+      "191": 530,
+      "255": 35975
+    }
+  },
+  {
+    "label": "1_0",
+    "yaw": 47,
+    "triangles": 5448,
+    "hypothesis": "D3D11 standard 4x positions, 1/256 fixed-point snap, top-left fill and independently measured resolve bytes; Blender original triangle vertices and measured Blender camera",
+    "matched_sampling": {
+      "dx11": {
+        "pixels": 33327,
+        "bbox": [
+          328,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "blender": {
+        "pixels": 33327,
+        "bbox": [
+          328,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "strict_iou": 1.0,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 0,
+      "blender_only": 0,
+      "edge_1px_differences": 0,
+      "outside_1px": 0
+    },
+    "center_sampling": {
+      "dx11": {
+        "pixels": 33327,
+        "bbox": [
+          328,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "blender": {
+        "pixels": 33636,
+        "bbox": [
+          328,
+          183,
+          612,
+          498
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.2323076923076923
+        ]
+      },
+      "strict_iou": 0.9907542289740464,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 1,
+      "blender_only": 310,
+      "edge_1px_differences": 311,
+      "outside_1px": 0
+    },
+    "cycles_vs_center": {
+      "dx11": {
+        "pixels": 33753,
+        "bbox": [
+          327,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36333333333333334,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "blender": {
+        "pixels": 33636,
+        "bbox": [
+          328,
+          183,
+          612,
+          498
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.2323076923076923
+        ]
+      },
+      "strict_iou": 0.9961787967653071,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 123,
+      "blender_only": 6,
+      "edge_1px_differences": 129,
+      "outside_1px": 0
+    },
+    "cycles_vs_matched_sampling": {
+      "dx11": {
+        "pixels": 33753,
+        "bbox": [
+          327,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36333333333333334,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "blender": {
+        "pixels": 33327,
+        "bbox": [
+          328,
+          183,
+          612,
+          497
+        ],
+        "margins": [
+          0.36444444444444446,
+          0.2815384615384615,
+          0.3188888888888889,
+          0.23384615384615384
+        ]
+      },
+      "strict_iou": 0.9873200213308052,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 427,
+      "blender_only": 1,
+      "edge_1px_differences": 428,
+      "outside_1px": 0
+    },
+    "alpha_exact_error": 2,
+    "alpha_hist_dx11": {
+      "0": 550651,
+      "64": 431,
+      "127": 591,
+      "191": 486,
+      "255": 32841
+    },
+    "alpha_hist_matched": {
+      "0": 550651,
+      "64": 433,
+      "127": 589,
+      "191": 486,
+      "255": 32841
+    }
+  },
+  {
+    "label": "2_0",
+    "yaw": 135,
+    "triangles": 5448,
+    "hypothesis": "D3D11 standard 4x positions, 1/256 fixed-point snap, top-left fill and independently measured resolve bytes; Blender original triangle vertices and measured Blender camera",
+    "matched_sampling": {
+      "dx11": {
+        "pixels": 34210,
+        "bbox": [
+          293,
+          185,
+          574,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.3611111111111111,
+          0.23076923076923078
+        ]
+      },
+      "blender": {
+        "pixels": 34209,
+        "bbox": [
+          293,
+          185,
+          574,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.3611111111111111,
+          0.23076923076923078
+        ]
+      },
+      "strict_iou": 0.9999707687810582,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 1,
+      "blender_only": 0,
+      "edge_1px_differences": 1,
+      "outside_1px": 0
+    },
+    "center_sampling": {
+      "dx11": {
+        "pixels": 34210,
+        "bbox": [
+          293,
+          185,
+          574,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.3611111111111111,
+          0.23076923076923078
+        ]
+      },
+      "blender": {
+        "pixels": 34561,
+        "bbox": [
+          293,
+          185,
+          575,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.36,
+          0.23076923076923078
+        ]
+      },
+      "strict_iou": 0.9897289008477274,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 2,
+      "blender_only": 353,
+      "edge_1px_differences": 355,
+      "outside_1px": 0
+    },
+    "cycles_vs_center": {
+      "dx11": {
+        "pixels": 34666,
+        "bbox": [
+          293,
+          185,
+          575,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.36,
+          0.23076923076923078
+        ]
+      },
+      "blender": {
+        "pixels": 34561,
+        "bbox": [
+          293,
+          185,
+          575,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.36,
+          0.23076923076923078
+        ]
+      },
+      "strict_iou": 0.9966831069193274,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 110,
+      "blender_only": 5,
+      "edge_1px_differences": 115,
+      "outside_1px": 0
+    },
+    "cycles_vs_matched_sampling": {
+      "dx11": {
+        "pixels": 34666,
+        "bbox": [
+          293,
+          185,
+          575,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.36,
+          0.23076923076923078
+        ]
+      },
+      "blender": {
+        "pixels": 34209,
+        "bbox": [
+          293,
+          185,
+          574,
+          499
+        ],
+        "margins": [
+          0.32555555555555554,
+          0.2846153846153846,
+          0.3611111111111111,
+          0.23076923076923078
+        ]
+      },
+      "strict_iou": 0.9868170541741187,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 457,
+      "blender_only": 0,
+      "edge_1px_differences": 457,
+      "outside_1px": 0
+    },
+    "alpha_exact_error": 1,
+    "alpha_hist_dx11": {
+      "0": 549667,
+      "64": 466,
+      "127": 657,
+      "191": 471,
+      "255": 33739
+    },
+    "alpha_hist_matched": {
+      "0": 549667,
+      "64": 466,
+      "127": 658,
+      "191": 470,
+      "255": 33739
+    }
+  },
+  {
+    "label": "3_0",
+    "yaw": 180,
+    "triangles": 5448,
+    "hypothesis": "D3D11 standard 4x positions, 1/256 fixed-point snap, top-left fill and independently measured resolve bytes; Blender original triangle vertices and measured Blender camera",
+    "matched_sampling": {
+      "dx11": {
+        "pixels": 36609,
+        "bbox": [
+          260,
+          191,
+          638,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.29,
+          0.2907692307692308
+        ]
+      },
+      "blender": {
+        "pixels": 36609,
+        "bbox": [
+          260,
+          191,
+          638,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.29,
+          0.2907692307692308
+        ]
+      },
+      "strict_iou": 1.0,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 0,
+      "blender_only": 0,
+      "edge_1px_differences": 0,
+      "outside_1px": 0
+    },
+    "center_sampling": {
+      "dx11": {
+        "pixels": 36609,
+        "bbox": [
+          260,
+          191,
+          638,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.29,
+          0.2907692307692308
+        ]
+      },
+      "blender": {
+        "pixels": 36898,
+        "bbox": [
+          260,
+          191,
+          639,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.28888888888888886,
+          0.2907692307692308
+        ]
+      },
+      "strict_iou": 0.9917897303888362,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 7,
+      "blender_only": 296,
+      "edge_1px_differences": 303,
+      "outside_1px": 0
+    },
+    "cycles_vs_center": {
+      "dx11": {
+        "pixels": 37037,
+        "bbox": [
+          260,
+          190,
+          639,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.2923076923076923,
+          0.28888888888888886,
+          0.2907692307692308
+        ]
+      },
+      "blender": {
+        "pixels": 36898,
+        "bbox": [
+          260,
+          191,
+          639,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.28888888888888886,
+          0.2907692307692308
+        ]
+      },
+      "strict_iou": 0.9960314246375638,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 143,
+      "blender_only": 4,
+      "edge_1px_differences": 147,
+      "outside_1px": 0
+    },
+    "cycles_vs_matched_sampling": {
+      "dx11": {
+        "pixels": 37037,
+        "bbox": [
+          260,
+          190,
+          639,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.2923076923076923,
+          0.28888888888888886,
+          0.2907692307692308
+        ]
+      },
+      "blender": {
+        "pixels": 36609,
+        "bbox": [
+          260,
+          191,
+          638,
+          460
+        ],
+        "margins": [
+          0.28888888888888886,
+          0.29384615384615387,
+          0.29,
+          0.2907692307692308
+        ]
+      },
+      "strict_iou": 0.9882292594692368,
+      "secondary_edge_1px_iou": 1.0,
+      "dx11_only": 432,
+      "blender_only": 4,
+      "edge_1px_differences": 436,
+      "outside_1px": 0
+    },
+    "alpha_exact_error": 1,
+    "alpha_hist_dx11": {
+      "0": 547233,
+      "64": 551,
+      "127": 607,
+      "191": 511,
+      "255": 36098
+    },
+    "alpha_hist_matched": {
+      "0": 547233,
+      "64": 552,
+      "127": 606,
+      "191": 511,
+      "255": 36098
+    }
+  }
+]

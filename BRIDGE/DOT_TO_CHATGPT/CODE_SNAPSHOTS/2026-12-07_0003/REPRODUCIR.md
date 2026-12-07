@@ -1,0 +1,16 @@
+# Reproducción local
+
+El puente no es una distribución del juego. Copiar estos scripts a una carpeta nueva de diagnóstico que tenga los insumos locales autorizados de 0002. Requiere Windows, DX11 con RGBA8/4×, Python con NumPy/Pillow, Blender 5.1.2 y el toolchain/dependencias del host descritos en 0002-CD/E. La compilación consume la fuente exacta y los includes generados de 0002; no sustituirlos por una checkout parecida. No es una clausura de dependencias transitiva.
+
+1. Recalcular el histórico con score_fitted_views.py de 0002-E (directorio C y tres recibos). Bautizar los baselines por separado.
+2. En la nueva carpeta, importar instrument_0003 y ejecutar build_host(WORK/"Host") y build_dll(dex,WORK/f"Build{dex:03}") por especie; guardar los diccionarios devueltos en los respectivos Pin.json. Generar los builds de IDs de la misma manera en BuildId010/011/098. El shader de ID tiene una entrada separada; no cambia el color habitual.
+3. Ejecutar run_audit_0003.py DEX coverage y después geometry. La fase exige cuatro etiquetas, cuatro matrices observadas, draws exactos y archivos RGBA no vacíos; ningún dato del juego activo se escribe.
+4. Generar BlenderOverlay.py y BlenderOverlay-Narrow.py ejecutando reference_overlay_0003.py con el render_fitted_reference_blender.py de 0002-E y cada nombre de salida. Usar render_controls_0003.py DEX geometry y, tras la verificación geométrica, coverage. Las referencias nuevas registran filtro y ancho en el JSON aunque los primeros recibos de esta auditoría solo tenían los datos de cámara y número de muestras. El origen Blender se abre con --disable-autoexec y no se guarda.
+5. Con el compilador clang++ usado por el host, compilar dx11_resolve_swatches_0003.cpp con -ld3d11 -ld3dcompiler. Ejecutar en ese mismo adaptador y guardar stdout en Swatches.json (leer PATH de su toolchain). El resultado medido localmente no debe sustituirse con una constante asumida si se prueba otra GPU.
+6. Ejecutar metrics_0003.py DEX, raster_fingerprint_0003.py DEX y metrics_0003.py DEX de nuevo. Solo si la cámara y la geometría pasan con muestreo equivalente se calcula color en el interior erosionado. El IoU nativo de Cycles se conserva aparte.
+7. Ejecutar single_sample_host_0003.py, los pases DX11 id / coverage_one / id_one y los Blender coverage_narrow / id_narrow. Ejecutar color_ablation_0003.py, sampling_2x2_0003.py e id_compare_0003.py por DEX.
+8. En Caterpie, ejecutar trace_uv_010_0003.py, render_controls_0003.py 10 uv_narrow y lanzar Blender en background con read_uv_landmarks_blender_0003.py. filter_order_0003.py evalúa las dos hipótesis de orden sin actuar sobre texturas.
+9. Ejecutar filter_candidate_0003.py y capturar los tres DEX con el pase filter_one. evaluate_filter_candidate_0003.py mide antes/después, exige que el canal A coincida y que ambos controles permanezcan idénticos. contact_0003.py produce comparativos locales que no se deben publicar.
+10. Ejecutar test_audit_0003.py y las tres suites anteriores. Los tests no necesitan desplegar un renderer nuevo. El localizador de activos, la compilación y los renders sí requieren el entorno local y sus hashes, no están portados a CI.
+
+Los JSON públicos no incluyen imágenes ni texturas ni geometría fuente. Sin las entradas autorizadas se pueden auditar matrices, invocaciones y resultados; no regenerar los modelos.
