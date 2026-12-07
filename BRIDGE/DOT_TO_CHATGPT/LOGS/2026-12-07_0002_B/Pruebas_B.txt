@@ -1,0 +1,18 @@
+test_ambiguous_same_target (test_active_output.Fixture.test_ambiguous_same_target) ... ok
+test_empty_active_not_replaced (test_active_output.Fixture.test_empty_active_not_replaced) ... ok
+test_group_in_inactive_output (test_active_output.Fixture.test_group_in_inactive_output) ... ok
+test_group_mismatch (test_active_output.Fixture.test_group_mismatch) ... ok
+test_group_not_unambiguous (test_active_output.Fixture.test_group_not_unambiguous) ... ok
+test_none_for_cycles (test_active_output.Fixture.test_none_for_cycles) ... ok
+test_old_contract_fails_closed (test_active_output.Fixture.test_old_contract_fails_closed) ... ok
+test_other_active_not_replaced (test_active_output.Fixture.test_other_active_not_replaced) ... ok
+test_rna_surface_disagrees (test_active_output.Fixture.test_rna_surface_disagrees) ... ok
+test_single (test_active_output.Fixture.test_single) ... ok
+test_target_specific_precedes_active_all (test_active_output.Fixture.test_target_specific_precedes_active_all) ... ok
+test_valid_group (test_active_output.Fixture.test_valid_group) ... ok
+test_volume (test_active_output.Fixture.test_volume) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

@@ -1,0 +1,53 @@
+{
+  "baseline": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "files": [
+    {
+      "published_sha256": "7b9ea7e0e65ad84b48148cd0893da4bdb15a14b5ba3144f97bb90df4f9a521e4",
+      "path": "compile_graph.py",
+      "source_sha256": "7b9ea7e0e65ad84b48148cd0893da4bdb15a14b5ba3144f97bb90df4f9a521e4",
+      "origin": "isolated/0002/B/compile_graph.py"
+    },
+    {
+      "published_sha256": "db8b9c4a583beadab725b2ee651998cf23412c77cbf2fb60feb2fefd9eb4cb3d",
+      "path": "uv_program.py",
+      "source_sha256": "db8b9c4a583beadab725b2ee651998cf23412c77cbf2fb60feb2fefd9eb4cb3d",
+      "origin": "isolated/0002/B/uv_program.py"
+    },
+    {
+      "published_sha256": "ebadeb6bdab78217a29570e5320ef42da5a321f6f630635f3d2c47db0d69a83e",
+      "path": "extract_contract.py",
+      "source_sha256": "ebadeb6bdab78217a29570e5320ef42da5a321f6f630635f3d2c47db0d69a83e",
+      "origin": "isolated/0002/B/extract_contract.py"
+    },
+    {
+      "published_sha256": "fc515dfae31ea31d59964b1c890346f613a58e58b540b006ecd69d188afc9da3",
+      "path": "render_matched_reference_blender.py",
+      "source_sha256": "fc515dfae31ea31d59964b1c890346f613a58e58b540b006ecd69d188afc9da3",
+      "origin": "isolated/0002/B/render_matched_reference_blender.py"
+    },
+    {
+      "published_sha256": "57d2d02d59dad957298323c75d4a402bbe96b6cc7d3f867782d5d7578021a361",
+      "path": "active_material_output.py",
+      "source_sha256": "4f4a52888055f334409ddbb15bb12827891447a8a8dccc907ccb12678fe0b599",
+      "origin": "isolated/0002/B/active_material_output.py"
+    },
+    {
+      "published_sha256": "9007c03d64d31314f40ae52e91b484c34302af546fef8df4b680fc85149bd687",
+      "path": "test_active_output.py",
+      "source_sha256": "a042bf6cb9c6a47dbf3efe4029734383f54349974ccdaeb8165fa2bb430c3c3f",
+      "origin": "isolated/0002/B/test_active_output.py"
+    },
+    {
+      "published_sha256": "94232054d93257ca14859e55a486537139071299dd23bfc39d489a3a38fbe383",
+      "path": "regress_outputs_local.py",
+      "source_sha256": "84355eed78933e46d0138e68f042c6102d095d17174d22d72b7cd71c2ba795ac",
+      "origin": "isolated/0002/B/regress_outputs_local.py"
+    },
+    {
+      "published_sha256": "a69a664a6fff611111e4152ae94886e1de09fc6a5d296adb1269bc57e5c6b24d",
+      "path": "prepare_output_candidate.py",
+      "source_sha256": "852f9b4cabc82cb634fbd8fb360a56e3a8e1bfc4c30a5a9d6387a6dce71e829a",
+      "origin": "isolated/0002/B/prepare_output_candidate.py"
+    }
+  ]
+}

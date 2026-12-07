@@ -1,0 +1,266 @@
+[
+  {
+    "dex": 10,
+    "material": "Body00",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 10,
+    "material": "Body01",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 10,
+    "material": "Body02",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 10,
+    "material": "BodySpc",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 10,
+    "material": "BodyVco00",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 10,
+    "material": "BodyVco01",
+    "source_sha256": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 11,
+    "material": "BodySpc",
+    "source_sha256": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 11,
+    "material": "Eye",
+    "source_sha256": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 98,
+    "material": "Body00",
+    "source_sha256": "75af1cf2a83c905f8dffa3c52143058d6ca5c2f43541e051000b3a31d0f73508",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 98,
+    "material": "Body01",
+    "source_sha256": "75af1cf2a83c905f8dffa3c52143058d6ca5c2f43541e051000b3a31d0f73508",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 98,
+    "material": "EyeL",
+    "source_sha256": "75af1cf2a83c905f8dffa3c52143058d6ca5c2f43541e051000b3a31d0f73508",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  },
+  {
+    "dex": 98,
+    "material": "EyeR",
+    "source_sha256": "75af1cf2a83c905f8dffa3c52143058d6ca5c2f43541e051000b3a31d0f73508",
+    "historical": "compiled",
+    "candidate": "compiled",
+    "selected_output": {
+      "name": "Material Output",
+      "type": "ShaderNodeOutputMaterial",
+      "target": "ALL",
+      "active": true,
+      "profile": "CYCLES",
+      "surface": [
+        "Principled BSDF",
+        "BSDF",
+        "BSDF"
+      ],
+      "authority": "Blender 5.1.2 ShaderNodeTree.get_output_node",
+      "final_bsdf": "Principled BSDF"
+    },
+    "compiled_ast_equal": true
+  }
+]
