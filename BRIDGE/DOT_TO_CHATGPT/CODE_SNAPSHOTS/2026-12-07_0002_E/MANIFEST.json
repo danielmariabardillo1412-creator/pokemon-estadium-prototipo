@@ -1,0 +1,29 @@
+{
+  "baseline": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "files": [
+    {
+      "path": "fit_draw_probe.py",
+      "published_sha256": "541436d31c95e554df27c83bcc82399f8fb6f9bda94bcba06acdedced184bb15",
+      "source_sha256": "414f219adfb08f66aba68508eaf3b80f50df0037bda8751c3f8af233652d1bba",
+      "origin": "isolated/0002/E/fit_draw_probe.py"
+    },
+    {
+      "path": "matched_fitted_camera.py",
+      "published_sha256": "584052b42843582157f9b871dd11331a9d9811eb41cf91e93a0b4e5becd25851",
+      "source_sha256": "39ef97dca183d97bfac3f0603fbd14a12a6446c133ccf4cd15961182977dd7a8",
+      "origin": "isolated/0002/E/matched_fitted_camera.py"
+    },
+    {
+      "path": "render_fitted_reference_blender.py",
+      "published_sha256": "818594de91532e834861709e596c70d2a4499c754a3d1dd4c3d944950dae5495",
+      "source_sha256": "818594de91532e834861709e596c70d2a4499c754a3d1dd4c3d944950dae5495",
+      "origin": "isolated/0002/E/render_fitted_reference_blender.py"
+    },
+    {
+      "path": "score_fitted_views.py",
+      "published_sha256": "6c3e8135ced0db831cab0ba264b0e15d6472175b24144375b32fcbcff1108406",
+      "source_sha256": "59ddfaf3884312f818719b01ceb6bc9e9290b37ec6b4a11ad03bc33499b1da80",
+      "origin": "isolated/0002/E/score_fitted_views.py"
+    }
+  ]
+}

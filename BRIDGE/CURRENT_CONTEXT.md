@@ -11,4 +11,6 @@
 
 [Auditoria 0002: conciliacion y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_A_TRAZABILIDAD.md). WorldMix: 112 enlaces nuevos observados, 35 reutilizados y cuatro pares de Krabby sin captura valida. El host historico no esta identificado por hash en esos recibos.
 
-Auditoría 0002: [salida activa de Blender](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_B_SALIDA_ACTIVA.md) y [cobertura UV y piloto](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_CD_UV_Y_PILOTO.md). El transporte UV se comprobó en 10 controles, incluido Krabby. Su nueva DLL de diagnóstico está compilada; la prueba GPU no arrancó por la guarda de RAM. Sin nuevas aprobaciones visuales.
+Auditoría 0002: [salida activa de Blender](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_B_SALIDA_ACTIVA.md) y [cobertura UV y piloto](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_CD_UV_Y_PILOTO.md). El transporte UV se comprobó en 10 controles, incluido Krabby.
+
+[Prueba GPU de encuadre](DOT_TO_CHATGPT/REPORTS/2026-12-07_0002_E_GPU.md): Krabby ya no sale vacío, y Caterpie, Metapod y Krabby caben en cuatro vistas. 48 DrawIndexed del candidato trazados; las comparativas Blender/DX11 todavía quedan por debajo de los umbrales de silueta y color. Sin nuevas aprobaciones visuales.
