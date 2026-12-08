@@ -6,7 +6,15 @@
 
 ## Estado actual y prioridad
 
-## Nueva instrucción — operación supervisada de OpenCode (10 h)
+## Operación OpenCode 10 h — preflight verificado, no iniciada
+
+[Controles y resultado](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/MANIFEST.json), verificados byte a byte en `349d6340f3d2b88bd44b99b190ff7edeb9d15788`.
+
+El supervisor v2 y su guardián siguen vivos, cola anterior agotada y sesión inactiva. Aparte: 20/20 pruebas del núcleo propuesto con transporte falso, tres saltos por cuota reproducidos, verificador de entregas preparado. El catálogo pasó de 0/4 a 4/4 IDs gratuitos elegibles durante el preflight; cuota de inferencia no probada. Falta integrar y verificar el transporte y el traspaso exclusivo del supervisor instalado antes de activar la cola nueva. No se lanzó otra sesión ni se envió un objetivo; el reloj de 10 horas no empezó.
+
+**Piloto MRT NO AUTORIZADO; 0005D abierta.** Sin cambios en producción, originales, perfiles ni cola instalada; sin acceso a Krabby/Adendas 07–08.
+
+## Instrucción de operación supervisada (antecedente)
 
 **Instrucción publicada en main:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md). Commit de publicación: 5abb43b3622d3a9e500e9cfda688bc269b094f49. Archivo recuperado de GitHub y verificado byte a byte tras la publicación.
 
