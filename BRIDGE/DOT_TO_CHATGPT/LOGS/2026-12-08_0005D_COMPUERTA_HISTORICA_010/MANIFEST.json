@@ -1,0 +1,119 @@
+{
+  "baseline_main": "fc48107110d27cf624592e2190006c85f49709cb",
+  "scope": "010/3_0/430,396/m3",
+  "verdict": "PARTIAL",
+  "pilot_authorized": false,
+  "new_executions": 0,
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_COMPUERTA_HISTORICA_010.md": {
+      "sha256": "1dc61517c990a71e089ab50545a53ed2e06f58184bbbd35600c55f7f00dcb5f8",
+      "bytes": 9715
+    }
+  },
+  "public_inputs": {
+    "BRIDGE/CURRENT_CONTEXT.md": "fe86fd6169c72b4dd352dcaf289b9c7cbfe5704728075b01faa7b9b8f54365ae",
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010.md": "1efca437d80a525f52f2763f3bccd27a61594993ea1fbb2cfd60bdfcefdd752f",
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/build_om04.py": "f251865f9f0b97c5d7cf012ec21aca15e83429d88711e43e85a8113b12092a4b"
+  },
+  "archived_local_inputs": {
+    "Range-010/native_audit.cpp": "ae55e32394e831fe9816c60f15e131bcbbb3fbe76a79de02c4f9e69464effda0",
+    "Range-010/audit.dll": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8",
+    "Range-010/bio_shader.hpp": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+    "010/native_audit.cpp": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+    "010/audit.dll": "2a23fccd16d600c50c87eb8008198c5496925596a262dc7d31fb7ee2edfc8405",
+    "010/bio_shader.hpp": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+    "Stadium03C-0005D-Adenda04/native_audit.cpp": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+    "Stadium03C-0005D-Adenda04/audit.dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+    "Stadium03C-0005D-Adenda04/bio_shader.hpp": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+    "Adenda02-010/PS-offline.json": "2619f9893c26b8473265f2483e02d156b621ba78499a22e138918dda30dde9c3",
+    "Adenda02-010/PS-offline.txt": "7bf6f53fdcd69352ba44fb31ad6001385808a15156ee4c7502ca96848bb7d2ec",
+    "Range-010/host_samples.cpp": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee"
+  },
+  "historical_full_receipts": {
+    "0": {
+      "receipt_sha256": "f99835fc9cfb438d8b292e5e1968b10453e432f330135c4bcaee89bf7dceb41e",
+      "scene_log_sha256": "1f8bc55c7f7eab5283253e8f3d8c24fa0ba31ebf2d496705ea80e1c2e550e1c6",
+      "reported_view_rgba_sha256": "843966497f0e2098231b61d320924d2e36b4ba630caa6a439c371090d9095aa6",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "draw_and_state_log_rows_equal_excluding_tick": 12
+    },
+    "1": {
+      "receipt_sha256": "c61ad26d67e483c7fcc38f6f718a837c5fa7943ee2abde82d423d3f7aabe10fe",
+      "scene_log_sha256": "ad7f1e0db1499b3c8eca3e44a2ac11e54c55f2138a108f5d162fd20d08d438a6",
+      "reported_view_rgba_sha256": "a189958ba399719000cc447de4b1f09a4d599e3c1558bec19586974f44c6237f",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "draw_and_state_log_rows_equal_excluding_tick": 12
+    },
+    "2": {
+      "receipt_sha256": "d06b2b69fc6804f3a1a25d4d3cd822b435095609cae696c6b5b67ca29b26628d",
+      "scene_log_sha256": "bd4dca8d040b0064bee0e28cc44899d5a5c17d088618f24cc86b3d4485605507",
+      "reported_view_rgba_sha256": "d5b91fa99ca6831297da949408024238da27029034e29eedb164b6fc09bb2d09",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "draw_and_state_log_rows_equal_excluding_tick": 12
+    }
+  },
+  "focal_samples": [
+    {
+      "rgba": [
+        92,
+        131,
+        69,
+        255
+      ],
+      "depth_bits": "0x3f7ec0b7",
+      "offset": [
+        -0.125,
+        -0.375
+      ]
+    },
+    {
+      "rgba": [
+        79,
+        113,
+        59,
+        255
+      ],
+      "depth_bits": "0x3f7ec07b",
+      "offset": [
+        0.375,
+        -0.125
+      ]
+    },
+    {
+      "rgba": [
+        79,
+        113,
+        59,
+        255
+      ],
+      "depth_bits": "0x3f7ec0fb",
+      "offset": [
+        -0.375,
+        0.125
+      ]
+    },
+    {
+      "rgba": [
+        204,
+        198,
+        120,
+        255
+      ],
+      "depth_bits": "0x3f7ec0ae",
+      "offset": [
+        0.125,
+        0.375
+      ]
+    }
+  ],
+  "resolve": [
+    113,
+    139,
+    77,
+    255
+  ],
+  "reconstructed_and_OM_created_shader_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+  "historical_bound_shader_sha256": null
+}
