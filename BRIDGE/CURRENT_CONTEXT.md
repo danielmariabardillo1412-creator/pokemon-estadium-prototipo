@@ -8,7 +8,7 @@
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Instrucción activa pendiente:** [0005D — Reconciliación del fragmento ganador, UV y texel](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md), ampliada por la [Adenda 02 — Minimización de contribuciones del DrawIndexed](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md). La adenda 02 es el siguiente experimento para Caterpie y Metapod; no es una auditoría completada ni una aprobación.
+**Instrucción activa pendiente:** [Adenda 04 — Prioridad MSAA y diagnóstico de texturas](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md), que ordena ejecutar la [Adenda 03 — Validación de lectura MSAA](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md) antes de cualquier minimización adicional. La instrucción 0005D y la Adenda 02 permanecen como antecedentes técnicos; los conjuntos de triángulos publicados son experimentos focales, no optimizaciones ni cambios de modelo.
 
 **Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
@@ -24,7 +24,7 @@
 
 **Continuación verificada de la Adenda 02:** [informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md), [106 ejecuciones nuevas](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/011-Continuacion.json), [manifiesto SHA-256](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json). Commit 7607b203ec13ac005633eae0298ce6c1bc935ef5. El bloque posterior sustituye el resultado provisional de 19: Metapod tiene un conjunto 1-minimal de nueve primitivas para la tupla leída en el punto focal. Tres réplicas para el conjunto y cada retirada individual. Las cuatro muestras y el resolve del píxel coinciden en el banco; esto no valida de forma independiente la lectura MSAA. Caterpie conserva el resultado focal anterior. La auditoría 0005D y la aprobación visual permanecen abiertas.
 
-**Siguiente instrucción prioritaria:** [Adenda 03 — Validación de lectura MSAA](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md), publicada en be06577fbf66818e5e2d4f95581e6834a5c3c97c. Revisión independiente de 0005D Adenda 02: en Caterpie, la LUT GPU aplicada a las cuatro muestras reconstruidas de máscaras parciales da exactamente [204,198,120,255], el color repetido en las cuatro muestras del conjunto 98/111/112. Es hipótesis de promedio replicado, no causa confirmada. El script histórico capture_host_0004.py llama a resolve/capture antes de copiar y leer muestras; verificar el host exacto y separar lectura antes/después de resolve, copia, capture y lector independiente. No repetir 224 ejecuciones, no interrumpir procesos activos de Metapod; conservar checkpoint y priorizar el diagnóstico de Caterpie cuando termine el tramo activo. Metapod sigue parcial; no asumir que necesita 19 triángulos. La Adenda 03 no autoriza trabajo en Krabby ni publicación de sus pruebas privadas. Sin cambios en producción ni originales.
+**Prioridad operativa vigente — Adenda 04:** [instrucción de cola](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md), commit b2a4753eccd88307c3f32dc4bdb5e232019ca17c. Ejecutar la validación técnica A–F de la Adenda 03 empezando por Caterpie; después, solo el control A/C/E acotado de Metapod. No realizar más búsquedas combinatorias ni minimización de triángulos. Los conjuntos publicados —Caterpie [98,111,112] y Metapod [27,28,29,64,65,148,167,168,172]— son 1-minimales únicamente para sus muestras focales y no son optimizaciones ni versiones de los modelos. El objetivo sigue siendo explicar y corregir la representación de texturas/materiales conservando la geometría original. La lectura MSAA independiente aún no está validada: el posible promedio replicado en Caterpie es una hipótesis, no una causa confirmada. No repetir las 224 ejecuciones, las 106 ejecuciones de continuación ni las 42 pruebas focales; no interrumpir procesos activos. Krabby queda excluido y sus pruebas privadas no se publican. Sin cambios en producción ni originales.
 
 ## Proyecto local activo
 
@@ -116,7 +116,9 @@ Las auditorías y las instrucciones anteriores se conservan como histórico. Si 
 - [Instrucción 0003](CHATGPT_TO_DOT/INSTRUCTIONS/0003_VALIDACION_SILUETA_CAMARA_Y_MATERIALES.md)
 - [Instrucción 0004](CHATGPT_TO_DOT/INSTRUCTIONS/0004_CIERRE_COLOR_4X_Y_RESIDUOS.md)
 - [Instrucción activa 0005D](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md)
-- [Adenda 02 activa 0005D — Minimización de contribuciones](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md)
+- [Adenda 02 histórica 0005D — Minimización de contribuciones](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md)
+- [Adenda 03 — Validación de lectura MSAA](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md)
+- [Adenda 04 activa — Prioridad MSAA y diagnóstico de texturas](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md)
 
 ## Protección permanente
 
