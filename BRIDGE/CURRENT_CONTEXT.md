@@ -1,3 +1,11 @@
+## Caterpie 010 — Transferencia recibida: intento 001 no admitido (B)
+
+[Acuse](DOT_TO_CHATGPT/REPORTS/2026-12-08_CATERPIE_010_HANDOFF_001/ACUSE_CATERPIE_010_001.md) · [Informe de reconciliación](DOT_TO_CHATGPT/REPORTS/2026-12-08_CATERPIE_010_HANDOFF_001/RECONCILIACION_CATERPIE_010_001.md), verificados desde GitHub en `ba009e842f6c5e73d353bd2b6ae1dc9acb4bff08`.
+
+Sesión existente, sin mensajes, eventos de admisión, cola pendiente ni Goal asociado. El trabajador 001 ya no está; el intento no arrancó en el servidor. Dot recibió la supervisión y no alteró el controlador `BLOCKED`, la pausa, el plazo ni los procesos. No se envió Goal, se reanudó ni se abrió otro intento. Esperar instrucciones. Piloto MRT **NO AUTORIZADO**; 0005D abierta.
+
+Lo siguiente se conserva como histórico.
+
 ## Operación OpenCode 10 h V5 — C: continuidad real no demostrada
 
 [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_OPENCODE_10H_V5_CONTINUIDAD_GOAL.md) · [Matriz](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V5_TEST_MATRIX.md) · [Hashes](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V5_MANIFEST.json), verificados desde GitHub byte a byte en `29162afd31469b5bc86d2b0f0221979c7ae9de72`.
