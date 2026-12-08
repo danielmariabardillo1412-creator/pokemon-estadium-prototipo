@@ -1,5 +1,16 @@
 # Contexto verificado — Stadium 1 HD
 
+## Operación OpenCode 10 h V2 — BLOCKED_NO_ADMISSION (último estado)
+
+**06:12 UTC, 8 de diciembre:** el supervisor único instalado adoptó la cola Caterpie 010; guardián, servidor, CLI ajena, cola antigua y entregas históricas preservados. La CLI directa arrancó un único trabajador, pero el encargo no llegó a admitirse. La sesión dedicada quedó inactiva, sin prompt registrado, cuotas consultadas ni inferencia observada. Solo se pausó y detuvo el trabajador propio; intento sin reenvío ni sesión duplicada. Deadline original persistido, sin reinicio.
+
+[Informe acumulado](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md) · [Control V2](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V2_CONTROL_001.json) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V2_MANIFEST.json), verificados byte a byte en dd82736924b39f165f06604b472a163e462d980f.
+
+**Siguiente paso pendiente:** validar aisladamente el saludo inicial SSE y el ciclo de una sesión recién creada, sin relajar el filtrado. No reanudar ni reenviar sin resolver el bloqueo. Piloto MRT **NO AUTORIZADO**; 0005D abierta; sin acceso a Krabby ni Adendas 07/08.
+
+**Lo que sigue es el contexto anterior**, conservado como histórico.
+
+
 ## Operación OpenCode 10 h — revisión V2 publicada, misión aún no iniciada
 
 **Instrucción vigente:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V2.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V2.md). Esta V2 complementa y prevalece sobre la instrucción V1. Añade las compuertas pendientes de adopción por un único supervisor, ejecución directa headless con `opencode run` (sin Goal), propiedad inequívoca del trabajador, deadline persistente de diez horas y parada selectiva que no afecte al guardián, servidor ni procesos ajenos.
