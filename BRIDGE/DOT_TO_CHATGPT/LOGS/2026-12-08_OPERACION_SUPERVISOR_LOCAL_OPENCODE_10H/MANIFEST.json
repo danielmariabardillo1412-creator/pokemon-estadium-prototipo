@@ -1,0 +1,95 @@
+{
+  "base_main": "830d854e39afe8dc8ff7b7223bd24917e417d628",
+  "status": "BLOCKED_NOT_STARTED",
+  "task": "0005D-CATERPIE-010-ATTRIBUTION-CANDIDATE",
+  "report": {
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md": {
+      "sha256": "1e88e87788f95a58edee6a7ad5e5b65b58ee40f3ed02b7018cc5bead2cbe2d6d",
+      "bytes": 8022
+    }
+  },
+  "local_candidate_hashes_only": {
+    "core.py": {
+      "sha256": "c27900558b6017f15e0cc44fef3704d73ca1d85512d261cb76d8fa642d16eb65",
+      "bytes": 17229
+    },
+    "test_core.py": {
+      "sha256": "c4feca8a636fedc55ee35957925b33273c508a01d735cf1619a0fd1efc4e8498",
+      "bytes": 8146
+    },
+    "README.md": {
+      "sha256": "aee1a455da5299984198dca9bf5ca1820c5da8f64f21a5438f03c8240275fd3d",
+      "bytes": 4470
+    },
+    "pruebas.txt": {
+      "sha256": "6cba586255ab6686aa78457702cf6f26ff3d0af27e409ec4b5e2eced4a89f37c",
+      "bytes": 1834
+    },
+    "MANIFEST.json": {
+      "sha256": "23b141d8d7fca8d75e64a8672660ba6ed46abb2409cbffe35ab6c1ee06d8374a",
+      "bytes": 708
+    },
+    "mission/GOAL.md": {
+      "sha256": "0d54b42017a6c64bc8d05884ed3fec66f5e228d6274074c2b9073740420324f5",
+      "bytes": 2506
+    },
+    "mission/verify_delivery.py": {
+      "sha256": "2225f5e6056ae8e51b4590029d5a9a5ad228d3fca1b4119b3988cdf27da65d34",
+      "bytes": 3048
+    },
+    "mission/VerifierSimulation.json": {
+      "sha256": "c057db12c3ae2fd86af58e3cb217b606be641999e9613ffb8e1ca68084c7dda3",
+      "bytes": 150
+    },
+    "mission/audit_legacy_fake.py": {
+      "sha256": "f944d1323c1c089e0ea7b227d187205391df703cdbf78a3e622a5e4ed490c302",
+      "bytes": 3397
+    }
+  },
+  "installed_program_hashes_only": {
+    "queue_supervisor.py": {
+      "sha256": "7f656d760582d64bd80d9751a5966fb141b854ffcc2866c04e6a385aaa35d1f2",
+      "bytes": 10772
+    },
+    "queue_guardian.py": {
+      "sha256": "10939fc29c5757fdbc51c34b08ebe68f2e7bea09de707aefd4e96903648c8da3",
+      "bytes": 2658
+    },
+    "worker.py": {
+      "sha256": "f614101a2bcd9e2cb09b53a4d884af1620e179014173bbe42c041dd74bc62b88",
+      "bytes": 5476
+    },
+    "test_queue_supervisor.py": {
+      "sha256": "9d4567be773ad98f3aaf922ece3f1a5944d484dc617a37953fc00b1d8c76dbc2",
+      "bytes": 1763
+    }
+  },
+  "reference_warrior_supervisor": {
+    "sha256": "d3865d16e7670ce64a33564b5f09f5b294d190b24f86b4a5c2123328e46516c4",
+    "bytes": 31609
+  },
+  "checks": {
+    "installed_policy": 10,
+    "installed_fake_transport": 7,
+    "candidate_fake_transport": 20,
+    "delivery_verifier_expectations": 6
+  },
+  "observations": {
+    "last_utc": "2026-12-08T05:55:10.390Z",
+    "authorized_public_models_first": 0,
+    "authorized_public_models_second": 4,
+    "supervisor_pid": 34648,
+    "guardian_pid": 26464,
+    "server_pid": 26376,
+    "session_busy": false,
+    "dedicated_queue_exhausted": true
+  },
+  "live_mission": {
+    "started": false,
+    "new_sessions": 0,
+    "new_goals": 0,
+    "inference_calls_launched": 0,
+    "clock_started": false,
+    "pilot_authorized": false
+  }
+}
