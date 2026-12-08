@@ -6,6 +6,20 @@
 
 ## Estado actual y prioridad
 
+## Nueva instrucción — operación supervisada de OpenCode (10 h)
+
+**Instrucción publicada en main:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md). Commit de publicación: 5abb43b3622d3a9e500e9cfda688bc269b094f49. Archivo recuperado de GitHub y verificado byte a byte tras la publicación.
+
+**Estado:** instrucción emitida; todavía no demuestra que el supervisor local esté implementado, que la cola esté arrancada ni que OpenCode esté trabajando. Dot debe inspeccionar primero el supervisor de referencia y el estado local de F:/StadionLab/StadiumHD_OpenCode_001, evitar instancias duplicadas, verificar las pruebas sintéticas y solo después arrancar la misión autorizada de hasta 10 horas.
+
+**Requisito crítico:** ante cuota agotada, el supervisor debe saltar inmediatamente al siguiente modelo gratuito verificado (prioridad propuesta: MiMo V2.6 Flash Free → DeepSeek V4 Flash Free → Hy4 → SubQ Savant 1.4 Free). Los IDs, disponibilidad y gratuidad deben verificarse localmente; no se permiten modelos de pago. Dot debe auditar en cada despertar programado, aproximadamente cada 30 minutos, y registrar actividad frente a progreso verificable.
+
+**Alcance técnico de OpenCode:** preparar una solución candidata para atribución en una reproducción de Caterpie 010. No repetir A1/A2, no ejecutar GPU, juego, replay, build, compilación, nuevo DXBC, Blender, renders ni piloto MRT. El piloto MRT sigue **NO AUTORIZADO**; A2 conserva PARTIAL_STATIC_PATH / RUNTIME_BINDING_NOT_PROVEN; 0005D continúa abierta y ningún modelo está aprobado. No acceder a Krabby ni Adendas 07/08.
+
+El puente sigue usando exclusivamente la rama main. Los resultados locales no se consideran publicados hasta que Dot verifique sus hashes y publique un resumen saneado. El ordenador debe permanecer despierto para que el supervisor pueda trabajar; Windows suspende los procesos mientras el equipo está en suspensión.
+
+---
+
 ## A2 documental terminada — PARTIAL_STATIC_PATH / RUNTIME_BINDING_NOT_PROVEN
 
 [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010.md) · [Inventario y 18 filas de draw](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010/Inventario.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010/MANIFEST.json). Verificados byte a byte en `d9fb844edf7a3dd5e64c57d9240029961ca1795f`.
