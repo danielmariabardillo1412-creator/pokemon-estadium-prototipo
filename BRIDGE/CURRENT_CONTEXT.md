@@ -1,5 +1,17 @@
 # Contexto verificado — Stadium 1 HD
 
+## Operación OpenCode 10 h — V3 publicada: validación aislada del handshake SSE
+
+**Instrucción vigente para el siguiente trabajo:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V3_HANDSHAKE_SSE.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V3_HANDSHAKE_SSE.md). Commit de publicación: `d3a72460420c7a25f1d2e4622f4875373fcc3c10`. Archivo recuperado de GitHub tras la publicación y estructura/alcance comprobados.
+
+**Objetivo limitado:** corregir con el cambio mínimo el filtro SSE que en la sesión V2 simulada convirtió el saludo inicial `server.connected` en comentario, y validar el handshake y una única admisión sintética contra un servidor local falso. Mantener el transporte binario exacto y el aislamiento de sesiones. Usar OpenCode CLI v2.4.2 contra el servidor simulado únicamente si puede demostrarse que no contacta con proveedores ni el servidor compartido.
+
+**Estado de la misión real:** Caterpie 010 continúa pausada en `BLOCKED_NO_ADMISSION`. No reutilizar ni reenviar el run/session anterior, no iniciar inferencias, no comprobar cuotas, no reanudar la cola real y no iniciar otro reloj de diez horas. El deadline persistido anterior debe conservarse sin cambios. No crear supervisores/guardianes/servidores adicionales ni interferir con procesos ajenos.
+
+**Alcance autorizado en V3:** inspección del adaptador, corrección mínima en copia aislada, pruebas de protocolo con servidor falso, y solo si todas pasan, integración local del adaptador con backup y rollback sin reiniciar procesos compartidos. No arrancar Caterpie después de las pruebas: publicar el resultado y esperar instrucciones.
+
+**Límites:** sin GPU, juego, replay, build, compilación, nuevo DXBC, Blender, renders, producción ni originales; sin acceso a Krabby ni Adendas 07/08. El piloto MRT sigue **NO AUTORIZADO**; 0005D continúa abierta.
+
 ## Operación OpenCode 10 h V2 — BLOCKED_NO_ADMISSION (último estado)
 
 **06:12 UTC, 8 de diciembre:** el supervisor único instalado adoptó la cola Caterpie 010; guardián, servidor, CLI ajena, cola antigua y entregas históricas preservados. La CLI directa arrancó un único trabajador, pero el encargo no llegó a admitirse. La sesión dedicada quedó inactiva, sin prompt registrado, cuotas consultadas ni inferencia observada. Solo se pausó y detuvo el trabajador propio; intento sin reenvío ni sesión duplicada. Deadline original persistido, sin reinicio.
