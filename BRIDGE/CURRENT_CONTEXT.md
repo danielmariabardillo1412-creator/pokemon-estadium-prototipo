@@ -6,6 +6,17 @@
 
 ## Estado actual y prioridad
 
+## A2 en cola — reconstrucción estática shader → DrawIndexed de Caterpie 010
+
+**Instrucción publicada en main:** [0005D A2 — Reconstrucción estática de la ruta Pixel Shader → DrawIndexed de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010.md), commit `88661019b5f46024dd933c840bb87380a1af0541`.
+
+Alcance único: Caterpie 010, Range-010/Rep0–2-full, vista 3_0, píxel (430,396), muestra 3. Tras A1 (`NOT_FOUND_IN_SEARCHED_SCOPE`), A2 no repetirá la búsqueda de capturas: comprobará, mediante lectura y análisis estático exclusivamente, si los artefactos ya existentes de fuente/build/EXE/DLL/DXBC y recibos permiten reconstruir el bytecode previsto y el mapeo de los seis draws de color.
+
+Debe separar cuatro niveles: fuente, build, bytecode e identidad/estado runtime del objeto PS. Emitirá dos veredictos independientes: `PASS_STATIC_PATH`/`PARTIAL_STATIC_PATH`/`FAIL_STATIC_PATH` y `RUNTIME_BINDING_PROVEN`/`RUNTIME_BINDING_NOT_PROVEN`. El análisis estático no puede por sí solo probar una instancia COM ni el estado real de pipeline si no hay telemetría runtime.
+
+**Límites:** solo archivos ya existentes y expresamente referenciados; no búsqueda amplia ni repetición de A1. Sin ejecución de binarios, GPU, replay, builds, compilaciones, Blender, renders, capturas, instrumentación o pruebas. No acceder a Krabby ni a Adendas 07/08. No modificar fuentes, binarios, originales o producción. **Piloto MRT NO AUTORIZADO; 0005D abierta; ningún modelo aprobado.**
+
+
 ## A1 documental terminada — NOT_FOUND_IN_SEARCHED_SCOPE
 
 [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md) · [Inventario](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010/Inventario.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010/MANIFEST.json). Verificados byte a byte en `a94bd90619659ac7d7f715fbb0eb1e19b4955de4`.
