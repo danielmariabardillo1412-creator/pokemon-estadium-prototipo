@@ -8,7 +8,7 @@
 
 ## A1 en cola — localizar captura histórica Full de Caterpie 010
 
-**Instrucción publicada en main:** [0005D A1 — Localización y autenticación de la captura histórica Full de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md), commit `9b439ce964ad2ad0211f77e34c61b6e19d44fe34`.
+**Instrucción publicada en main:** [0005D A1 — Localización y autenticación de la captura histórica Full de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md), commit `9f81e89e3dc6b3beb10b0bc58af6521ab6dc2967`.
 
 Autorización del propietario: inventariar y buscar archivos ya existentes en ubicaciones pertinentes y autorizadas del proyecto/experimento para localizar una captura D3D11 (por ejemplo .rdc/PIX) o traza nativa del mismo Full histórico `Range-010/Rep0–2-full`, vista 3_0, Caterpie 010, píxel (430,396), muestra 3. Si aparece, inspeccionar solo metadatos estáticos y hashes para determinar si vincula DXBC → objeto PS → PSSetShader/contexto → DrawIndexed y posibles escritores de RT0, y si puede asociarse a una réplica histórica concreta.
 
