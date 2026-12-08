@@ -6,6 +6,17 @@
 
 ## Estado actual y prioridad
 
+## A1 en cola — localizar captura histórica Full de Caterpie 010
+
+**Instrucción publicada en main:** [0005D A1 — Localización y autenticación de la captura histórica Full de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md), commit `9b439ce964ad2ad0211f77e34c61b6e19d44fe34`.
+
+Autorización del propietario: inventariar y buscar archivos ya existentes en ubicaciones pertinentes y autorizadas del proyecto/experimento para localizar una captura D3D11 (por ejemplo .rdc/PIX) o traza nativa del mismo Full histórico `Range-010/Rep0–2-full`, vista 3_0, Caterpie 010, píxel (430,396), muestra 3. Si aparece, inspeccionar solo metadatos estáticos y hashes para determinar si vincula DXBC → objeto PS → PSSetShader/contexto → DrawIndexed y posibles escritores de RT0, y si puede asociarse a una réplica histórica concreta.
+
+**Límites de autorización:** búsqueda documental/de archivos existentes solamente. No replay RenderDoc/PIX, GPU, ejecución del juego, builds, compilaciones, Blender, renders, piloto MRT ni pruebas nuevas. No modificar, mover, convertir ni sobrescribir originales o capturas. No hacer búsqueda indiscriminada del disco. No acceder a Krabby ni a sus pruebas privadas. No subir capturas/trazas binarias ni recursos protegidos. Publicar solo informe, inventario saneado y hashes.
+
+Estados posibles: AUTHENTICATED_HISTORICAL_CHAIN / CAPTURE_FOUND_BUT_INCOMPLETE / CANDIDATE_NOT_LINKED_TO_HISTORICAL_FULL / NOT_FOUND_IN_SEARCHED_SCOPE / BLOCKED. La búsqueda no autoriza automáticamente el piloto. **Piloto MRT NO AUTORIZADO; 0005D sigue abierta; no hay modelos aprobados.**
+
+
 ## Compuerta de equivalencia histórica de Caterpie 010: PARTIAL
 
 [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_COMPUERTA_HISTORICA_010.md) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_COMPUERTA_HISTORICA_010/MANIFEST.json). Publicación verificada byte a byte en `29db50696e8a3a4d5fbef5646d1a8b629d3180e4`.
