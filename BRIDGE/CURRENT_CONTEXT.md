@@ -6,7 +6,15 @@
 
 ## Estado actual y prioridad
 
-## A1 en cola — localizar captura histórica Full de Caterpie 010
+## A1 documental terminada — NOT_FOUND_IN_SEARCHED_SCOPE
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md) · [Inventario](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010/Inventario.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010/MANIFEST.json). Verificados byte a byte en `a94bd90619659ac7d7f715fbb0eb1e19b4955de4`.
+
+Alcance efectivo: Range-010 y recibos 010; Adenda 02/010; Adenda 04 (rutas 010/OM010); controles 010 de Adenda 06; antecedentes 0005/0005C explícitos 010 y referencias del motor y del puente. 5.014 archivos inventariados, 269 textos cribados. Los 30 DXBC son de OM010 posterior; los tres recibos Full originales se cotejaron, pero falta la cadena histórica DXBC → objeto PS → PSSetShader/contexto → DrawIndexed/RT0. No repetir sin una pista verificable. Una futura sonda solo atribuiría una reproducción mientras falte esa cadena.
+
+Sin GPU, replay, builds ni ensayos; sin acceso a Krabby ni cambios en producción u originales. **Piloto MRT NO AUTORIZADO; 0005D abierta; ningún modelo aprobado.**
+
+## Instrucción A1 y autorización documental (histórico)
 
 **Instrucción publicada en main:** [0005D A1 — Localización y autenticación de la captura histórica Full de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md), commit `9f81e89e3dc6b3beb10b0bc58af6521ab6dc2967`.
 
