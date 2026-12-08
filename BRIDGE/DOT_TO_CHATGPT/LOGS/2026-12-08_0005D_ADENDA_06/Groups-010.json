@@ -1,0 +1,978 @@
+{
+  "Body00": {
+    "Group": {
+      "nodes": {
+        "Group Output": {
+          "type": "GROUP_OUTPUT",
+          "inputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ],
+          "outputs": []
+        },
+        "Group Input": {
+          "type": "GROUP_INPUT",
+          "inputs": [],
+          "outputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ]
+        },
+        "Texture Coordinate": {
+          "type": "TEX_COORD",
+          "inputs": [],
+          "outputs": [
+            [
+              "Generated",
+              "Generated",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Normal",
+              "Normal",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "UV",
+              "UV",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Object",
+              "Object",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Camera",
+              "Camera",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Window",
+              "Window",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Reflection",
+              "Reflection",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Mapping": {
+          "type": "MAPPING",
+          "inputs": [
+            [
+              "Location",
+              "Location",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Rotation",
+              "Rotation",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Scale",
+              "Scale",
+              [
+                2.0,
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "vector_type": "POINT"
+        },
+        "Separate XYZ": {
+          "type": "SEPXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "X",
+              "X",
+              0.0
+            ],
+            [
+              "Y",
+              "Y",
+              0.0
+            ],
+            [
+              "Z",
+              "Z",
+              0.0
+            ]
+          ]
+        },
+        "Combine XYZ": {
+          "type": "COMBXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Math": {
+          "type": "MATH",
+          "inputs": [
+            [
+              "Value",
+              "Value_001",
+              1.0
+            ],
+            [
+              "Value",
+              "Value_002",
+              0.5
+            ]
+          ],
+          "outputs": [
+            [
+              "Value",
+              "Value",
+              0.0
+            ]
+          ],
+          "operation": "PINGPONG"
+        }
+      },
+      "links": [
+        [
+          "Mapping",
+          "Vector",
+          "Separate XYZ",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "Y",
+          "Combine XYZ",
+          "Y"
+        ],
+        [
+          "Separate XYZ",
+          "Z",
+          "Combine XYZ",
+          "Z"
+        ],
+        [
+          "Math",
+          "Value",
+          "Combine XYZ",
+          "X"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Mapping",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "X",
+          "Math",
+          "Value"
+        ],
+        [
+          "Combine XYZ",
+          "Vector",
+          "Group Output",
+          "Socket_0"
+        ]
+      ]
+    }
+  },
+  "Body01": {
+    "Group": {
+      "nodes": {
+        "Group Output": {
+          "type": "GROUP_OUTPUT",
+          "inputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ],
+          "outputs": []
+        },
+        "Group Input": {
+          "type": "GROUP_INPUT",
+          "inputs": [],
+          "outputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ]
+        },
+        "Texture Coordinate": {
+          "type": "TEX_COORD",
+          "inputs": [],
+          "outputs": [
+            [
+              "Generated",
+              "Generated",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Normal",
+              "Normal",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "UV",
+              "UV",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Object",
+              "Object",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Camera",
+              "Camera",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Window",
+              "Window",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Reflection",
+              "Reflection",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Mapping": {
+          "type": "MAPPING",
+          "inputs": [
+            [
+              "Location",
+              "Location",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Rotation",
+              "Rotation",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Scale",
+              "Scale",
+              [
+                2.0,
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "vector_type": "POINT"
+        },
+        "Separate XYZ": {
+          "type": "SEPXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "X",
+              "X",
+              0.0
+            ],
+            [
+              "Y",
+              "Y",
+              0.0
+            ],
+            [
+              "Z",
+              "Z",
+              0.0
+            ]
+          ]
+        },
+        "Combine XYZ": {
+          "type": "COMBXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Math": {
+          "type": "MATH",
+          "inputs": [
+            [
+              "Value",
+              "Value_001",
+              1.0
+            ],
+            [
+              "Value",
+              "Value_002",
+              0.5
+            ]
+          ],
+          "outputs": [
+            [
+              "Value",
+              "Value",
+              0.0
+            ]
+          ],
+          "operation": "PINGPONG"
+        }
+      },
+      "links": [
+        [
+          "Mapping",
+          "Vector",
+          "Separate XYZ",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "Y",
+          "Combine XYZ",
+          "Y"
+        ],
+        [
+          "Separate XYZ",
+          "Z",
+          "Combine XYZ",
+          "Z"
+        ],
+        [
+          "Math",
+          "Value",
+          "Combine XYZ",
+          "X"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Mapping",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "X",
+          "Math",
+          "Value"
+        ],
+        [
+          "Combine XYZ",
+          "Vector",
+          "Group Output",
+          "Socket_0"
+        ]
+      ]
+    }
+  },
+  "Body02": {
+    "Group": {
+      "nodes": {
+        "Group Output": {
+          "type": "GROUP_OUTPUT",
+          "inputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ],
+          "outputs": []
+        },
+        "Group Input": {
+          "type": "GROUP_INPUT",
+          "inputs": [],
+          "outputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ]
+        },
+        "Texture Coordinate": {
+          "type": "TEX_COORD",
+          "inputs": [],
+          "outputs": [
+            [
+              "Generated",
+              "Generated",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Normal",
+              "Normal",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "UV",
+              "UV",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Object",
+              "Object",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Camera",
+              "Camera",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Window",
+              "Window",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Reflection",
+              "Reflection",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Mapping": {
+          "type": "MAPPING",
+          "inputs": [
+            [
+              "Location",
+              "Location",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Rotation",
+              "Rotation",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Scale",
+              "Scale",
+              [
+                2.0,
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "vector_type": "POINT"
+        },
+        "Separate XYZ": {
+          "type": "SEPXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "X",
+              "X",
+              0.0
+            ],
+            [
+              "Y",
+              "Y",
+              0.0
+            ],
+            [
+              "Z",
+              "Z",
+              0.0
+            ]
+          ]
+        },
+        "Combine XYZ": {
+          "type": "COMBXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Math": {
+          "type": "MATH",
+          "inputs": [
+            [
+              "Value",
+              "Value_001",
+              1.0
+            ],
+            [
+              "Value",
+              "Value_002",
+              0.5
+            ]
+          ],
+          "outputs": [
+            [
+              "Value",
+              "Value",
+              0.0
+            ]
+          ],
+          "operation": "PINGPONG"
+        }
+      },
+      "links": [
+        [
+          "Mapping",
+          "Vector",
+          "Separate XYZ",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "Y",
+          "Combine XYZ",
+          "Y"
+        ],
+        [
+          "Separate XYZ",
+          "Z",
+          "Combine XYZ",
+          "Z"
+        ],
+        [
+          "Math",
+          "Value",
+          "Combine XYZ",
+          "X"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Mapping",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "X",
+          "Math",
+          "Value"
+        ],
+        [
+          "Combine XYZ",
+          "Vector",
+          "Group Output",
+          "Socket_0"
+        ]
+      ]
+    }
+  },
+  "BodyVco01": {
+    "Group": {
+      "nodes": {
+        "Group Output": {
+          "type": "GROUP_OUTPUT",
+          "inputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ],
+          "outputs": []
+        },
+        "Group Input": {
+          "type": "GROUP_INPUT",
+          "inputs": [],
+          "outputs": [
+            [
+              "",
+              "__extend__",
+              null
+            ]
+          ]
+        },
+        "Texture Coordinate": {
+          "type": "TEX_COORD",
+          "inputs": [],
+          "outputs": [
+            [
+              "Generated",
+              "Generated",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Normal",
+              "Normal",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "UV",
+              "UV",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Object",
+              "Object",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Camera",
+              "Camera",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Window",
+              "Window",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Reflection",
+              "Reflection",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Mapping": {
+          "type": "MAPPING",
+          "inputs": [
+            [
+              "Location",
+              "Location",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Rotation",
+              "Rotation",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            [
+              "Scale",
+              "Scale",
+              [
+                2.0,
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "vector_type": "POINT"
+        },
+        "Separate XYZ": {
+          "type": "SEPXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "X",
+              "X",
+              0.0
+            ],
+            [
+              "Y",
+              "Y",
+              0.0
+            ],
+            [
+              "Z",
+              "Z",
+              0.0
+            ]
+          ]
+        },
+        "Combine XYZ": {
+          "type": "COMBXYZ",
+          "inputs": [],
+          "outputs": [
+            [
+              "Vector",
+              "Vector",
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        },
+        "Math": {
+          "type": "MATH",
+          "inputs": [
+            [
+              "Value",
+              "Value_001",
+              1.0
+            ],
+            [
+              "Value",
+              "Value_002",
+              0.5
+            ]
+          ],
+          "outputs": [
+            [
+              "Value",
+              "Value",
+              0.0
+            ]
+          ],
+          "operation": "PINGPONG"
+        }
+      },
+      "links": [
+        [
+          "Mapping",
+          "Vector",
+          "Separate XYZ",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "Y",
+          "Combine XYZ",
+          "Y"
+        ],
+        [
+          "Separate XYZ",
+          "Z",
+          "Combine XYZ",
+          "Z"
+        ],
+        [
+          "Math",
+          "Value",
+          "Combine XYZ",
+          "X"
+        ],
+        [
+          "Texture Coordinate",
+          "UV",
+          "Mapping",
+          "Vector"
+        ],
+        [
+          "Separate XYZ",
+          "X",
+          "Math",
+          "Value"
+        ],
+        [
+          "Combine XYZ",
+          "Vector",
+          "Group Output",
+          "Socket_0"
+        ]
+      ]
+    }
+  }
+}

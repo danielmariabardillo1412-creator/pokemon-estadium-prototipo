@@ -1,0 +1,113 @@
+{
+  "scope": "Adenda 06, 010/180, 011/135: datos focales",
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/GPU-Verified.json": {
+      "sha256": "c00da5900e2ed43d351c90caa72d5a4a6b25de635646b7f27b952b995e0e6cc5",
+      "bytes": 458266
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Results-Public.json": {
+      "sha256": "4ebfaa1d789ae8a99e5a3f4c2ddd71c7263a7da147bed7c104884880948c10dd",
+      "bytes": 227575
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Preflight-Verified.json": {
+      "sha256": "2d865de39724625b713e8a3e8b85a8222bd7b0b96ba9aac1f1be83088d2f4272",
+      "bytes": 1492
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Points.json": {
+      "sha256": "d3a1669e056fc85f4b7376fbaaf600a7d0fc54dd63e5d5d5504cf44f60f67848",
+      "bytes": 8064
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Blender-Actual-010.json": {
+      "sha256": "505b2ea4cc202f6d86c73c3773b63a2acd2aa69af8ea416816e7d4c5bf96696f",
+      "bytes": 6116
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Blender-Actual-011.json": {
+      "sha256": "9ac40233addb37e5eba52fda238a16bd958d29ac774a5a5219412cf0707c76f4",
+      "bytes": 6541
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Groups-010.json": {
+      "sha256": "e3e062fdeadc1e0268b3f7fe0b62ca9ea1a29f1f2891a17bcf3a304ca30c529f",
+      "bytes": 19238
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Groups-011.json": {
+      "sha256": "a4a58d8855b6e9e5de3dd274b5ba7a36cb87d49107dd54d0a13aadcd27619ad6",
+      "bytes": 9621
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/GPU-run-02.log": {
+      "sha256": "e3124895b7ce644e85da2c809448a763c7cf12c7d86358d7e192b09a3c0f61cd",
+      "bytes": 225
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/select06.py": {
+      "sha256": "9ee202092de5ed4cc991e7668d6f15edd6670860cfdc5be06473e6f000eb6b5a",
+      "bytes": 688
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/build06.py": {
+      "sha256": "e32c026556e17c70de28df61309d44c752b48ceff8edc81550ddf9607c4d34f6",
+      "bytes": 6895
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/same_draw06.hpp": {
+      "sha256": "9913d5139b6a316bdaa9bf1d0eae9d45e2741c69dcc7a9eca3a9819debbeb586",
+      "bytes": 4956
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/run06.py": {
+      "sha256": "c21d68e59670f2707bb385fdbadddd27ce19d052b8e170eab216e92a3a6b9173",
+      "bytes": 5120
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/blender06.py": {
+      "sha256": "698b540151e6c734199fdf93f8eb65e6290a3aebff0f72a8e9d77c01e3db3aa0",
+      "bytes": 4057
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/run_blender06.py": {
+      "sha256": "4f68f368a91628f75ab207a94aa94089b9013c3ed7b4bae03b6a8bd6b5fba4f2",
+      "bytes": 595
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/groups06.py": {
+      "sha256": "354ed8a9de7743509b0c6a13bee2f833e03664507bf06f655a8bdce3ef107a14",
+      "bytes": 1292
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/run_groups06.py": {
+      "sha256": "890c1f09d842228ca10ad41a60d5188f9cf3bc6e81cb98ca5b296cf984412c80",
+      "bytes": 570
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/match06.py": {
+      "sha256": "3a0ae68ba5ca6f63ca01cee9b12a0a06e2ea43013ffe5cae66d3ca000a5bac3d",
+      "bytes": 2510
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/trace06.py": {
+      "sha256": "ce8a0da295ed3991613382d51926b6057746d0ae02cdbdf56635aab5763bf91f",
+      "bytes": 5605
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/coupon06.py": {
+      "sha256": "daf965f70b4316a9787eb1a0929b417c28fca7efb886fe88772b214d57374baa",
+      "bytes": 3308
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/run_coupons06.py": {
+      "sha256": "00f23525267a1e989f8533284d9cd36b9711b4f71b730e4d7df96446c6b6246d",
+      "bytes": 596
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/classify06.py": {
+      "sha256": "6b0fa1e3d6a224bfdc4ab1012213d6da8da5b9614dfedfc7841e0d6b9d2e0788",
+      "bytes": 2200
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/attest06.py": {
+      "sha256": "f9aac0ca4b1971e3d5919c16666cc2a27a3dcb58fdf4eb0a88b731d32d71ace7",
+      "bytes": 2379
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/report06.py": {
+      "sha256": "9f2d90ff0dac7af3e4eede37ed2ca5df1ab568ed603fff42bc8b81acf0a3c15b",
+      "bytes": 7382
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/verify06.py": {
+      "sha256": "f7276a512c8e96bdce5d48a590dfc9513d1596b588182441643e1d91ac622ff8",
+      "bytes": 1301
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/REPRODUCIR.md": {
+      "sha256": "027a8bb20a152fe0c8564930db40087c0cf13e1808db9af4788cf9f39f2e642f",
+      "bytes": 2445
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md": {
+      "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+      "bytes": 8430
+    }
+  }
+}

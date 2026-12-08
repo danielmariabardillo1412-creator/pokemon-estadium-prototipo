@@ -1,0 +1,44 @@
+{
+  "read_main_commit": "fcc973a1a6c24573c80c9d914da5d97765069789",
+  "verified_prior_evidence": true,
+  "verified_protected_inputs_after": true,
+  "source_branch": "stadium-hd-audit-004",
+  "source_head": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "source_tracked_changes": "",
+  "source_untracked_count": 1,
+  "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "gpu": "NVIDIA GeForce GTX 1660 Ti, 596.36, 6144 MiB",
+  "os": {
+    "Caption": "Microsoft Windows 10 Pro for Workstations",
+    "Version": "10.0.19045",
+    "BuildNumber": "19045"
+  },
+  "runtime_reference": [
+    {
+      "sha256": "2359b84d482cc1b45966db45823aa6963bb58e16702ee3babc6b639597fa2539",
+      "name": "d3d11.dll",
+      "file": "10.0.19041.5794 (WinBuild.160101.0800)"
+    },
+    {
+      "sha256": "d33765793e32eff65f9103efe2419184ab0b6289e69e69ce85aa7568f678c3b5",
+      "name": "dxgi.dll",
+      "file": "10.0.19041.5794 (WinBuild.160101.0800)"
+    },
+    {
+      "sha256": "f642940ffb5dca7e548ba2270686798cf6b4c74b60e88bbb22f0991868cae3e5",
+      "name": "d3dcompiler_47.dll",
+      "file": "10.0.19041.3636 (WinBuild.160101.0800)"
+    }
+  ],
+  "guard": {
+    "min_ram_kib": 2406400,
+    "min_vram_mib": 1400,
+    "max_gpu_percent_exclusive": 35,
+    "per_trial_in_GPU_Verified": true
+  },
+  "final_process_category_counts": {
+    "opencode": 1,
+    "opencode-cli": 2
+  },
+  "utc_final": "2026-12-08T03:30:15.953091+00:00"
+}
