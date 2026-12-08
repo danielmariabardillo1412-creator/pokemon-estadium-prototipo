@@ -1,0 +1,55 @@
+{
+  "baseline_main": "22f22446383ccbc0b5016ebdb1e1d433e4c8c7e2",
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A0_FASE_1_010_011.md": {
+      "bytes": 6780,
+      "sha256": "c03791e09a0cdbb4915f11f32d1ef9c1ef0755d4c068148d038e89387b684efa"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/Recibo.json": {
+      "bytes": 24147,
+      "sha256": "03573f7eb4cd5df0283d1dd6467da56c3e5e7b5d4123858b696de40339732ae0"
+    }
+  },
+  "sources": {
+    "BRIDGE/CURRENT_CONTEXT.md": {
+      "sha256": "b5e2c4b8cad4668bd03f1565ca292bb47b461c9a0ebfef16bc7186ee7d28e0f3",
+      "commit": "22f22446383ccbc0b5016ebdb1e1d433e4c8c7e2"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_PROPUESTA_TECNICA_010_011.md": {
+      "sha256": "e98eaabba97d438fe801a314414ce6eeb6aa93c64aea266e6968ec977328b272",
+      "commit": "75ac60f689ba24495ff0b1d10ccef692a703012c"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_DECISION_ALCANCE_010_011.md": {
+      "sha256": "56b860cc39e4f0bda9eb1ab7e25d47bcc06418c2920a29b030506e591c2ce16e",
+      "commit": "a0a2aed4770026cb8afd22affeccaa70fcc6c2ee"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md": {
+      "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md": {
+      "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json": {
+      "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-011.json": {
+      "sha256": "03d6b235a84b113f49f95cc3d214a2c46e7dc6e257e75b1f355d81f8c890dad6",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/010-Results.json": {
+      "sha256": "965e681d82a8e836cfc9303eed573c1aa6972e6541849666c859f55f32434058",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/011-Results.json": {
+      "sha256": "60dcf310b62bcc751abd200580e03bed0b6fed04de1a7ae15779a53ff8a48e02",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json": {
+      "sha256": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    }
+  }
+}
