@@ -6,13 +6,17 @@
 
 ## Estado actual y prioridad
 
-La última auditoría entregada es la **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
+**Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-- **Caterpie 010:** el control de color aisló el triángulo 98 en la muestra focal. La prueba sin cambiar shader no confirma el ID 108 de otro pase.
-- **Metapod 011:** el mismo método aisló el triángulo 148 de Eye a 135° en el control ensayado; falta resolver la diferencia de color con MRT.
-- **Krabby 098:** en el pase MRT las 38 muestras observadas son Body01 y no cambian al alternar el filtro. A 47°, 18/19 residuos medidos de Body00 quedan dentro de 2/255 con el filtro; el triángulo 7 mantiene un error de 14. Este pase no reproduce plenamente el par histórico.
-- El desempate global de profundidad se descarta como corrección. No hay un modelo aprobado, integración, ni ampliación de catálogo. Se trabaja solo sobre 010, 011 y 098. Venomoth queda aparcado.
-- Esta entrega autoriza solo publicar las evidencias de **0005C**. No implica autorización para publicar modificaciones o resultados posteriores.
+**Instrucción activa pendiente:** [0005D — Reconciliación del fragmento ganador, UV y texel](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md). La 0005D es una orden de investigación, no una auditoría completada ni una aprobación.
+
+**Commit del puente que añadió la instrucción 0005D:** 0ff3ff66a22820213b64d3303f0df1282185d645. La instrucción toma como baseline verificado la publicación 0005C 41a7d8668549d312d1f70d71905035dab78d52a2.
+
+- **Caterpie 010:** en 0005C, el control sin cambios en el pixel shader atribuye el resultado focal (430,396), muestra 3, 180° al triángulo 98 mediante split/cut; una sola ejecución por rango, pendiente de repetición. El MRT de 0005B observó un color distinto y no conservó el mismo contexto de muestra.
+- **Metapod 011:** en 0005C, el control focal (322,288), muestra 2, 135° atribuye una contribución al triángulo 148 mediante split/cut; una sola ejecución por rango, pendiente de repetición. El MRT de 0005B observó un color distinto y no conservó el mismo contexto de muestra.
+- **Krabby 098:** en 0005C, el punto (436,332), muestra 2, 47°, telemetría focal triángulo 7/programa 1, UV DX11 aproximada (0.43123555, 0.63424140), RGB [229,229,229] frente a referencia [231,221,215], delta máximo 14. Falta comparar UV Blender y lectura texel/sampler en el mismo triángulo.
+- El desempate global de profundidad se descarta como corrección. No hay un modelo aprobado, integración ni ampliación de catálogo. Se trabaja solo sobre 010, 011 y 098. Venomoth queda aparcado.
+- El usuario ha aprobado la investigación aislada 0005D y la publicación en el puente de informes, código propio de auditoría, telemetría numérica saneada, hashes y comparativas derivadas no protegidas. No autoriza cambios en producción, originales, Koffing, Ruta B, recursos protegidos ni interrupción de procesos activos.
 
 ## Proyecto local activo
 
@@ -87,21 +91,9 @@ En Caterpie, vista 180°, permanece una diferencia máxima de **112/255** en un 
 - Revisión visual final: pendiente.
 - Fase F y ampliación del catálogo: BLOCKED hasta cerrar esta validación.
 
-## Instrucción 0004 — trabajo pendiente
+## Instrucción 0004 — histórico
 
-Dot debe trabajar exclusivamente con Caterpie, Metapod y Krabby y seguir la instrucción 0004 en este orden:
-
-1. Reproducir el baseline 0003 sin sobrescribirlo.
-2. Medir o caracterizar rigurosamente las posiciones de las cuatro muestras MSAA 4×.
-3. Capturar valores por muestra antes del resolve.
-4. Validar el resolve real mediante fixtures sintéticas y swatches.
-5. Construir una referencia equivalente por muestra y comparar también la imagen resuelta.
-6. Definir perfiles sRGB/lineal mediante metadatos explícitos por textura/binding, sin heurísticas de especie, nombre, ruta o hash.
-7. Trazar las coordenadas, material, primitiva, UV, profundidad y texeles del residuo 112/255.
-8. Repetir las doce vistas, ejecutar regresiones y publicar resultados.
-9. Actualizar este contexto solo después de verificar los resultados.
-
-La instrucción 0004 no autoriza cambios en producción, ejecutable principal, originales, Koffing, Ruta B ni procesos activos.
+La instrucción 0004 fue el encargo anterior y dio lugar a las auditorías posteriores 0004, 0005, 0005B y 0005C. Su lista original se conserva en el archivo de instrucción, pero no debe tratarse como una cola pendiente ni repetirse completa. La prioridad vigente es exclusivamente la instrucción 0005D enlazada arriba.
 
 ## Histórico y referencias
 
@@ -115,6 +107,7 @@ Las auditorías y las instrucciones anteriores se conservan como histórico. Si 
 - [Instrucción 0002](CHATGPT_TO_DOT/INSTRUCTIONS/0002_AUDITORIA_03C_Y_SIGUIENTE_FASE.md)
 - [Instrucción 0003](CHATGPT_TO_DOT/INSTRUCTIONS/0003_VALIDACION_SILUETA_CAMARA_Y_MATERIALES.md)
 - [Instrucción 0004](CHATGPT_TO_DOT/INSTRUCTIONS/0004_CIERRE_COLOR_4X_Y_RESIDUOS.md)
+- [Instrucción activa 0005D](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md)
 
 ## Protección permanente
 
