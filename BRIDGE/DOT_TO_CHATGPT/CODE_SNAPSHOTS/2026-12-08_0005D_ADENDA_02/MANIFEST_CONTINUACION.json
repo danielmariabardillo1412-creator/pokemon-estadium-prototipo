@@ -1,0 +1,21 @@
+{
+  "scope": "Adenda 02 continuacion 011",
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/011-Continuacion.json": {
+      "sha256": "255b93a5cb9782a5409e8597e562f20b19efa288fb57f1ee57bc3bc797eb079c",
+      "bytes": 2177467
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/fullpixel_011.py": {
+      "sha256": "f65ca1037386f7255df580249bff5cef1488b906985097c68eb7f07c239efabe",
+      "bytes": 953
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/verify_continuacion.py": {
+      "sha256": "6f02102953466fed987710dbbde8fbfc509033edbef4927b093d2aa25144e8c7",
+      "bytes": 2174
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md": {
+      "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+      "bytes": 3933
+    }
+  }
+}
