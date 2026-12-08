@@ -1,0 +1,1285 @@
+{
+  "base_main": "70c995e3a6665ec3ebaa650b411d874e2cfb260d",
+  "scope": "Caterpie 010 / Range-010 Rep0–2-full / view 3_0 / 430,396 / m3",
+  "static_verdict": "PARTIAL_STATIC_PATH",
+  "runtime_verdict": "RUNTIME_BINDING_NOT_PROVEN",
+  "pilot_authorized": false,
+  "project_binary_executions": 0,
+  "new_compilations": 0,
+  "pe": {
+    "Range-010/audit.dll": {
+      "bytes": 2045952,
+      "sha256": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8",
+      "machine": "0x8664",
+      "pe_timestamp_raw": 1796692217,
+      "pe_timestamp_utc": "2026-12-08T01:10:17+00:00",
+      "rsds": [
+        {
+          "guid": "39bd397a-8455-1e7d-4c4c-44205044422e",
+          "age": 1,
+          "pdb_name_present": false
+        }
+      ],
+      "version_resource": false,
+      "imports_relevant": {
+        "D3DCOMPILER_47.dll": [
+          "D3DCompile"
+        ]
+      },
+      "exports_relevant": [
+        "PortDrawStadiumHD003Roles",
+        "PortGasVisualFlush",
+        "PortGasVisualSetPhase"
+      ],
+      "hlsl_literal": {
+        "section": ".rdata",
+        "rva": "0x156cf0",
+        "source_length_no_nul": 19631,
+        "raw_sha256": "9954c2b28b8d1d532106f7c5b828f85f0003869f4c24e082d493414f363701d8",
+        "lf_normalized_sha256": "9b0b8851921503dbc6ca46fa65805d1fdbeb328be5945b95de59e0fa5d790656",
+        "nul_terminated_branch_names": {
+          "PS_QA_Sample": true,
+          "PS_AuditGeometry": true,
+          "PS_AuditId": true,
+          "PORT_HD_QA_GEOMETRY": true,
+          "PORT_HD_QA_MATERIAL_ID": true,
+          "PORT_FIDELITY_004_CENTROID": false
+        }
+      }
+    },
+    "Range-010/audit.exe": {
+      "bytes": 92672,
+      "sha256": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "machine": "0x8664",
+      "pe_timestamp_raw": 1796686097,
+      "pe_timestamp_utc": "2026-12-07T23:28:17+00:00",
+      "rsds": [
+        {
+          "guid": "25691393-3fa2-778c-4c4c-44205044422e",
+          "age": 1,
+          "pdb_name_present": false
+        }
+      ],
+      "version_resource": false,
+      "imports_relevant": {
+        "d3d11.dll": [
+          "D3D11CreateDeviceAndSwapChain"
+        ],
+        "D3DCOMPILER_47.dll": [
+          "D3DCompile"
+        ],
+        "KERNEL32.dll": [
+          "GetProcAddress",
+          "LoadLibraryW"
+        ]
+      },
+      "exports_relevant": []
+    },
+    "Adenda02-010/audit.dll": {
+      "bytes": 2053120,
+      "sha256": "2a23fccd16d600c50c87eb8008198c5496925596a262dc7d31fb7ee2edfc8405",
+      "machine": "0x8664",
+      "pe_timestamp_raw": 1796693149,
+      "pe_timestamp_utc": "2026-12-08T01:25:49+00:00",
+      "rsds": [
+        {
+          "guid": "9df22c8e-dcd9-74e8-4c4c-44205044422e",
+          "age": 1,
+          "pdb_name_present": false
+        }
+      ],
+      "version_resource": false,
+      "imports_relevant": {
+        "D3DCOMPILER_47.dll": [
+          "D3DCompile"
+        ]
+      },
+      "exports_relevant": [
+        "PortDrawStadiumHD003Roles",
+        "PortGasVisualFlush",
+        "PortGasVisualSetPhase"
+      ],
+      "hlsl_literal": {
+        "section": ".rdata",
+        "rva": "0x158e90",
+        "source_length_no_nul": 19631,
+        "raw_sha256": "9954c2b28b8d1d532106f7c5b828f85f0003869f4c24e082d493414f363701d8",
+        "lf_normalized_sha256": "9b0b8851921503dbc6ca46fa65805d1fdbeb328be5945b95de59e0fa5d790656",
+        "nul_terminated_branch_names": {
+          "PS_QA_Sample": true,
+          "PS_AuditGeometry": true,
+          "PS_AuditId": true,
+          "PORT_HD_QA_GEOMETRY": true,
+          "PORT_HD_QA_MATERIAL_ID": true,
+          "PORT_FIDELITY_004_CENTROID": false
+        }
+      }
+    },
+    "OM010/audit.dll": {
+      "bytes": 2054144,
+      "sha256": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "machine": "0x8664",
+      "pe_timestamp_raw": 1796698713,
+      "pe_timestamp_utc": "2026-12-08T02:58:33+00:00",
+      "rsds": [
+        {
+          "guid": "0aa2cdd5-e71c-38cf-4c4c-44205044422e",
+          "age": 1,
+          "pdb_name_present": false
+        }
+      ],
+      "version_resource": false,
+      "imports_relevant": {
+        "D3DCOMPILER_47.dll": [
+          "D3DCompile"
+        ]
+      },
+      "exports_relevant": [
+        "PortDrawStadiumHD003Roles",
+        "PortGasVisualFlush",
+        "PortGasVisualSetPhase"
+      ],
+      "hlsl_literal": {
+        "section": ".rdata",
+        "rva": "0x158ef0",
+        "source_length_no_nul": 19631,
+        "raw_sha256": "9954c2b28b8d1d532106f7c5b828f85f0003869f4c24e082d493414f363701d8",
+        "lf_normalized_sha256": "9b0b8851921503dbc6ca46fa65805d1fdbeb328be5945b95de59e0fa5d790656",
+        "nul_terminated_branch_names": {
+          "PS_QA_Sample": true,
+          "PS_AuditGeometry": true,
+          "PS_AuditId": true,
+          "PORT_HD_QA_GEOMETRY": true,
+          "PORT_HD_QA_MATERIAL_ID": true,
+          "PORT_FIDELITY_004_CENTROID": false
+        }
+      }
+    }
+  },
+  "build_recipe": {
+    "cxx": "MSYS2 clang64 clang++; version not pinned in Full receipts",
+    "flags": [
+      "-std=gnu++20",
+      "-O1",
+      "-DNDEBUG",
+      "-shared",
+      "-DFASTGLTF_USE_64BIT_FLOAT=0",
+      "-DHD004_EXPLICIT_ROLE_CONTRACT=1",
+      "-DHD005_MATERIAL_MOTION_PROBE=1",
+      "-DHD005_GAS_DEPTH_OBSERVE=1"
+    ],
+    "archived_module_hash": null,
+    "source_commit_for_exact_historical_bundle": null
+  },
+  "om_reference": {
+    "bytes": 26212,
+    "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "historical_ownership": false,
+    "rdc_or_trace_search": false,
+    "compiler_creator_string": "Microsoft (R) HLSL Shader Compiler 10.1",
+    "chunks": [
+      {
+        "tag": "RDEF",
+        "bytes": 2508
+      },
+      {
+        "tag": "ISGN",
+        "bytes": 288
+      },
+      {
+        "tag": "OSGN",
+        "bytes": 44
+      },
+      {
+        "tag": "SHEX",
+        "bytes": 23132
+      },
+      {
+        "tag": "STAT",
+        "bytes": 148
+      }
+    ],
+    "a1_matches": 30,
+    "offline_source_sha256": "ac0d96cc67277f15870580ed3c16a396332376e8d40204de3d20de5fce110aae",
+    "raw_literal_sha256": "9954c2b28b8d1d532106f7c5b828f85f0003869f4c24e082d493414f363701d8"
+  },
+  "historical_replicas": [
+    {
+      "replica": 0,
+      "receipt": {
+        "bytes": 63207,
+        "sha256": "f99835fc9cfb438d8b292e5e1968b10453e432f330135c4bcaee89bf7dceb41e"
+      },
+      "scene_log": {
+        "bytes": 17501,
+        "sha256": "1f8bc55c7f7eab5283253e8f3d8c24fa0ba31ebf2d496705ea80e1c2e550e1c6"
+      },
+      "plan_sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "files": {
+        "Host/audit.exe": {
+          "bytes": 92672,
+          "sha256": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad"
+        },
+        "Build010/audit.dll": {
+          "bytes": 2045952,
+          "sha256": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8"
+        },
+        "Host/host_samples.cpp": {
+          "bytes": 20855,
+          "sha256": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee"
+        },
+        "Build010/native_audit.cpp": {
+          "bytes": 107215,
+          "sha256": "ae55e32394e831fe9816c60f15e131bcbbb3fbe76a79de02c4f9e69464effda0"
+        },
+        "Build010/bio_shader.hpp": {
+          "bytes": 3492,
+          "sha256": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca"
+        },
+        "Build010/bio_maps.hpp": {
+          "bytes": 684,
+          "sha256": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+        }
+      },
+      "draws": [
+        {
+          "log_ordinal": 1,
+          "scene_log_line": 73,
+          "tick": 4,
+          "program": 5,
+          "material": "BodyVco00",
+          "index_count": 1272,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "0",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 2,
+          "scene_log_line": 76,
+          "tick": 4,
+          "program": 4,
+          "material": "BodySpc",
+          "index_count": 708,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "1",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 3,
+          "scene_log_line": 79,
+          "tick": 4,
+          "program": 1,
+          "material": "Body00",
+          "index_count": 3366,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "2",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 4,
+          "scene_log_line": 82,
+          "tick": 4,
+          "program": 2,
+          "material": "Body01",
+          "index_count": 2808,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "3",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 5,
+          "scene_log_line": 85,
+          "tick": 4,
+          "program": 3,
+          "material": "Body02",
+          "index_count": 2856,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "4",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 6,
+          "scene_log_line": 88,
+          "tick": 4,
+          "program": 6,
+          "material": "BodyVco01",
+          "index_count": 2088,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "5",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "replica": 1,
+      "receipt": {
+        "bytes": 63207,
+        "sha256": "c61ad26d67e483c7fcc38f6f718a837c5fa7943ee2abde82d423d3f7aabe10fe"
+      },
+      "scene_log": {
+        "bytes": 17501,
+        "sha256": "ad7f1e0db1499b3c8eca3e44a2ac11e54c55f2138a108f5d162fd20d08d438a6"
+      },
+      "plan_sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "files": {
+        "Host/audit.exe": {
+          "bytes": 92672,
+          "sha256": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad"
+        },
+        "Build010/audit.dll": {
+          "bytes": 2045952,
+          "sha256": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8"
+        },
+        "Host/host_samples.cpp": {
+          "bytes": 20855,
+          "sha256": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee"
+        },
+        "Build010/native_audit.cpp": {
+          "bytes": 107215,
+          "sha256": "ae55e32394e831fe9816c60f15e131bcbbb3fbe76a79de02c4f9e69464effda0"
+        },
+        "Build010/bio_shader.hpp": {
+          "bytes": 3492,
+          "sha256": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca"
+        },
+        "Build010/bio_maps.hpp": {
+          "bytes": 684,
+          "sha256": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+        }
+      },
+      "draws": [
+        {
+          "log_ordinal": 1,
+          "scene_log_line": 73,
+          "tick": 4,
+          "program": 5,
+          "material": "BodyVco00",
+          "index_count": 1272,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "0",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 2,
+          "scene_log_line": 76,
+          "tick": 4,
+          "program": 4,
+          "material": "BodySpc",
+          "index_count": 708,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "1",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 3,
+          "scene_log_line": 79,
+          "tick": 4,
+          "program": 1,
+          "material": "Body00",
+          "index_count": 3366,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "2",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 4,
+          "scene_log_line": 82,
+          "tick": 4,
+          "program": 2,
+          "material": "Body01",
+          "index_count": 2808,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "3",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 5,
+          "scene_log_line": 85,
+          "tick": 4,
+          "program": 3,
+          "material": "Body02",
+          "index_count": 2856,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "4",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 6,
+          "scene_log_line": 88,
+          "tick": 4,
+          "program": 6,
+          "material": "BodyVco01",
+          "index_count": 2088,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "5",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "replica": 2,
+      "receipt": {
+        "bytes": 63207,
+        "sha256": "d06b2b69fc6804f3a1a25d4d3cd822b435095609cae696c6b5b67ca29b26628d"
+      },
+      "scene_log": {
+        "bytes": 17501,
+        "sha256": "bd4dca8d040b0064bee0e28cc44899d5a5c17d088618f24cc86b3d4485605507"
+      },
+      "plan_sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "files": {
+        "Host/audit.exe": {
+          "bytes": 92672,
+          "sha256": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad"
+        },
+        "Build010/audit.dll": {
+          "bytes": 2045952,
+          "sha256": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8"
+        },
+        "Host/host_samples.cpp": {
+          "bytes": 20855,
+          "sha256": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee"
+        },
+        "Build010/native_audit.cpp": {
+          "bytes": 107215,
+          "sha256": "ae55e32394e831fe9816c60f15e131bcbbb3fbe76a79de02c4f9e69464effda0"
+        },
+        "Build010/bio_shader.hpp": {
+          "bytes": 3492,
+          "sha256": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca"
+        },
+        "Build010/bio_maps.hpp": {
+          "bytes": 684,
+          "sha256": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+        }
+      },
+      "draws": [
+        {
+          "log_ordinal": 1,
+          "scene_log_line": 73,
+          "tick": 4,
+          "program": 5,
+          "material": "BodyVco00",
+          "index_count": 1272,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "0",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 2,
+          "scene_log_line": 76,
+          "tick": 4,
+          "program": 4,
+          "material": "BodySpc",
+          "index_count": 708,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "1",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 3,
+          "scene_log_line": 79,
+          "tick": 4,
+          "program": 1,
+          "material": "Body00",
+          "index_count": 3366,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "2",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 4,
+          "scene_log_line": 82,
+          "tick": 4,
+          "program": 2,
+          "material": "Body01",
+          "index_count": 2808,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "3",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 5,
+          "scene_log_line": 85,
+          "tick": 4,
+          "program": 3,
+          "material": "Body02",
+          "index_count": 2856,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "4",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        },
+        {
+          "log_ordinal": 6,
+          "scene_log_line": 88,
+          "tick": 4,
+          "program": 6,
+          "material": "BodyVco01",
+          "index_count": 2088,
+          "index_abi": "R32_UINT; offset=0",
+          "static_draw_callsite": "native_audit.cpp:1436",
+          "static_bind_callsite": "native_audit.cpp:1126, once before the loop",
+          "binding": "inherited within same Pass::Draw on host immediate context (static)",
+          "expected_ps_entry": "PS_QA_Sample",
+          "expected_ps_profile": "ps_5_0",
+          "dxbc_source": "D3DCompile of embedded HLSL during Pass construction",
+          "candidate_reference_dxbc_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "historical_dxbc_sha256": null,
+          "historical_ps_object_id": null,
+          "api_event_id": null,
+          "alternate_guards": [
+            "PORT_HD_QA_GEOMETRY",
+            "PORT_HD_QA_MATERIAL_ID"
+          ],
+          "state_summary": {
+            "tick": "4",
+            "node": "36",
+            "mesh": "0",
+            "primitive": "5",
+            "mode": "0",
+            "cutoff": "0.5",
+            "depth": "1,1,4",
+            "stencil": "0",
+            "cull": "1",
+            "ccw": "1",
+            "clip": "1",
+            "scissor_on": "1",
+            "msaa": "1",
+            "blend": "0",
+            "a2c": "0",
+            "alpha_blend": "2,1,1",
+            "sample_mask": "4294967295",
+            "encode": "1",
+            "srv_sampler_slots": [
+              "28,20,1,1",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0",
+              "0,0,0,0"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
