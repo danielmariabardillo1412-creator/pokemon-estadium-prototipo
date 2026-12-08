@@ -1,0 +1,367 @@
+{
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_09_MATRIZ_CIERRE.md": {
+      "sha256": "8d37dfaa90282a5f6ffb02a3e6aa5fb40ef96e78f3dad12065f7876769324439",
+      "bytes": 24431
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_09/MatrizCierre.json": {
+      "sha256": "cec1d7311089157b2053a1c6c2932aa7953462a6688695a87e3d0ab5bd9ac8f0",
+      "bytes": 66184
+    }
+  },
+  "source_refs": {
+    "rC": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+      "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+      "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+      "bytes": 6258
+    },
+    "rD": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+      "bytes": 5758
+    },
+    "iOriginal": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+      "commit": "0ff3ff66a22820213b64d3303f0df1282185d645",
+      "sha256": "8a27d2a7e2e5110e52a2d4f5921ec443b40a9f33a5005957969db3b05bcd6509",
+      "bytes": 21463
+    },
+    "iPriority": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+      "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+      "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+      "bytes": 27002
+    },
+    "ctx": {
+      "path": "BRIDGE/CURRENT_CONTEXT.md",
+      "commit": "e25cf4f6aa639827a9d94a739a21cd7f85f7cdfa",
+      "sha256": "a78aa939f5eaddcd00c710171584691d87b33c6df58b0d5290cbbe4ff20dea80",
+      "bytes": 24123
+    },
+    "i02": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+      "commit": "7d559011b6e41d7ebaae952989cb324bb31e5ac9",
+      "sha256": "c0d41f54af028a65f4159af4c390b8407a35498dcecb09944ac59721233cf7c5",
+      "bytes": 18189
+    },
+    "i03": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+      "commit": "be06577fbf66818e5e2d4f95581e6834a5c3c97c",
+      "sha256": "c20ea69069d2b5ac2b196cb24c122f4f3a5c51a6e327a328bb01d56eaf6288c4",
+      "bytes": 11912
+    },
+    "i04": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md",
+      "commit": "b2a4753eccd88307c3f32dc4bdb5e232019ca17c",
+      "sha256": "1480b0a65c3ea238f55b7d91d0f82e8c5ad1509f965c8f3e45f5fe90ddd2a373",
+      "bytes": 6729
+    },
+    "i05": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_05_CAPACIDADES_FORMATO_Y_CONTROL_WARP.md",
+      "commit": "f504ee6e587409a8a8002bde4416cd9c8214d1fa",
+      "sha256": "dc6452633b5dd33e1082fdef6a16241f4d0a74d7e436c279e33a5d5bf4f66055",
+      "bytes": 12106
+    },
+    "i06": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md",
+      "commit": "bf11a4c1b5675dc4aa4d36f48f24f650a8fa9887",
+      "sha256": "cd4362ae156cbe4f0f3d31c1c6f5f478bf0f5cf2492d689dd41b7d9bc611fff9",
+      "bytes": 15039
+    },
+    "i07": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+      "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+      "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+      "bytes": 15987
+    },
+    "i08": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md",
+      "commit": "a9ee6e57e576606574b862bad206ffcbc3950650",
+      "sha256": "25956aa495d953b0daa47256ea1696cbebcb8f6329d7f88af8c5ccab12c73e0c",
+      "bytes": 10820
+    },
+    "i09": {
+      "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md",
+      "commit": "ee9f3e98eefac3f88f68602f6c91180811fdb863",
+      "sha256": "95bfc14f372c14c0629c5d144e2dbdbc1ea1380ecde4e40fa35d4186b352c385",
+      "bytes": 10209
+    },
+    "r02": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+      "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+      "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+      "bytes": 5614
+    },
+    "r02c": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+      "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+      "bytes": 3933
+    },
+    "r03": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+      "bytes": 11910
+    },
+    "r05": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+      "bytes": 5604
+    },
+    "r06": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+      "bytes": 8430
+    },
+    "r07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+      "bytes": 7658
+    },
+    "r08": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "cedcbde58e011c339b312290f414d303eead03f23e4aa29c23163797f5195907",
+      "bytes": 5351
+    },
+    "f10": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+      "bytes": 26929
+    },
+    "f11": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-011.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "03d6b235a84b113f49f95cc3d214a2c46e7dc6e257e75b1f355d81f8c890dad6",
+      "bytes": 26634
+    },
+    "p10": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-010.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "e67f6100a6785e0042c6f64d616480f23a3a0e4a62bdbe49a65ce5770bb71f4c",
+      "bytes": 12433
+    },
+    "p11": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-011.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "6f03ab509795c461e500215377f3d27bff56f5d20435b46af66664ec1a7778b6",
+      "bytes": 12617
+    },
+    "a10": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/010-Evidence.json",
+      "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+      "sha256": "d1d2936595a858139592f2442c9326201dd19c0fe937a1d59c70d68e8900e091",
+      "bytes": 1391348
+    },
+    "a11c": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/011-Continuacion.json",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+      "sha256": "255b93a5cb9782a5409e8597e562f20b19efa288fb57f1ee57bc3bc797eb079c",
+      "bytes": 2177467
+    },
+    "flag10": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Flags-010-Results.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "900f654c5c7cc70d1f9482cc60f0e0b8fb26a286220973db1c32b59725ebcc76",
+      "bytes": 140993
+    },
+    "flag11": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Flags-011-Results.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "acfc98d00991d95e65adb4566d5f784ed3622bc5e6cab0bf646c910a15f4ca80",
+      "bytes": 100383
+    },
+    "corners": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Source-Corner-Matches.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "167ab0e35a451582348762da8dab9fbb9b0ef3219aa86a403085f6fa870417e3",
+      "bytes": 4407
+    },
+    "taps": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Source-Taps.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "b70d5ba4b12dab3acb773ec7c7e22b66a8ab5a747bebd6207e06158c27cdf255",
+      "bytes": 7089
+    },
+    "oms": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+      "bytes": 96373
+    },
+    "views": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Views-Metrics.json",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "95dd3a13ce180e2deba7501235c4be7576fa9d6853f9fa68f01788c7a2063a57",
+      "bytes": 21653
+    },
+    "adapters": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Adapter-Comparison.json",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "416f0e99b474b24905f792d8a4dea52b1085c31953ce352e632daf3ea6a08939",
+      "bytes": 15273
+    },
+    "g06": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Results-Public.json",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "4ebfaa1d789ae8a99e5a3f4c2ddd71c7263a7da147bed7c104884880948c10dd",
+      "bytes": 227575
+    },
+    "e06": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Preflight-Verified.json",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "2d865de39724625b713e8a3e8b85a8222bd7b0b96ba9aac1f1be83088d2f4272",
+      "bytes": 1492
+    },
+    "a07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-Attribution.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "a7347380ca28362ca670fe85048cd0f47274e6c6969bb203e160808c1b00d1f8",
+      "bytes": 22021
+    },
+    "g07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-GPU.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "26660ecf79b4e73773449d1146f039dd5c6fb088955f41c6886eef81a09da2b5",
+      "bytes": 75545
+    },
+    "b07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/B/LineB-GPU.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "711d9dc96d29942e5385ca75eee17f5d5947d645a1c05b8def0e14eed55bcc16",
+      "bytes": 138269
+    },
+    "uv07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/C/UV-Attribution.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "ddc95837899d86b40cb01f55eae635d8efd1f6a15892990c3730fca4e119885b",
+      "bytes": 7274
+    },
+    "d08": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Results.json",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "d609da2f4db7ebe88930f0d3cece795f582273c2ea8241aeda06b74a84c85134",
+      "bytes": 49185
+    },
+    "e08": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Preflight.json",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "0155534a7c7758abe78000ee9e76b16b09bfe7dfeeb3108678443ca3b349579b",
+      "bytes": 2574
+    },
+    "mD": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/MANIFEST.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "82871af2101b6b99f1606c69a08b984abf561517cbadade4c0726a047820230b",
+      "bytes": 2536
+    },
+    "m02": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST.json",
+      "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+      "sha256": "52e0f0c3c726ba9eb0101d075cfdcb8a4a178086db9956799683f62808f1a854",
+      "bytes": 3045
+    },
+    "m02c": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+      "sha256": "2736f3c5f39aca0b2ec0e84f901bd2eb6752ac92585a7e13eca44a949d4e8f2d",
+      "bytes": 860
+    },
+    "m03": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/MANIFEST.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "170843be8f4fbb8d2274ed6f70addeb5669d5177c13844f4dc2941869666406d",
+      "bytes": 8279
+    },
+    "m05": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/MANIFEST.json",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+      "bytes": 3603
+    },
+    "m06": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/MANIFEST.json",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+      "bytes": 5359
+    },
+    "m07": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/MANIFEST.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+      "bytes": 4815
+    },
+    "m08": {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/MANIFEST.json",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "47e1339ee05724c775dec0553fa9c14589aa50866a17346e3c0a940f8ee49539",
+      "bytes": 2164
+    }
+  },
+  "verified_publications": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/MANIFEST.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "82871af2101b6b99f1606c69a08b984abf561517cbadade4c0726a047820230b",
+      "artifact_count": 10,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST.json",
+      "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+      "sha256": "52e0f0c3c726ba9eb0101d075cfdcb8a4a178086db9956799683f62808f1a854",
+      "artifact_count": 16,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+      "sha256": "2736f3c5f39aca0b2ec0e84f901bd2eb6752ac92585a7e13eca44a949d4e8f2d",
+      "artifact_count": 5,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/MANIFEST.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "170843be8f4fbb8d2274ed6f70addeb5669d5177c13844f4dc2941869666406d",
+      "artifact_count": 42,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/MANIFEST.json",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+      "artifact_count": 19,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/MANIFEST.json",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+      "artifact_count": 28,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/MANIFEST.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+      "artifact_count": 25,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/MANIFEST.json",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "47e1339ee05724c775dec0553fa9c14589aa50866a17346e3c0a940f8ee49539",
+      "artifact_count": 12,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    }
+  ],
+  "scope": "Public sources only; no private Krabby evidence or test runs."
+}

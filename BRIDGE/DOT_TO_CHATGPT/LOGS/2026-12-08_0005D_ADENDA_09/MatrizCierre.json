@@ -1,0 +1,1351 @@
+{
+  "version": "0005D-Adenda-09",
+  "status_0005D": "OPEN",
+  "last_completed_audit": "0005C",
+  "visually_approved_models": [],
+  "production_integration_authorised": false,
+  "metadata": {
+    "input_main": "e25cf4f6aa639827a9d94a739a21cd7f85f7cdfa",
+    "working_branch": "main",
+    "checkout_before": "clean after ff-only",
+    "mode": "public documentation only",
+    "new_gpu_runs": 0,
+    "new_cpu_reconstruction_runs": 0,
+    "private_krabby_access": false,
+    "project_touched": false
+  },
+  "criteria_section_12_summary": {
+    "PARTIAL": 1,
+    "PASS": 8,
+    "EXCLUDED_BY_LATER_SCOPE": 1
+  },
+  "full_summary": {
+    "PARTIAL": 7,
+    "PASS": 14,
+    "EXCLUDED_BY_LATER_SCOPE": 4,
+    "SUPERSEDED": 3,
+    "OPTIONAL_NOT_REPRODUCIBLE": 1,
+    "BLOCKED": 1
+  },
+  "criteria": [
+    {
+      "id": "12.1",
+      "status": "PARTIAL",
+      "requirement": "Contraste 0005B/0005C por hashes y estados",
+      "result": "La tabla pública verifica GLB/.blend/mapas y documenta host, fuentes, DLL, MRT/readback y estados visibles distintos o iguales. El cambio reproducido en una DLL fija demuestra que MRT no es necesario; el flag de color aísla un factor experimental, no toda la causalidad entre los dos binarios históricos.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "f10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+          "bytes": 26929
+        },
+        {
+          "id": "f11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-011.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "03d6b235a84b113f49f95cc3d214a2c46e7dc6e257e75b1f355d81f8c890dad6",
+          "bytes": 26634
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        }
+      ],
+      "missing": "El bytecode PS histórico, R32_UINT realmente ligado en ambas ejecuciones históricas y todos los campos de sampler no quedaron capturados contemporáneamente; los recibos posteriores no los retrovalidan.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "12.2",
+      "status": "PASS",
+      "requirement": "Réplicas y controles de rango originales",
+      "result": "42 procesos: dos especies × siete modos × tres réplicas estables. Full y Split coinciden; Only y Cut son controles válidos, aunque Only no iguala el Full histórico.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "f10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+          "bytes": 26929
+        },
+        {
+          "id": "f11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-011.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "03d6b235a84b113f49f95cc3d214a2c46e7dc6e257e75b1f355d81f8c890dad6",
+          "bytes": 26634
+        },
+        {
+          "id": "r02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+          "bytes": 5614
+        },
+        {
+          "id": "r02c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+          "bytes": 3933
+        }
+      ],
+      "missing": "Ninguna para el requisito de controles y réplicas; no implica atribución cromática única.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "12.3",
+      "status": "PASS",
+      "requirement": "Neutralidad o rechazo de cada instrumentación evaluada",
+      "result": "El MRT histórico que altera el color quedó marcado no neutro. Los controles neutros de clon, MRT del mismo draw, GS/SO y profundidad son válidos solo contra sus respectivos baselines y en las muestras verificadas; la ruta Eye contrasta B con y sin telemetría.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "r02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+          "bytes": 5614
+        },
+        {
+          "id": "g06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Results-Public.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "4ebfaa1d789ae8a99e5a3f4c2ddd71c7263a7da147bed7c104884880948c10dd",
+          "bytes": 227575
+        },
+        {
+          "id": "g07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "26660ecf79b4e73773449d1146f039dd5c6fb088955f41c6886eef81a09da2b5",
+          "bytes": 75545
+        },
+        {
+          "id": "b07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/B/LineB-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "711d9dc96d29942e5385ca75eee17f5d5947d645a1c05b8def0e14eed55bcc16",
+          "bytes": 138269
+        },
+        {
+          "id": "d08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Results.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "d609da2f4db7ebe88930f0d3cece795f582273c2ea8241aeda06b74a84c85134",
+          "bytes": 49185
+        }
+      ],
+      "missing": "No hay garantía de neutralidad fuera de los controles publicados.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "12.4",
+      "status": "PASS",
+      "requirement": "Reconstrucción UV o documentación del límite",
+      "result": "Para 010 #98 y 011 #148 hay UV perspectiva CPU con la posición MSAA física y cruce por esquinas Blender→GLB. Consta por qué la UV del escritor del RGB histórico no puede certificarse: Only/MRT no conserva Full; en Krabby rige la exclusión posterior.",
+      "sources": [
+        {
+          "id": "p10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-010.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "e67f6100a6785e0042c6f64d616480f23a3a0e4a62bdbe49a65ce5770bb71f4c",
+          "bytes": 12433
+        },
+        {
+          "id": "p11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-011.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "6f03ab509795c461e500215377f3d27bff56f5d20435b46af66664ec1a7778b6",
+          "bytes": 12617
+        },
+        {
+          "id": "corners",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Source-Corner-Matches.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "167ab0e35a451582348762da8dab9fbb9b0ef3219aa86a403085f6fa870417e3",
+          "bytes": 4407
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        }
+      ],
+      "missing": "La trazabilidad neutral de UV del escritor histórico no queda probada. Véase A-06b y 12.5; este PASS cubre reconstrucción y límite documentado, no identidad de Full.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "12.5",
+      "status": "EXCLUDED_BY_LATER_SCOPE",
+      "requirement": "Krabby 47°: una muestra Blender equivalente",
+      "result": "La enmienda original exige igualar antes superficie y cobertura y mantener local toda prueba nueva. Adendas 07–09 excluyen la especie y el acceso al material privado; el criterio no se da por satisfecho.",
+      "sources": [
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "i08",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md",
+          "commit": "a9ee6e57e576606574b862bad206ffcbc3950650",
+          "sha256": "25956aa495d953b0daa47256ea1696cbebcb8f6329d7f88af8c5ccab12c73e0c",
+          "bytes": 10820
+        },
+        {
+          "id": "i09",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md",
+          "commit": "ee9f3e98eefac3f88f68602f6c91180811fdb863",
+          "sha256": "95bfc14f372c14c0629c5d144e2dbdbc1ea1380ecde4e40fa35d4186b352c385",
+          "bytes": 10209
+        },
+        {
+          "id": "rC",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+          "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+          "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+          "bytes": 6258
+        }
+      ],
+      "missing": "Decisión expresa del usuario para excluir 098 del criterio de cierre de 0005D y conservar Fase B como pendiente separada. No se levantan las guardias ni se infiere un resultado.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "12.6",
+      "status": "PASS",
+      "requirement": "Verificación automática de controles y trazabilidad pública",
+      "result": "Se documentan particiones, hashes, réplicas y correspondencia física en las pruebas públicas. Adenda 02 comprueba el IB real en su banco; 03/04 contrasta lectores, 06–08 conservan comparación independiente o A/B según el caso.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "r02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+          "bytes": 5614
+        },
+        {
+          "id": "r02c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+          "bytes": 3933
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "g06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Results-Public.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "4ebfaa1d789ae8a99e5a3f4c2ddd71c7263a7da147bed7c104884880948c10dd",
+          "bytes": 227575
+        },
+        {
+          "id": "g07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "26660ecf79b4e73773449d1146f039dd5c6fb088955f41c6886eef81a09da2b5",
+          "bytes": 75545
+        },
+        {
+          "id": "d08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Results.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "d609da2f4db7ebe88930f0d3cece795f582273c2ea8241aeda06b74a84c85134",
+          "bytes": 49185
+        }
+      ],
+      "missing": "No certifica retrospectivamente el IB ligado en los pases 0005B/0005C; 12.1 es independiente.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "12.7",
+      "status": "PASS",
+      "requirement": "Cobertura de los manifiestos",
+      "result": "Los ocho manifiestos del parcial 0005D y entregas 02–08 cubren todos los archivos de sus commits de evidencia, incluyendo cada manifiesto como archivo autocontenido comprobado por separado.",
+      "sources": [
+        {
+          "id": "mD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/MANIFEST.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "82871af2101b6b99f1606c69a08b984abf561517cbadade4c0726a047820230b",
+          "bytes": 2536
+        },
+        {
+          "id": "m02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST.json",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "52e0f0c3c726ba9eb0101d075cfdcb8a4a178086db9956799683f62808f1a854",
+          "bytes": 3045
+        },
+        {
+          "id": "m02c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "2736f3c5f39aca0b2ec0e84f901bd2eb6752ac92585a7e13eca44a949d4e8f2d",
+          "bytes": 860
+        },
+        {
+          "id": "m03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/MANIFEST.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "170843be8f4fbb8d2274ed6f70addeb5669d5177c13844f4dc2941869666406d",
+          "bytes": 8279
+        },
+        {
+          "id": "m05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/MANIFEST.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+          "bytes": 3603
+        },
+        {
+          "id": "m06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/MANIFEST.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+          "bytes": 5359
+        },
+        {
+          "id": "m07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/MANIFEST.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+          "bytes": 4815
+        },
+        {
+          "id": "m08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/MANIFEST.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "47e1339ee05724c775dec0553fa9c14589aa50866a17346e3c0a940f8ee49539",
+          "bytes": 2164
+        }
+      ],
+      "missing": "No aplica a binarios o datos privados que no se publicaron.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "12.8",
+      "status": "PASS",
+      "requirement": "Separación de hechos, inferencias y pendientes",
+      "result": "Los informes distinguen el cambio ligado al flag de una supuesta causa interna; separan predicción CPU, diagnóstico no neutro, medición y límites. No presentan máscaras, WARP, Eye ni el empate como solución de producción.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "r05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+          "bytes": 5604
+        },
+        {
+          "id": "r06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+          "bytes": 8430
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        },
+        {
+          "id": "r08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "cedcbde58e011c339b312290f414d303eead03f23e4aa29c23163797f5195907",
+          "bytes": 5351
+        }
+      ],
+      "missing": "La causa interna histórica sigue abierta, no es una deficiencia de la declaración de límites.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "12.9",
+      "status": "PASS",
+      "requirement": "Protección de producción, originales, Koffing, Ruta B y procesos",
+      "result": "Preflights, hashes y guardias históricos documentan ensayos aislados y protección. La Adenda 09 solo leyó y escribió en el puente público y en su área temporal; no revalidó hashes privados ni abrió el proyecto del juego.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "r02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+          "bytes": 5614
+        },
+        {
+          "id": "e06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Preflight-Verified.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "2d865de39724625b713e8a3e8b85a8222bd7b0b96ba9aac1f1be83088d2f4272",
+          "bytes": 1492
+        },
+        {
+          "id": "e08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Preflight.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "0155534a7c7758abe78000ee9e76b16b09bfe7dfeeb3108678443ca3b349579b",
+          "bytes": 2574
+        }
+      ],
+      "missing": "PASS documental sustentado en los recibos históricos, no nueva inspección de la máquina del juego.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "12.10",
+      "status": "PASS",
+      "requirement": "Verificación e informe del SHA en main",
+      "result": "Los ocho commits de evidencias son ancestros de main y los archivos verificados coinciden en contenido y SHA-256. Los verificadores públicos 06/07/08 cotejaron además los bytes publicados de 28/25/12 archivos.",
+      "sources": [
+        {
+          "id": "mD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/MANIFEST.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "82871af2101b6b99f1606c69a08b984abf561517cbadade4c0726a047820230b",
+          "bytes": 2536
+        },
+        {
+          "id": "m02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST.json",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "52e0f0c3c726ba9eb0101d075cfdcb8a4a178086db9956799683f62808f1a854",
+          "bytes": 3045
+        },
+        {
+          "id": "m02c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "2736f3c5f39aca0b2ec0e84f901bd2eb6752ac92585a7e13eca44a949d4e8f2d",
+          "bytes": 860
+        },
+        {
+          "id": "m03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/MANIFEST.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "170843be8f4fbb8d2274ed6f70addeb5669d5177c13844f4dc2941869666406d",
+          "bytes": 8279
+        },
+        {
+          "id": "m05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/MANIFEST.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+          "bytes": 3603
+        },
+        {
+          "id": "m06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/MANIFEST.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+          "bytes": 5359
+        },
+        {
+          "id": "m07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/MANIFEST.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+          "bytes": 4815
+        },
+        {
+          "id": "m08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/MANIFEST.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "47e1339ee05724c775dec0553fa9c14589aa50866a17346e3c0a940f8ee49539",
+          "bytes": 2164
+        }
+      ],
+      "missing": "El PASS cubre las entregas parciales verificadas, no implica que exista un commit final integral de 0005D.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "A-03a",
+      "status": "PARTIAL",
+      "requirement": "Caterpie original: ganador del color histórico",
+      "result": "En (430,396) m3, 180°, #98 es necesario para la tupla en el banco histórico; con #111 y #112 reproduce Full y cada retirada altera la tupla. No hay un único escritor de RGB demostrado para el Full histórico.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "a10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/010-Evidence.json",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "d1d2936595a858139592f2442c9326201dd19c0fe937a1d59c70d68e8900e091",
+          "bytes": 1391348
+        },
+        {
+          "id": "flag10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Flags-010-Results.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "900f654c5c7cc70d1f9482cc60f0e0b8fb26a286220973db1c32b59725ebcc76",
+          "bytes": 140993
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        }
+      ],
+      "missing": "Falta identidad/UV/lectura de textura del mismo draw que escribe [204,198,120] en la ruta histórica sin cambiar ese color; 07 usó otro punto.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "A-03b",
+      "status": "PARTIAL",
+      "requirement": "Metapod original: ganador del color histórico",
+      "result": "En (322,288) m2, 135°, #148 es necesario para la profundidad; la continuación prueba el conjunto 1-minimal de nueve. Quitar #76 no altera Full; identificar el fondo al quitar #148 no explica [211,219,197].",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "a11c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/011-Continuacion.json",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "255b93a5cb9782a5409e8597e562f20b19efa288fb57f1ee57bc3bc797eb079c",
+          "bytes": 2177467
+        },
+        {
+          "id": "flag11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Flags-011-Results.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "acfc98d00991d95e65adb4566d5f784ed3622bc5e6cab0bf646c910a15f4ca80",
+          "bytes": 100383
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        }
+      ],
+      "missing": "Falta identidad/UV/lectura de textura del escritor histórico Full en ese mismo punto; el empate certificado en 08 es otro punto y material.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "A-04",
+      "status": "PARTIAL",
+      "requirement": "Causa de la divergencia entre 0005B y 0005C",
+      "result": "El cambio de rangos reproduce los dos colores sin MRT. La lectura independiente concuerda para un contrato fijo; el color cambia antes del resolve al activar RTV+SRV en NVIDIA, no con SRV solo en depth, y no cambia del mismo modo en WARP con patrón equivalente.",
+      "sources": [
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "oms",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+          "bytes": 96373
+        },
+        {
+          "id": "adapters",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Adapter-Comparison.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "416f0e99b474b24905f792d8a4dea52b1085c31953ce352e632daf3ea6a08939",
+          "bytes": 15273
+        },
+        {
+          "id": "r05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+          "bytes": 5604
+        }
+      ],
+      "missing": "No se certificó el mecanismo interno ni una equivalencia completa entre host/PS/estado de las dos campañas históricas. No hay evidencia de un defecto del driver como causa.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "A-05a",
+      "status": "PASS",
+      "requirement": "Rangos fijos y contribución causal en los dos puntos originales",
+      "result": "Clon IA íntegro neutro, mismo DrawIndexed, R32_UINT real verificado, tripletes y ordinales conservados. Conjuntos 1-minimales #98/#111/#112 y #27/#28/#29/#64/#65/#148/#167/#168/#172 para las tuplas del banco histórico.",
+      "sources": [
+        {
+          "id": "a10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/010-Evidence.json",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "d1d2936595a858139592f2442c9326201dd19c0fe937a1d59c70d68e8900e091",
+          "bytes": 1391348
+        },
+        {
+          "id": "a11c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/011-Continuacion.json",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "255b93a5cb9782a5409e8597e562f20b19efa288fb57f1ee57bc3bc797eb079c",
+          "bytes": 2177467
+        },
+        {
+          "id": "r02",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+          "sha256": "6749436646b33516074648cdff43ce559df8629f4ead2a6bd47edc9b13be77ed",
+          "bytes": 5614
+        },
+        {
+          "id": "r02c",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_CONTINUACION.md",
+          "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+          "sha256": "da59f6c8216ad0e771be77290276810a524e056e3657cc5ca983713277a9dcf0",
+          "bytes": 3933
+        }
+      ],
+      "missing": "No es mínimo global ni prueba del mecanismo del RGB, de la máscara hardware o de una equivalencia visual general.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-05b",
+      "status": "SUPERSEDED",
+      "requirement": "Seguir minimizando o usar rangos partidos como método decisivo",
+      "result": "La Adenda 02 sustituyó partir DrawIndexed para atribución causal; las Adendas 04/06–08 dejaron los conjuntos como evidencia histórica y prohibieron seguir buscando máscaras. El diagnóstico posterior usa observaciones neutras con los índices originales.",
+      "sources": [
+        {
+          "id": "i02",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md",
+          "commit": "7d559011b6e41d7ebaae952989cb324bb31e5ac9",
+          "sha256": "c0d41f54af028a65f4159af4c390b8407a35498dcecb09944ac59721233cf7c5",
+          "bytes": 18189
+        },
+        {
+          "id": "i04",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md",
+          "commit": "b2a4753eccd88307c3f32dc4bdb5e232019ca17c",
+          "sha256": "1480b0a65c3ea238f55b7d91d0f82e8c5ad1509f965c8f3e45f5fe90ddd2a373",
+          "bytes": 6729
+        },
+        {
+          "id": "i06",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md",
+          "commit": "bf11a4c1b5675dc4aa4d36f48f24f650a8fa9887",
+          "sha256": "cd4362ae156cbe4f0f3d31c1c6f5f478bf0f5cf2492d689dd41b7d9bc611fff9",
+          "bytes": 15039
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "i08",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md",
+          "commit": "a9ee6e57e576606574b862bad206ffcbc3950650",
+          "sha256": "25956aa495d953b0daa47256ea1696cbebcb8f6329d7f88af8c5ccab12c73e0c",
+          "bytes": 10820
+        }
+      ],
+      "missing": "No queda tarea de minimización autorizada. El resultado histórico no se elimina.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "A-06a",
+      "status": "PASS",
+      "requirement": "UV perspectiva de los dos candidatos originales",
+      "result": "La proyección desde matriz y muestra real, con cruce de esquinas, verifica cara Blender 3768→GLB #98 y 3520→#148. Se publicaron deltas UV absolutos por eje y predicción de textura; no se usó centro de píxel como sustituto.",
+      "sources": [
+        {
+          "id": "p10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-010.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "e67f6100a6785e0042c6f64d616480f23a3a0e4a62bdbe49a65ce5770bb71f4c",
+          "bytes": 12433
+        },
+        {
+          "id": "p11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-011.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "6f03ab509795c461e500215377f3d27bff56f5d20435b46af66664ec1a7778b6",
+          "bytes": 12617
+        },
+        {
+          "id": "corners",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Source-Corner-Matches.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "167ab0e35a451582348762da8dab9fbb9b0ef3219aa86a403085f6fa870417e3",
+          "bytes": 4407
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        }
+      ],
+      "missing": "No transfiere esas UV al escritor del RGB histórico sin la prueba de neutralidad que falta.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-06b",
+      "status": "PARTIAL",
+      "requirement": "Texel, sampler y salida de material en los puntos originales",
+      "result": "Hay binding/atlas disponibles, LOD 0 en las sondas y cuatro taps/pesos reconstruidos; la lectura puntual da [79,113,59] y [122,150,65]. El flag experimental deja Full a 0 y 1/255; no mide taps, sampler exhaustivo ni salida del mismo fragmento del Full histórico.",
+      "sources": [
+        {
+          "id": "p10",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-010.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "e67f6100a6785e0042c6f64d616480f23a3a0e4a62bdbe49a65ce5770bb71f4c",
+          "bytes": 12433
+        },
+        {
+          "id": "p11",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-011.json",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "6f03ab509795c461e500215377f3d27bff56f5d20435b46af66664ec1a7778b6",
+          "bytes": 12617
+        },
+        {
+          "id": "taps",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/Source-Taps.json",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "b70d5ba4b12dab3acb773ec7c7e22b66a8ab5a747bebd6207e06158c27cdf255",
+          "bytes": 7089
+        },
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "rD",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+          "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+          "bytes": 5758
+        }
+      ],
+      "missing": "Falta una observación neutra de identidad, UV efectiva, lectura real y salida del escritor histórico bajo el contrato histórico. No se rellena con telemetría de los puntos nuevos ni con los taps CPU.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "A-POST-03",
+      "status": "PASS",
+      "requirement": "Integridad acotada del lector MSAA",
+      "result": "Fixture con 24 ejecuciones y 1.152 tuplas; lectores por muestra coinciden bajo el mismo contrato. El efecto observado en NVIDIA se vincula al flag del recurso color antes del resolve explícito; WARP sirve de control, no de referencia cromática.",
+      "sources": [
+        {
+          "id": "r03",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md",
+          "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+          "sha256": "8e3dc0bbad75634685877edcb2bc4917fed63546ce3e99307c96adf1310524b7",
+          "bytes": 11910
+        },
+        {
+          "id": "r05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+          "bytes": 5604
+        },
+        {
+          "id": "adapters",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Adapter-Comparison.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "416f0e99b474b24905f792d8a4dea52b1085c31953ce352e632daf3ea6a08939",
+          "bytes": 15273
+        }
+      ],
+      "missing": "No autoriza un cambio de flags en producción; no identifica la causa interna.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-POST-05",
+      "status": "PARTIAL",
+      "requirement": "Validación de los dos encuadres con el contrato experimental",
+      "result": "Sin cambios de cobertura ni D32, se recuperaron 427 y 1609 muestras dentro de 2/255. Quedaron máximos históricos de 57/255 y 24/255, cinco residuos nuevos en Metapod y un leve descenso de la métrica resuelta; las mejoras no son uniformes.",
+      "sources": [
+        {
+          "id": "views",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Views-Metrics.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "95dd3a13ce180e2deba7501235c4be7576fa9d6853f9fa68f01788c7a2063a57",
+          "bytes": 21653
+        },
+        {
+          "id": "r05",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+          "bytes": 5604
+        },
+        {
+          "id": "r06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+          "bytes": 8430
+        }
+      ],
+      "missing": "No hay paridad global ni regresiones aprobadas por vista. No sustituye a los tres puntos originales de 0005D.",
+      "impact": "CIERRE_CON_ALCANCE_VIGENTE_AD07"
+    },
+    {
+      "id": "A-POST-07A-010",
+      "status": "PASS",
+      "requirement": "Caterpie (395,124) m2, 180°: identidad y cobertura",
+      "result": "COVERAGE_EDGE_RULE: al ajustar a 1/256 px, Body00 #324/#327 pierden cobertura de esa muestra; BodySpc #32 permanece y gana. No es el punto original (430,396) m3.",
+      "sources": [
+        {
+          "id": "g06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_06/Results-Public.json",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "4ebfaa1d789ae8a99e5a3f4c2ddd71c7263a7da147bed7c104884880948c10dd",
+          "bytes": 227575
+        },
+        {
+          "id": "a07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-Attribution.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "a7347380ca28362ca670fe85048cd0f47274e6c6969bb203e160808c1b00d1f8",
+          "bytes": 22021
+        },
+        {
+          "id": "g07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "26660ecf79b4e73773449d1146f039dd5c6fb088955f41c6886eef81a09da2b5",
+          "bytes": 75545
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        }
+      ],
+      "missing": "Ninguna para ese punto. No extrapolar a la vista ni cambiar texturas.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-POST-08-011",
+      "status": "PASS",
+      "requirement": "Metapod (547,437) m0, 135°: identidad y empate en GPU",
+      "result": "A la posición (547.375,437.125), #1902 y #2531 cubren y dan 0x3f7eb60d pre-test. Con LESS_EQUAL gana #2531 posterior en el mismo DrawIndexed; 12/12 controles neutros. No es Eye (322,288) m2.",
+      "sources": [
+        {
+          "id": "a07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-Attribution.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "a7347380ca28362ca670fe85048cd0f47274e6c6969bb203e160808c1b00d1f8",
+          "bytes": 22021
+        },
+        {
+          "id": "g07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/A/A-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "26660ecf79b4e73773449d1146f039dd5c6fb088955f41c6886eef81a09da2b5",
+          "bytes": 75545
+        },
+        {
+          "id": "d08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/Results.json",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "d609da2f4db7ebe88930f0d3cece795f582273c2ea8241aeda06b74a84c85134",
+          "bytes": 49185
+        },
+        {
+          "id": "r08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "cedcbde58e011c339b312290f414d303eead03f23e4aa29c23163797f5195907",
+          "bytes": 5351
+        }
+      ],
+      "missing": "Ninguna para ese punto. No implica una regla general ni autoriza cambiar profundidad.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-POST-07B",
+      "status": "PASS",
+      "requirement": "Metapod Eye: política cromática a UV fija",
+      "result": "Ruta UNORM → filtrado de valores codificados → decodificación sRGB explícita: 7 muestras × 3 réplicas, RGBA8 idéntico a Blender, con UV fija y neutralidad limitada a los controles registrados.",
+      "sources": [
+        {
+          "id": "r06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+          "bytes": 8430
+        },
+        {
+          "id": "b07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/B/LineB-GPU.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "711d9dc96d29942e5385ca75eee17f5d5947d645a1c05b8def0e14eed55bcc16",
+          "bytes": 138269
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        }
+      ],
+      "missing": "No se demostraron generalización, integración ni ausencia de regresiones en todos los materiales de Eye.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-POST-07C",
+      "status": "PARTIAL",
+      "requirement": "Metapod Eye #27: origen del desplazamiento de UV",
+      "result": "En (322,290) m1, la cuadrícula 1/256 px explica 92,784 % de la diferencia de U efectiva; reproducción de la UV GPU a menos de 8×10⁻⁸. Cuadran UV de esquina y Mapping. La parte pequeña restante se acota principalmente por precisión del rayo/baricéntricas de referencia, no se presenta como completamente atribuida ni corregida.",
+      "sources": [
+        {
+          "id": "uv07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/C/UV-Attribution.json",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "ddc95837899d86b40cb01f55eae635d8efd1f6a15892990c3730fca4e119885b",
+          "bytes": 7274
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        }
+      ],
+      "missing": "No hay contabilidad exacta de todo el remanente; aquí se acepta la atribución principal, no una corrección ni paridad global.",
+      "impact": "SOLO_APROBACION_MAS_AMPLIA"
+    },
+    {
+      "id": "A-POST-07D",
+      "status": "OPTIONAL_NOT_REPRODUCIBLE",
+      "requirement": "Promedio Blender histórico de seis rayos",
+      "result": "Trece discrepancias históricas no reaparecen por encima de 2/255 con el rayo puntual. No es posible reconciliar el promedio exacto: faltan las seis posiciones realizadas y sus pesos; no se sustituyeron por offsets inferidos.",
+      "sources": [
+        {
+          "id": "r06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+          "bytes": 8430
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        }
+      ],
+      "missing": "Receta original exacta, si algún día se recupera. No es una prueba pendiente ejecutable ni un bloqueo del cierre por sí sola.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "B-07",
+      "status": "EXCLUDED_BY_LATER_SCOPE",
+      "requirement": "Atribuir residuo de Body00 en el punto #7",
+      "result": "La Fase B era focal (436,332), m2, 47°. El alcance posterior de 07–09 la excluye; únicamente se cita el baseline público 0005C, sin examinar nuevas pruebas.",
+      "sources": [
+        {
+          "id": "rC",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+          "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+          "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+          "bytes": 6258
+        },
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "i09",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md",
+          "commit": "ee9f3e98eefac3f88f68602f6c91180811fdb863",
+          "sha256": "95bfc14f372c14c0629c5d144e2dbdbc1ea1380ecde4e40fa35d4186b352c385",
+          "bytes": 10209
+        }
+      ],
+      "missing": "Decisión de alcance; no se acredita resultado ni permiso para abrir datos privados.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "B-08a",
+      "status": "SUPERSEDED",
+      "requirement": "Orden original de comparar UV sin una cobertura equivalente",
+      "result": "La adenda prioritaria sustituye ese orden: primero un rayo en la posición física equivalente y verificar superficie/cobertura/material, no forzar que sea Body00. El promedio se deja separado.",
+      "sources": [
+        {
+          "id": "iOriginal",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "0ff3ff66a22820213b64d3303f0df1282185d645",
+          "sha256": "8a27d2a7e2e5110e52a2d4f5921ec443b40a9f33a5005957969db3b05bcd6509",
+          "bytes": 21463
+        },
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        }
+      ],
+      "missing": "El método anterior no se debe ejecutar. La versión puntual queda excluida, no satisfecha.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "B-08b",
+      "status": "EXCLUDED_BY_LATER_SCOPE",
+      "requirement": "Mapeo triángulo/PrimitiveID, rayo puntual y delta UV",
+      "result": "El baseline público no cumple por sí solo la verificación de equivalencia ni el delta de UV bajo la regla revisada. No se usan pruebas locales para completar ese vacío.",
+      "sources": [
+        {
+          "id": "rC",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+          "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+          "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+          "bytes": 6258
+        },
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "i09",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md",
+          "commit": "ee9f3e98eefac3f88f68602f6c91180811fdb863",
+          "sha256": "95bfc14f372c14c0629c5d144e2dbdbc1ea1380ecde4e40fa35d4186b352c385",
+          "bytes": 10209
+        }
+      ],
+      "missing": "No evaluar en esta auditoría. Sigue pendiente en el alcance antiguo salvo una exclusión formal.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "B-09a",
+      "status": "SUPERSEDED",
+      "requirement": "Referencia cromática del promedio de seis rayos",
+      "result": "El 14/255 histórico no es una comparación cromática equivalente bajo la regla de la adenda; queda no comparable por cobertura, no corregido. No se autoriza otra batería de filtros como solución; sigue NO APROBADO.",
+      "sources": [
+        {
+          "id": "rC",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+          "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+          "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+          "bytes": 6258
+        },
+        {
+          "id": "iOriginal",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "0ff3ff66a22820213b64d3303f0df1282185d645",
+          "sha256": "8a27d2a7e2e5110e52a2d4f5921ec443b40a9f33a5005957969db3b05bcd6509",
+          "bytes": 21463
+        },
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        }
+      ],
+      "missing": "La condición previa para una eventual comparación es que ambos puntos alcancen la misma superficie Body00.",
+      "impact": "NINGUNO"
+    },
+    {
+      "id": "B-09b",
+      "status": "EXCLUDED_BY_LATER_SCOPE",
+      "requirement": "Binding/texel/LOD/pesos, pase ID vs mismo draw, descomposición del residuo",
+      "result": "Son objetivos condicionales a igualdad de cobertura y excluidos de la cola vigente. Un ID del pase separado no puede imponerse al fragmento de color. No hay conclusión nueva de filtro, material o causa.",
+      "sources": [
+        {
+          "id": "rC",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+          "commit": "41a7d8668549d312d1f70d71905035dab78d52a2",
+          "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+          "bytes": 6258
+        },
+        {
+          "id": "iPriority",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md",
+          "commit": "03315000a95279c8e513415a57e0f0853129cb43",
+          "sha256": "9930fec9f01ffba0c4ab60629f87cafee07ee4772f3831e807b9f71c9a123280",
+          "bytes": 27002
+        },
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "i09",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md",
+          "commit": "ee9f3e98eefac3f88f68602f6c91180811fdb863",
+          "sha256": "95bfc14f372c14c0629c5d144e2dbdbc1ea1380ecde4e40fa35d4186b352c385",
+          "bytes": 10209
+        }
+      ],
+      "missing": "No se evalúa ni se certifica una descomposición del residuo. Mantener el filtro no aprobado y los datos privados fuera.",
+      "impact": "CIERRE_CON_ALCANCE_ORIGINAL"
+    },
+    {
+      "id": "CIERRE-07.10",
+      "status": "BLOCKED",
+      "requirement": "Validación independiente de vistas, materiales y regresiones",
+      "result": "La Adenda 07 §10 impide cerrar 0005D mientras no se validen estos aspectos de forma independiente. Adenda 05 solo compara dos vistas en el banco; 06–08 añaden atribuciones focales, no una revalidación independiente de vistas y materiales.",
+      "sources": [
+        {
+          "id": "i07",
+          "path": "BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md",
+          "commit": "e7a6b7e0f03f821276df88a3360617549ffb1078",
+          "sha256": "d8b1248afab9b5ceca7222e3f275061852c0695d0c5f7a815a5b90dd30fd9000",
+          "bytes": 15987
+        },
+        {
+          "id": "views",
+          "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Views-Metrics.json",
+          "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+          "sha256": "95dd3a13ce180e2deba7501235c4be7576fa9d6853f9fa68f01788c7a2063a57",
+          "bytes": 21653
+        },
+        {
+          "id": "r06",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md",
+          "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+          "sha256": "50b5c326dd869c1708e6951c866bc0a61d2ab0495e60abc8f854fff99f4d907e",
+          "bytes": 8430
+        },
+        {
+          "id": "r07",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md",
+          "commit": "9f14945b59c073edde225a62969c387485fccd62",
+          "sha256": "f6f831301124e9e72c7be2b21f0df9fe512485d858444f0384a707d49d35b1ca",
+          "bytes": 7658
+        },
+        {
+          "id": "r08",
+          "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md",
+          "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+          "sha256": "cedcbde58e011c339b312290f414d303eead03f23e4aa29c23163797f5195907",
+          "bytes": 5351
+        }
+      ],
+      "missing": "Falta evidencia independiente suficiente por vista/material y de no regresión. La cola vigente es exclusivamente documental: no autoriza ejecutar esa validación ni publicar datos privados; ni siquiera una exclusión formal de 098 supliría esta evidencia.",
+      "impact": "CIERRE_CON_ALCANCE_VIGENTE_AD07"
+    }
+  ],
+  "verification": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/MANIFEST.json",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd",
+      "sha256": "82871af2101b6b99f1606c69a08b984abf561517cbadade4c0726a047820230b",
+      "artifact_count": 10,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST.json",
+      "commit": "349ec64c4151cb94ce78d098058da3068e084abc",
+      "sha256": "52e0f0c3c726ba9eb0101d075cfdcb8a4a178086db9956799683f62808f1a854",
+      "artifact_count": 16,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/MANIFEST_CONTINUACION.json",
+      "commit": "7607b203ec13ac005633eae0298ce6c1bc935ef5",
+      "sha256": "2736f3c5f39aca0b2ec0e84f901bd2eb6752ac92585a7e13eca44a949d4e8f2d",
+      "artifact_count": 5,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/MANIFEST.json",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0",
+      "sha256": "170843be8f4fbb8d2274ed6f70addeb5669d5177c13844f4dc2941869666406d",
+      "artifact_count": 42,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/MANIFEST.json",
+      "commit": "97437be2280d3277c7cae542bdb1c77c92d3a9f4",
+      "sha256": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+      "artifact_count": 19,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_06/MANIFEST.json",
+      "commit": "81eb9f5bb4738a63e8a6d59c3e15a3de9e2eb5ec",
+      "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+      "artifact_count": 28,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/MANIFEST.json",
+      "commit": "9f14945b59c073edde225a62969c387485fccd62",
+      "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+      "artifact_count": 25,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/MANIFEST.json",
+      "commit": "a7802ec735fe20397c070852f9d81b57d8e9c93d",
+      "sha256": "47e1339ee05724c775dec0553fa9c14589aa50866a17346e3c0a940f8ee49539",
+      "artifact_count": 12,
+      "verification": "manifest SHA256 + exact checkout/commit bytes + publication tree coverage; ancestor of main; public historical verifier matched GitHub raw bytes"
+    }
+  ],
+  "next_step": {
+    "action": "Formalizar por escrito el alcance del cierre: 010 y 011; 098 queda como pendiente separada y privada, no como PASS.",
+    "question": "¿Confirmas que el futuro cierre de 0005D se evalúe solo con Caterpie y Metapod, dejando la Fase B de Krabby pendiente y separada, sin consultar ni publicar sus pruebas privadas?",
+    "addresses": [
+      "12.5",
+      "B-07",
+      "B-08b",
+      "B-09b"
+    ],
+    "gap": "Falta una decisión que cambie el criterio global original, no solo el alcance de las adendas. Aun si se confirma, siguen abiertas las brechas de 010/011 y §10 de Adenda 07.",
+    "evidence_existing": "Bastan las versiones públicas de 0005D y 07–09 para demostrar la tensión de alcance; los hashes y recibos focales no son ni decisión de alcance ni validación global.",
+    "authorisation_required": true,
+    "gpu_required": false,
+    "execution": "Solo decisión y registro documental. Ningún experimento nuevo autorizado con esta cola.",
+    "outside": "Experimentos de cualquier tipo, acceso a Krabby privado, cambios de producción, reapertura de resultados focales cerrados y aprobación visual."
+  }
+}
