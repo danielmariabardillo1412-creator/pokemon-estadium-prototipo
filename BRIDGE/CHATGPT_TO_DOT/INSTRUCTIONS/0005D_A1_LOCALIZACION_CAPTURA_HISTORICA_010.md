@@ -96,7 +96,7 @@ Un registro que solo tenga el hash del DXBC creado, pero no su enlace con PSSetS
 Asignar uno de estos estados:
 - `AUTHENTICATED_HISTORICAL_CHAIN`: la cadena DXBC → objeto PS → PSSetShader/contexto → DrawIndexed y posibles escritores de RT0 está demostrada y vinculada a un Full histórico concreto.
 - `CAPTURE_FOUND_BUT_INCOMPLETE`: existe una captura/traza pertinente, pero falta uno o más eslabones; enumerarlos exactamente.
-- `CANDIDATE_NOT_LINKED_TO_HISTORICAL_FULL`: existe captura/tra za, pero no puede demostrarse que corresponda a Rep0–2-full.
+- `CANDIDATE_NOT_LINKED_TO_HISTORICAL_FULL`: existe captura/traza, pero no puede demostrarse que corresponda a Rep0–2-full.
 - `NOT_FOUND_IN_SEARCHED_SCOPE`: no se encontró candidato en las ubicaciones autorizadas efectivamente examinadas. No afirmar que no existe en ningún otro lugar.
 - `BLOCKED`: no fue posible completar la búsqueda por permisos, proceso activo, formato inaccesible o riesgo de alterar datos.
 
