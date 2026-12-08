@@ -1,0 +1,1372 @@
+{
+  "tag": "2026-12-08_0005C",
+  "previous": "cb72bf17e5e7e4d8a9f592bb98975e589b27e2b2",
+  "run_count": 34,
+  "captures": 136,
+  "pinned_production_exe_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "excluded": [
+    "ROMs, game resources, original models/textures and build binaries",
+    "PNG/PPM/RGBA frame dumps, complete .samples planes and MRT binaries; hashes or sparse telemetry retained",
+    "Private continuity notes, compiler/launch traces with local details, shader/readback blobs and caches"
+  ],
+  "files": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/locate.py",
+      "sha256": "9f79a22d202b79191b2cc41674769e63d48196fca3d31524ee9f58d9d5d89321",
+      "bytes": 1222,
+      "original": "locate.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/probe.py",
+      "sha256": "ef2eca4e839c5b8f566593a15afbbc9cfaec9dcfe5d6d4dbd23b253ba9a93b25",
+      "bytes": 3548,
+      "original": "probe.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/score.py",
+      "sha256": "61c09ce280ca1b0c886eac7aadd0b6b7988f50f8fb93bb60f3ef3138f3b89058",
+      "bytes": 2968,
+      "original": "score.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/depth_candidate.py",
+      "sha256": "26dbf3ebeaf8ae40f6afd4ce8f45057267aecfe02d1df55ca2c6b7be1b3a3ee5",
+      "bytes": 2111,
+      "original": "depth_candidate.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/score_depth.py",
+      "sha256": "8130f091b758bfb5be536f27052ebdf2f629808abb1f15dcb07cc25944d35744",
+      "bytes": 2706,
+      "original": "score_depth.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/index_omission.py",
+      "sha256": "c901661c3246f49580ebd8ba7631480a3c0ddb77091e0a45d7139f355e836fff",
+      "bytes": 2396,
+      "original": "index_omission.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/score_index.py",
+      "sha256": "d3694aedd9cf138dc108416ed85ef528a61883ff7d8c2f4fac24a0fc40a6ccf2",
+      "bytes": 1331,
+      "original": "score_index.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/krabby47.py",
+      "sha256": "1998837cd29f63aa930ab80a812dd105cf6111b76f8b00a253d3c3b6d5be79c3",
+      "bytes": 1834,
+      "original": "krabby47.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/probe47.py",
+      "sha256": "232e78f978f0adcfc6491d187e4817fb77e06a2985c9c8af19a370cfa0eb3bb1",
+      "bytes": 2295,
+      "original": "probe47.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/verify_0005c.py",
+      "sha256": "12adecacf8ac4c206ad44894d77ab64a3970008bbb8d0733b4e75a19f8903559",
+      "bytes": 2260,
+      "original": "verify_0005c.py",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md",
+      "sha256": "4a5cd6162527cd7a85e849a440812f4138a817d14c7497202cc74c9a8a4cbc83",
+      "bytes": 6258,
+      "original": "INFORME.md",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md",
+      "sha256": "9a205d2f7a12a6cc2d820857cab3445c71630da38a33e0fd36026a57ad9c8b14",
+      "bytes": 4261,
+      "original": "REPRODUCIR-0005C.md",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Loci.json",
+      "sha256": "96a8ae06bbb6b629935c8161c341f2bc247a3cef40a9ea3ed06370bcf5d94848",
+      "bytes": 13051,
+      "original": "Loci.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Resultados.json",
+      "sha256": "1059696657702be5404a33f12da15ac84cccc3ef4a913b001fa7012c2f334d9f",
+      "bytes": 84544,
+      "original": "Resultados.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Krabby47-Body00.json",
+      "sha256": "a2e11d09131d0829bf51b62f2aaa75f8e7cdd181a21245f08f06b1598eaea559",
+      "bytes": 8562,
+      "original": "Krabby47-Body00.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Index-010.json",
+      "sha256": "4ae3f0a4443dbde55bf013b2a872181990b2708103e2e172eb37df9e1d1c337b",
+      "bytes": 2252,
+      "original": "Index-010.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Index-011.json",
+      "sha256": "50bcf74bab3de2877d12eaef1f8e5e4371f67dc97748eb6c4784a8a170465847",
+      "bytes": 2163,
+      "original": "Index-011.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Metrics-010.json",
+      "sha256": "07f6b487c34a9c2de7d1873466174a78fee53e98f46bf8271424921cbc53843d",
+      "bytes": 7899,
+      "original": "DepthCandidate/Metrics-010.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Metrics-011.json",
+      "sha256": "8559bd9e5ad6333c144e6acf70feb076ec60c89a32e86ef600972d7da9d75ce5",
+      "bytes": 7900,
+      "original": "DepthCandidate/Metrics-011.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Metrics-098.json",
+      "sha256": "ae5202b709286081cbc984a456293a9f6311969cd7a2282b73f7850b8f650d2e",
+      "bytes": 7261,
+      "original": "DepthCandidate/Metrics-098.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/Body00At47-Results.json",
+      "sha256": "45944688a2ed393b87477cc35efcabcb3f7657f5e9fa3218026388e4d2e655ea",
+      "bytes": 35317,
+      "original": "Body00At47/Results.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run0/DX11.log",
+      "sha256": "0833a03e2380022efd67eb071a932c502a0980b44dfb3439fb2fa9b135a4fd7c",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run0/Receipt.json",
+      "sha256": "5ce5369d99a30f3352cf2e8d6f8fb803d90b0668f8e0bb879e25c7a28fa8a643",
+      "bytes": 44619,
+      "original": "Run0/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run0/frames.tsv",
+      "sha256": "ca4d935eb0cb47ea4bee65360ab04170bc4be6ed1d6b1378b12f3f8baef4644b",
+      "bytes": 316,
+      "original": "Run0/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run0/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run0/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run0/Run.json",
+      "sha256": "f7f2a30d4ec04905866be6749fa0dc620bd33c3cff9d84d90a1387ea46fcb576",
+      "bytes": 4859,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run1/DX11.log",
+      "sha256": "1b4807f862a8173d18ddb4fe435e23781510d956b4a6772e0d56f8b6d0152e08",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run1/Receipt.json",
+      "sha256": "bfac312bda8c443082c49c6e4f126833fb21d89a4f4c2af397d29d95583bab3f",
+      "bytes": 44619,
+      "original": "Run1/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run1/frames.tsv",
+      "sha256": "d5b7e1ff90a87d88b3f909cc26b1f7bd6be06538e2ed70642800fe5e8784c68e",
+      "bytes": 316,
+      "original": "Run1/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run1/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run1/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run1/Run.json",
+      "sha256": "c65c073d289d6a0dfdc3337abdca71a0fc45bad8a15fc95d002bcea7bdf1a21a",
+      "bytes": 4861,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run2/DX11.log",
+      "sha256": "ef42f5bb917c6540284844093c15bfd9ad43bb73addca84b13f67c200371c1f8",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run2/Receipt.json",
+      "sha256": "a180b703a002584b1277c4d845476d7bc87de011bafd8451a0ed5d7ba87262ad",
+      "bytes": 44619,
+      "original": "Run2/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run2/frames.tsv",
+      "sha256": "d4d1b4c859c1e6fcf5ce013ef78cae4baa048ef5474baba99b8f38353e8f0ca7",
+      "bytes": 317,
+      "original": "Run2/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run2/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run2/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run2/Run.json",
+      "sha256": "31b323dc62297ccde87122f69eb27e70c3169c157c02476ea6302a0dcd121ee8",
+      "bytes": 5400,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run3/DX11.log",
+      "sha256": "4bc17e21f79e89c8de7deabe5c6ec45b16a3aaf6e1ed46fc4114060ed329e537",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run3/Receipt.json",
+      "sha256": "ba0b5eee810ce71c274222ee4bac0a4bf90cb2e4250480fd0e5d5290f5a136d8",
+      "bytes": 44619,
+      "original": "Run3/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run3/frames.tsv",
+      "sha256": "f8536c6c6396022cb3f740cc03bacf618aed31b5edddb88c31668b19bfb1dbea",
+      "bytes": 317,
+      "original": "Run3/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run3/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run3/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run3/Run.json",
+      "sha256": "d1cfea042974dc57be925aeab588b2339af16728ba226035a0b4eea94d1ed148",
+      "bytes": 5402,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run4/DX11.log",
+      "sha256": "81b0b3093d07154ede1b420f853c9d866bdbbcbe5cbf9f58dcf7b523752ce826",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run4/Receipt.json",
+      "sha256": "e92fd1036678c7f35e0d3331bd7f981639f9bf2254e46864f97d7cd884237325",
+      "bytes": 44619,
+      "original": "Run4/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run4/frames.tsv",
+      "sha256": "0703db9915cc9c4317005401edf82dd9ebb1e5decebab7ecbeb0c9ce1305e637",
+      "bytes": 317,
+      "original": "Run4/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run4/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run4/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run4/Run.json",
+      "sha256": "4ab1cce7a49cbd65d9562f766c1de9abf0644b6435265686b0c891884dfa53b5",
+      "bytes": 5400,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run5/DX11.log",
+      "sha256": "dd112c5b0943db74db184aefd7d41359e83c52f1a2a99a3c8ec3bc76b1430293",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run5/Receipt.json",
+      "sha256": "25b877727cebc280b6e215acee3e2eff3b86d9b89e1941a600d7a9cc4973f9bf",
+      "bytes": 44619,
+      "original": "Run5/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run5/frames.tsv",
+      "sha256": "6dd07cc630f509dc1f7b3673fc2aafc6e92b94254e6eb6e53f0787cb51317a0c",
+      "bytes": 317,
+      "original": "Run5/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run5/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run5/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run5/Run.json",
+      "sha256": "ed1ba0be4eda07df9463bb382247a448faf7e00917877e1a5610799fca181e80",
+      "bytes": 5402,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run6/DX11.log",
+      "sha256": "aa130c52e55864407d3551bff499fad92ca6cd10c3fb6fc520067c859065ffe0",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run6/Receipt.json",
+      "sha256": "67ee0c6ad6b9d2dba3758f1e91ceb8b0821a681b7b44f5fd5106e540b29ffea3",
+      "bytes": 44619,
+      "original": "Run6/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run6/frames.tsv",
+      "sha256": "bf990c65cfb87e33e47820ae1fba74367b109672d67362291f8a9967205dc866",
+      "bytes": 315,
+      "original": "Run6/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run6/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run6/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run6/Run.json",
+      "sha256": "1bcb864fbf6a78f7ba79f59a342bb8c81940da40e7825ccb0dff9b1c4036127d",
+      "bytes": 4859,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run7/DX11.log",
+      "sha256": "523cdbbb8ad6c0c3c6bc07f16fa278b429375c0881aff31c1d93111b4458670e",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run7/Receipt.json",
+      "sha256": "698be2d0bcaabf0e14ababc9b41d49332f047840f00716d9157e63bbd785b505",
+      "bytes": 44619,
+      "original": "Run7/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run7/frames.tsv",
+      "sha256": "b81fdc159a7b7c3d53f1cc5a508fd3e590424c5aa5e6d35bb206e1fd3e5000e8",
+      "bytes": 317,
+      "original": "Run7/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run7/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Run7/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-MRT/Run7/Run.json",
+      "sha256": "e2a82516689b8252b83b130720dcc0288611c8eb656fe29d6b125e1bdfccd8ec",
+      "bytes": 4861,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run0/DX11.log",
+      "sha256": "e145b834b249aeb4dc58a53f021f803b2a622d891f01aa81929fa7257b940f9b",
+      "bytes": 17094,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run0/Receipt.json",
+      "sha256": "3bab484701ef63f7e0f4cef9392c5a53a341871e360f81ddc772810fdcf0b53e",
+      "bytes": 63207,
+      "original": "DepthCandidate/Run0/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run0/frames.tsv",
+      "sha256": "779e6c19dcf193009be862e84b15f4c480f86a5be5c7ad814b8e1f1dc9034327",
+      "bytes": 320,
+      "original": "DepthCandidate/Run0/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run0/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "DepthCandidate/Run0/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run0/Run.json",
+      "sha256": "eefcc95200f8b76554c46b7a9bff53ac252796a3a6fea3a37985d60ab769e260",
+      "bytes": 5034,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run1/DX11.log",
+      "sha256": "0b6628ea39dfc66b561b9fcb7873cb742f9073e7e25ece7b7c1525eeb318fa60",
+      "bytes": 17094,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run1/Receipt.json",
+      "sha256": "18661b529f513f84a2e24280265d81b09cd40a01e28721eaad71556b020a4517",
+      "bytes": 63207,
+      "original": "DepthCandidate/Run1/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run1/frames.tsv",
+      "sha256": "fa6a9eaedce2a8e014d151bd3048e0ee003ccd401644c6b46ec8ba5341938000",
+      "bytes": 317,
+      "original": "DepthCandidate/Run1/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run1/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "DepthCandidate/Run1/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run1/Run.json",
+      "sha256": "f6c6872454cc0dbfa2bfe22e6fbac467532eb8e09b503eab01fc79195539c51f",
+      "bytes": 5035,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run2/DX11.log",
+      "sha256": "8b87c44b1e256d02dc60a16f23b35a6c7ce075481c254e46e9bb42c038ae46ca",
+      "bytes": 17094,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run2/Receipt.json",
+      "sha256": "52a819c1fdc2d030bb135a7226b95bf73a1da3a1169b019db564afdfcecef7b6",
+      "bytes": 63207,
+      "original": "DepthCandidate/Run2/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run2/frames.tsv",
+      "sha256": "e2bd997127e780a8e0152a179207bc74c665d98b230fd69a4d04aa1c1d39b4a0",
+      "bytes": 320,
+      "original": "DepthCandidate/Run2/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run2/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "DepthCandidate/Run2/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run2/Run.json",
+      "sha256": "1e4863f51dfce58068c997b9d0afe1b903cc743f2d83183d5314c85526752fa8",
+      "bytes": 5034,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run3/DX11.log",
+      "sha256": "ce2c53ef4c035076c5a4d06d3365e102eabec7c1236e1c6ae7829463b70082bd",
+      "bytes": 17094,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run3/Receipt.json",
+      "sha256": "839b4a2fd12cedfb703e0ee2b40402a3107cfb9be2297364865b6f16fcb48d33",
+      "bytes": 63207,
+      "original": "DepthCandidate/Run3/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run3/frames.tsv",
+      "sha256": "bdcd17b5a6f02ed2903d9b4d1276cac492a801c38fa112a2af31fd0b561ce0fd",
+      "bytes": 320,
+      "original": "DepthCandidate/Run3/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run3/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "DepthCandidate/Run3/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/010-Run3/Run.json",
+      "sha256": "0ef513aaab875c3ec0972353ecfbe5961e2c68911c0e6a4e81a77df9985baa3c",
+      "bytes": 5035,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run0/DX11.log",
+      "sha256": "fe8bdc253d4d10f59692f76cc2c149bfd3022ada7caac424511a5706efc38036",
+      "bytes": 6927,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run0/Receipt.json",
+      "sha256": "1719968ade163a7c3b7f89c7ba104ff6ce56eed020b57974af9bf0d3d63a2e5a",
+      "bytes": 26132,
+      "original": "DepthCandidate/Run0/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run0/frames.tsv",
+      "sha256": "ac2a6f9cc825c1bbb0b44b0cdc2b9ab9dfdf8e60295ca40ef10e78a4b85ee877",
+      "bytes": 316,
+      "original": "DepthCandidate/Run0/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run0/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "DepthCandidate/Run0/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run0/Run.json",
+      "sha256": "15088483c1a6969c5e222547742dc52f6b7c8f9a842c4265ce0f23dc3b63c132",
+      "bytes": 4928,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run1/DX11.log",
+      "sha256": "7988c8dc32d436ce0bd7c0f0e188d3ca5b8a05e9cf275fb5fe1832dd4283384e",
+      "bytes": 6927,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run1/Receipt.json",
+      "sha256": "8d9bff1037aaee7c73d59068c6d0adce42739002e853f6e0f933b0243bcaa595",
+      "bytes": 26132,
+      "original": "DepthCandidate/Run1/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run1/frames.tsv",
+      "sha256": "4569810a40a873def7219df38f70435d18effdc1e407ea6efeee4c34852d9084",
+      "bytes": 317,
+      "original": "DepthCandidate/Run1/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run1/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "DepthCandidate/Run1/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run1/Run.json",
+      "sha256": "617a3318c697b2571c4fa7db5afc36eaa104fe0d95f4ccd19adaa3beb3d7dbb7",
+      "bytes": 4929,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run2/DX11.log",
+      "sha256": "7ff8960fab963433bf0c11db87b0c75d2fa6b0ed58494154701835fa40c2cd31",
+      "bytes": 6927,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run2/Receipt.json",
+      "sha256": "51be39d8f0428baa66712489713f7816091207ce9027237a98ef45d73fecd018",
+      "bytes": 26132,
+      "original": "DepthCandidate/Run2/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run2/frames.tsv",
+      "sha256": "7b887d57c9e57129d004dd20b2b4b571ced9cc54aae8216695c6dce9e878bf1f",
+      "bytes": 317,
+      "original": "DepthCandidate/Run2/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run2/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "DepthCandidate/Run2/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run2/Run.json",
+      "sha256": "7b5b1b61be3f8a05f141bd1efd95d944f7fdca125f1163a7cd7b8c180638dae9",
+      "bytes": 4928,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run3/DX11.log",
+      "sha256": "9dacf69a9dec4cf233735de25cdc7e42fae6d1f6de6bf82ca6e3a73486cff23e",
+      "bytes": 6927,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run3/Receipt.json",
+      "sha256": "cb74ad314a585251b394fc1e05b910d90342152386b269cc55a10775e89b369a",
+      "bytes": 26132,
+      "original": "DepthCandidate/Run3/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run3/frames.tsv",
+      "sha256": "7c4781974d85b4c365cf97f6e3be9d2d3d23f79eed23dfab79044159b089afad",
+      "bytes": 317,
+      "original": "DepthCandidate/Run3/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run3/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "DepthCandidate/Run3/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/011-Run3/Run.json",
+      "sha256": "58c5d3e53a0b5f0c52afd64c0a67763b0e59ea19df3254f3ac1c3d11eb11f6b6",
+      "bytes": 4929,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run0/DX11.log",
+      "sha256": "142c9b591028e4f54268e58e2a8f1b2030856d04c3414f111da94f94b099236b",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run0/Receipt.json",
+      "sha256": "6776b7deb1d3a193365d56a64d09d01f5bd92b69cc9e26f3613061913420666b",
+      "bytes": 44704,
+      "original": "DepthCandidate/Run0/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run0/frames.tsv",
+      "sha256": "fabafad4ca979671cf78edb84450962ebf500c52ee4a96c6d476639ca8455cf0",
+      "bytes": 317,
+      "original": "DepthCandidate/Run0/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run0/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "DepthCandidate/Run0/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run0/Run.json",
+      "sha256": "d5303232b96d504b8fb7fd200f426c12b74ad2402e97b00102f033788845e1fd",
+      "bytes": 4964,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run1/DX11.log",
+      "sha256": "a1a116cfde9a450c1c41c95ebafe2e9391f985b09f01437a2405526e748372c9",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run1/Receipt.json",
+      "sha256": "6058c2d8422a26124a5b8a9493d80ecef808750ff7137cdbabca58c6e239d961",
+      "bytes": 44704,
+      "original": "DepthCandidate/Run1/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run1/frames.tsv",
+      "sha256": "492811adbd359bd6cfcee4df603b6d790296fae6565be34dace1788de6447ffe",
+      "bytes": 319,
+      "original": "DepthCandidate/Run1/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run1/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "DepthCandidate/Run1/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run1/Run.json",
+      "sha256": "a89ef82710d19e9bc3b7d838ca38c5552968401acffd820e9a763c66f3d5614f",
+      "bytes": 4965,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run2/DX11.log",
+      "sha256": "7c641c8a35fa0d5b50078fa184bfab0546d7307f459625b65dab131cc051be42",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run2/Receipt.json",
+      "sha256": "32be0f63720240f63b632811e9cd00e1eef507427be2a1903a501b76c1dff431",
+      "bytes": 44704,
+      "original": "DepthCandidate/Run2/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run2/frames.tsv",
+      "sha256": "236728662c89b69d4bbd89dd91cbe8cd792ed5c5c296df281d0f33ea4c60077e",
+      "bytes": 318,
+      "original": "DepthCandidate/Run2/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run2/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "DepthCandidate/Run2/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run2/Run.json",
+      "sha256": "dff7c7bd992a71270c09dee516ea44413f96245806c4ef7131eb17dcef4bc431",
+      "bytes": 4964,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run3/DX11.log",
+      "sha256": "fcf32df5329aa46c1a6541e3580cf9be1658c0b00008c339d16c99ca5b81522d",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run3/Receipt.json",
+      "sha256": "5e30f8a9ffd5dbdea3b13de9427cbc1f232f81e2dc45d2af195a8a4135068d01",
+      "bytes": 44704,
+      "original": "DepthCandidate/Run3/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run3/frames.tsv",
+      "sha256": "8c5b59a4ce8321a42d6efd5783c9eb931d725cc43ce8029723a892432eaf718b",
+      "bytes": 319,
+      "original": "DepthCandidate/Run3/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run3/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "DepthCandidate/Run3/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Depth/098-Run3/Run.json",
+      "sha256": "3ac78322e2f313a64946b93aabf5f40f1f4e10f6f53e4204c000edc52e2fe181",
+      "bytes": 4965,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-Full/DX11.log",
+      "sha256": "4f9ad82ce9ec830ef550995f8c7e2259b3e3978cbc05c86e005f6341e4892160",
+      "bytes": 17094,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-Full/Receipt.json",
+      "sha256": "8f061da1556589a6fa65bfa153e51b28b01f8990af64fcf2db41d5cb4bf083c7",
+      "bytes": 63207,
+      "original": "IndexOmission/Full/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-Full/frames.tsv",
+      "sha256": "7a83cb296d9f8c97b7653689a27b27a2b6c251382b46c04119eb401da2a88b2a",
+      "bytes": 320,
+      "original": "IndexOmission/Full/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-Full/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "IndexOmission/Full/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-Full/Run.json",
+      "sha256": "2e99279072d689dcddaa907721c832330960d6573f08599287a47599bfe536c9",
+      "bytes": 4993,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split108/DX11.log",
+      "sha256": "dc486aae64bbbaa9d4eaaf9292b2b847a6455dec76472e88b91095f16a7868ee",
+      "bytes": 17346,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split108/Receipt.json",
+      "sha256": "049a1263efd30797e9198ef0bbd981caea8b9887371d080442dd3a6f2a183030",
+      "bytes": 63207,
+      "original": "IndexOmission/split108/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split108/frames.tsv",
+      "sha256": "5d84325b4bd6ec7ac6a4784b9462f764bf256919d8c007bd642c70582713cdec",
+      "bytes": 320,
+      "original": "IndexOmission/split108/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split108/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "IndexOmission/split108/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split108/Run.json",
+      "sha256": "082f14db66d366704e57251b5ca41d0f978b0fa7d02550ceb2b0d75a1cc13521",
+      "bytes": 4997,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut108/DX11.log",
+      "sha256": "3d1c8143cae98bee83f78c3d1380f3ea923b3a8d34b9b7f2149e8190cc4decf3",
+      "bytes": 17346,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut108/Receipt.json",
+      "sha256": "6f07016816e58ff036aaf9b7b712921228674c902398e9f0df9a416b2e14b246",
+      "bytes": 63207,
+      "original": "IndexOmission/cut108/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut108/frames.tsv",
+      "sha256": "494a8dcef17516881783e1746e646beb0cdcd815fbc60112deffd75967aa1e8a",
+      "bytes": 320,
+      "original": "IndexOmission/cut108/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut108/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "IndexOmission/cut108/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut108/Run.json",
+      "sha256": "f4bd79224d247c039697dde0dc1b9b9eff1498c37ddbab37adea3c6b2f7c6b4a",
+      "bytes": 4995,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split98/DX11.log",
+      "sha256": "2b1cdb7ef3c3548b254a82ee51f4be742b94a97d528dc7d007c0501e82429091",
+      "bytes": 17342,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split98/Receipt.json",
+      "sha256": "9750f389a97dd6b73ef87348f397c60821bd9a480e3f6161a5ad5055eaf55599",
+      "bytes": 63207,
+      "original": "IndexOmission/split98/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split98/frames.tsv",
+      "sha256": "e567e267b3c2f7c69e4ad51c227d3406913222305e07a4be241327ebb3178d48",
+      "bytes": 320,
+      "original": "IndexOmission/split98/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split98/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "IndexOmission/split98/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-split98/Run.json",
+      "sha256": "00bc13a2827481889c2ee54b930261d6ccfd91560e0b02c8a512510a2339f9dd",
+      "bytes": 4996,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut98/DX11.log",
+      "sha256": "39c2c1daa3823c654f79efc4aaa9e4662eac8caf61fa49b6882db21dfce730c8",
+      "bytes": 17342,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut98/Receipt.json",
+      "sha256": "dace2be6d7cc6b914ec6f101848e7518f0b7f4eb72f89f54d38694e12fd074f7",
+      "bytes": 63207,
+      "original": "IndexOmission/cut98/010-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut98/frames.tsv",
+      "sha256": "a1351e8700f080985f8b285d6a1a6a33d4a2a34cd9fa0acdbfdd4e1524bfb649",
+      "bytes": 320,
+      "original": "IndexOmission/cut98/010-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut98/shared.plan",
+      "sha256": "7d8604647193aee1c3d9440755cc255ca2fb93c57bc726ee6f5cbbc168420941",
+      "bytes": 117,
+      "original": "IndexOmission/cut98/010-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/010-cut98/Run.json",
+      "sha256": "cded23bd16d8e65de9c63ec5b2d9009cec7df91964b9ae49b784e3a1338dd2ed",
+      "bytes": 4994,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-Full/DX11.log",
+      "sha256": "def7a1c9cfa6568983d374dab73749d25b9c898a818bbb965f58288fb683db73",
+      "bytes": 6927,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-Full/Receipt.json",
+      "sha256": "4b8401b607e2f04d102c6906e970f19e1f68717e8714858a28d47c72500529cc",
+      "bytes": 26132,
+      "original": "IndexOmission/Full/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-Full/frames.tsv",
+      "sha256": "c824a53e1abdb5631546d1b55c3dc0221a65b3ea1b099062f9bab5f84d0c3b35",
+      "bytes": 317,
+      "original": "IndexOmission/Full/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-Full/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "IndexOmission/Full/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-Full/Run.json",
+      "sha256": "871ea3fe39b81b6785a6525280a2630e607165b0cb15d6a591cb014d68397fda",
+      "bytes": 4908,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split76/DX11.log",
+      "sha256": "e99b148c70e185cc5a83d8365fa156e64c70304e6c248f339e5b0f2bdbb2d1c6",
+      "bytes": 7175,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split76/Receipt.json",
+      "sha256": "71f1c04986c1278fe94640de37681dcf971266d685db9c3f4dff16ebe6356123",
+      "bytes": 26132,
+      "original": "IndexOmission/split76/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split76/frames.tsv",
+      "sha256": "550984b8d53b56cea08d61164d6410e06fb96f4b4bcdf91ce9559c34a43b26b5",
+      "bytes": 317,
+      "original": "IndexOmission/split76/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split76/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "IndexOmission/split76/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split76/Run.json",
+      "sha256": "1de42a5c094635de1cf7b817bde0abbca64a73f84834c3a40ea714b7f3da8c0d",
+      "bytes": 4911,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut76/DX11.log",
+      "sha256": "d5b0dd1ee6075555dc32c42293047de35fd481cde73b1c9a5ec5b38798a3923f",
+      "bytes": 7175,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut76/Receipt.json",
+      "sha256": "5114bad85f7f3a0d519d83becb0b86d90d8ea6dd9dc565d05b306c993e9d5fc1",
+      "bytes": 26132,
+      "original": "IndexOmission/cut76/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut76/frames.tsv",
+      "sha256": "73252980bff6294cf9113eba9daddc7bff878e4bb60a18dc17d366ffdbd445e9",
+      "bytes": 318,
+      "original": "IndexOmission/cut76/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut76/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "IndexOmission/cut76/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut76/Run.json",
+      "sha256": "c0431872a183c6251a25823e78d199a848be90c47ed52e5372ff13fd2ce5ac8d",
+      "bytes": 4909,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split148/DX11.log",
+      "sha256": "de5e92a4fd322bbc99948212fccfd24d3a7237d7aaa9e849fee1f648c53cb07e",
+      "bytes": 7179,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split148/Receipt.json",
+      "sha256": "5b075f40ae3f5ca674ecbb63b100c97d1f8f5b8cbc68710041df6e6632ab6ece",
+      "bytes": 26132,
+      "original": "IndexOmission/split148/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split148/frames.tsv",
+      "sha256": "0923a080ba152fce413b5c3a9df994464a4bd463987b58ba6157afb574827d04",
+      "bytes": 317,
+      "original": "IndexOmission/split148/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split148/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "IndexOmission/split148/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-split148/Run.json",
+      "sha256": "d6345f2df7e84eea3cae00db1a95fe72328c52245485b8b176b7fcda0dcd6064",
+      "bytes": 4912,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut148/DX11.log",
+      "sha256": "3c0b607e7c1aa7e396f2fec0c1260aaeffb198ac62ede796690cef319d6a43b6",
+      "bytes": 7179,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut148/Receipt.json",
+      "sha256": "a4394bc0e7d7ffb048902042c95890837f945a32a38168cdf63bf0ea64e50a9f",
+      "bytes": 26132,
+      "original": "IndexOmission/cut148/011-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut148/frames.tsv",
+      "sha256": "25b589cdd56c66f268fbf9f509e02b345686c6518ab7120870effe7072374ed7",
+      "bytes": 318,
+      "original": "IndexOmission/cut148/011-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut148/shared.plan",
+      "sha256": "a35f009eb9013985092190f0dc0833eb953f7493d54a52820b27f431f3cf7e9b",
+      "bytes": 117,
+      "original": "IndexOmission/cut148/011-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Index/011-cut148/Run.json",
+      "sha256": "9cfed1dbb9fb15b6b228febb4c4be0521e52186dd38c50f93cef4861955bfa08",
+      "bytes": 4910,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run0/DX11.log",
+      "sha256": "ad10c8e6bc4b62f78cb0e99f0349e138f82bcb9ede8d957f1b610d902923ffdb",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run0/Receipt.json",
+      "sha256": "2c68a8cf49e8c364d5360c30252d0119d9bad603fbb8ca581d626eea7416c30a",
+      "bytes": 44619,
+      "original": "Body00At47/Run0/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run0/frames.tsv",
+      "sha256": "7179b558f5241ee361d02f77fe57f1db9a66663236132cb1bfda089953e3f052",
+      "bytes": 317,
+      "original": "Body00At47/Run0/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run0/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Body00At47/Run0/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run0/Run.json",
+      "sha256": "2b00b8acdd5c45919799d1dde9b74272781a86a39e937c421b891f8c2e4356f6",
+      "bytes": 5395,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run1/DX11.log",
+      "sha256": "dc8f2b9bc6711c1976d87bbe3aeab6806efbf4d42e66351706750decac4191f2",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run1/Receipt.json",
+      "sha256": "9757c227f68f902823065a9e59590bc610461e9b06106c62f27d3019ac28f594",
+      "bytes": 44619,
+      "original": "Body00At47/Run1/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run1/frames.tsv",
+      "sha256": "293ea5a4b6afbbefc837e756656681c893f559ed5c46a7ad60de3e21b1ffff74",
+      "bytes": 317,
+      "original": "Body00At47/Run1/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run1/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Body00At47/Run1/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run1/Run.json",
+      "sha256": "26e0f141bfbe781424d99b94ac3dffe1854ee4bf2157ae8b221afd5bd915cc9f",
+      "bytes": 5397,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run2/DX11.log",
+      "sha256": "65f656cb35b8a3ed1d650ae1509cc1f01cbe7e13d8d29fb3ed6b3838b7f44edd",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run2/Receipt.json",
+      "sha256": "1c7307d12b6de1c4e0b0d34d15555324004beabc6f6f04bd00a66e5df7fc8dda",
+      "bytes": 44619,
+      "original": "Body00At47/Run2/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run2/frames.tsv",
+      "sha256": "99c8c3fb4fac7faa7f3ee5358962e69b061b3ed1e4e5d2348d8c3265f7a20ce5",
+      "bytes": 315,
+      "original": "Body00At47/Run2/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run2/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Body00At47/Run2/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run2/Run.json",
+      "sha256": "f5a1438615492d74274a5b924856379576323221e900559e6009518491cb8e7b",
+      "bytes": 5395,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run3/DX11.log",
+      "sha256": "8170769d3d2112266f08f9fee75b5159599b63a2366bc8300e5b2874552f7f5f",
+      "bytes": 12079,
+      "original": null,
+      "how": "structured log records only; original SHA in run manifest"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run3/Receipt.json",
+      "sha256": "792f3dbbc319f09c97fb8da9b51acb5256868806ee589247bc58cb393e7e2347",
+      "bytes": 44619,
+      "original": "Body00At47/Run3/098-coverage/Receipt.json",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run3/frames.tsv",
+      "sha256": "67d759fda72cb9db0f27d511610eaf55bd323118d8736be92c0959bc63cb4f96",
+      "bytes": 317,
+      "original": "Body00At47/Run3/098-coverage/frames.tsv",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run3/shared.plan",
+      "sha256": "4f4d826fab46d1e814bb23bd29e0c9d9a5f87e9517fd0c2a92aa10553d7335b0",
+      "bytes": 117,
+      "original": "Body00At47/Run3/098-coverage/shared.plan",
+      "how": "byte-identical"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/RUNS/Krabby-47/Run3/Run.json",
+      "sha256": "71f6b0d7694067134469e571c8ed1f4f782a08dfde6f8adf1cf4681d99057954",
+      "bytes": 5397,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/COMPARATIVA_47.svg",
+      "sha256": "1dabc241b195a104661ce5913359b63bf5c3ce4813236e86c308a102083fc0c8",
+      "bytes": 5845,
+      "original": null,
+      "how": "generated from numeric evidence"
+    },
+    {
+      "path": "BRIDGE/CURRENT_CONTEXT.md",
+      "sha256": "59762554eab15d97bf87a795fae14828634c25be0e14c564e5fd1655df2d4373",
+      "bytes": 10383,
+      "original": null,
+      "how": "updated current context"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/COMPARATIVA_PROFUNDIDAD.svg",
+      "sha256": "32503ec564a1be88854591ec871696eca16c29438e84249b021f18000b9d6bbb",
+      "bytes": 13219,
+      "original": null,
+      "how": "analytic comparison from Metrics-010/011/098.json; no rendered pixels"
+    }
+  ]
+}

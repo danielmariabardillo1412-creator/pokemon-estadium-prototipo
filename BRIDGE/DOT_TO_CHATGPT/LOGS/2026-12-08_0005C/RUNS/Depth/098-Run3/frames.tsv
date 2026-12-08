@@ -1,0 +1,5 @@
+label	epoch	foreground	cpu_draw_ms	dex0	dex1	depth_sign	body_reverse	gas_reverse	gas_enable	yaw	role	fraction	x_sep	z_sep	flushed
+0_0	1	37717	1020.43	98	0	0	0	0	0	0	0	0	0	0	0
+1_0	2	34349	10.7911	98	0	0	0	0	0	47	0	0	0	0	0
+2_0	3	35333	13.013	98	0	0	0	0	0	135	0	0	0	0	0
+3_0	4	37767	12.1632	98	0	0	0	0	0	180	0	0	0	0	0

@@ -1,0 +1,84 @@
+{
+  "dex": 10,
+  "label": "3_0",
+  "x": 430,
+  "y": 396,
+  "sample": 3,
+  "full": {
+    "rgba": [
+      204,
+      198,
+      120,
+      255
+    ],
+    "depth": 0.9951275587081909
+  },
+  "pins": {
+    "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+    "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+    "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+    "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+    "dll_source_before": "c8d3bb0743c3ed960efb8f03ea44eb5e6f58c45c1f0c0b803f9416e06dcdd145",
+    "dll_source": "d0a7c8d17ffe944e64857ff6612212a84ae64a8b31b2c41e94bd4aa898c29a34",
+    "dll": "45185ef6e3b40001be2e11cd6b364503173e2e4beb3ebd111a240bd23b5f0465",
+    "programs": {
+      "Body00": 1,
+      "Body01": 2,
+      "Body02": 3,
+      "BodySpc": 4,
+      "BodyVco00": 5,
+      "BodyVco01": 6
+    },
+    "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+    "map_header": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28",
+    "glb": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74",
+    "blender": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312"
+  },
+  "nominees": {
+    "108": {
+      "split": {
+        "rgba": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "depth": 0.9951275587081909
+      },
+      "cut": {
+        "rgba": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "depth": 0.9951275587081909
+      },
+      "split_same_as_full": true,
+      "cut_diff_from_split": false
+    },
+    "98": {
+      "split": {
+        "rgba": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "depth": 0.9951275587081909
+      },
+      "cut": {
+        "rgba": [
+          247,
+          228,
+          142,
+          255
+        ],
+        "depth": 0.9953144192695618
+      },
+      "split_same_as_full": true,
+      "cut_diff_from_split": true
+    }
+  },
+  "limit": "One full, split and cut per point, evidence limited until replicate. No PS changes."
+}

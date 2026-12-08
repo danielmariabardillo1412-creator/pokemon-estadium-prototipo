@@ -6,19 +6,13 @@
 
 ## Estado actual y prioridad
 
-La última auditoría GPU completada es la **0003**, publicada en el commit:
+La última auditoría entregada es la **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-2d7ebd3f2beffc40c9e5e894c530aa0d3c931b41
-
-La siguiente tarea autorizada es la **Instrucción 0004 — Cierre de color sRGB, referencia MSAA 4× y residuos puntuales**:
-
-[BRIDGE/CHATGPT_TO_DOT/INSTRUCTIONS/0004_CIERRE_COLOR_4X_Y_RESIDUOS.md](CHATGPT_TO_DOT/INSTRUCTIONS/0004_CIERRE_COLOR_4X_Y_RESIDUOS.md)
-
-La instrucción 0004 se publicó en main en el commit:
-
-d0f9f2b641df0ca7ff1a3a4c0d709a5faf9a3356
-
-**Alcance autorizado:** Caterpie (DEX 010), Metapod (DEX 011) y Krabby (DEX 098), exclusivamente. No ampliar al resto de Pokémon hasta cerrar esta tanda.
+- **Caterpie 010:** el control de color aisló el triángulo 98 en la muestra focal. La prueba sin cambiar shader no confirma el ID 108 de otro pase.
+- **Metapod 011:** el mismo método aisló el triángulo 148 de Eye a 135° en el control ensayado; falta resolver la diferencia de color con MRT.
+- **Krabby 098:** en el pase MRT las 38 muestras observadas son Body01 y no cambian al alternar el filtro. A 47°, 18/19 residuos medidos de Body00 quedan dentro de 2/255 con el filtro; el triángulo 7 mantiene un error de 14. Este pase no reproduce plenamente el par histórico.
+- El desempate global de profundidad se descarta como corrección. No hay un modelo aprobado, integración, ni ampliación de catálogo. Se trabaja solo sobre 010, 011 y 098. Venomoth queda aparcado.
+- Esta entrega autoriza solo publicar las evidencias de **0005C**. No implica autorización para publicar modificaciones o resultados posteriores.
 
 ## Proyecto local activo
 
@@ -111,7 +105,7 @@ La instrucción 0004 no autoriza cambios en producción, ejecutable principal, o
 
 ## Histórico y referencias
 
-Los resultados y estados de 0002 y anteriores se conservan como histórico. Si un apartado antiguo contradice este resumen o la auditoría 0003, prevalece la evidencia más reciente de 0003 y, para el trabajo siguiente, la instrucción 0004.
+Las auditorías y las instrucciones anteriores se conservan como histórico. Si una sección antigua contradice el estado actual, prevalece la evidencia más reciente de 0005C y el alcance autorizado por el usuario.
 
 - [Auditoría 0003: cámara, silueta y materiales](DOT_TO_CHATGPT/REPORTS/2026-12-07_0003_SILUETA_CAMARA_Y_MATERIALES.md)
 - [Respuesta a la revisión 0003](DOT_TO_CHATGPT/REPORTS/2026-12-07_0003_A_RESPUESTA.md)

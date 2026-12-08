@@ -1,0 +1,87 @@
+[qa-target] format=28 support=872346611 quality=1 samples=4 width=900 height=650
+[qa-frame] label=0_0 tick=1 dex=10 requested=0 applied=0 role=0 fraction=0 stamp=559479697286700 0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 1 0 0 0 0 0.994521916 0.104528464 0 0 -0.104528464 0.994521916 0 -0 -924.905273 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0
+[biochao-graph] material=BodyVco00 program=5
+[biochao-graph] material=BodySpc program=4
+[biochao-graph] material=Body00 program=1
+[biochao-graph] material=Body01 program=2
+[biochao-graph] material=Body02 program=3
+[biochao-graph] material=BodyVco01 program=6
+[qa-bound] tick=1 node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1
+[qa-bound] tick=1 node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1
+[qa-bound] tick=1 node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1
+[qa-bound] tick=1 node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1
+[qa-bound] tick=1 node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1
+[qa-bound] tick=1 node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0198614951 0 0 0 0 0.0273498818 -0.00110374542 -0.00110345113 0 -0.00287458836 -0.010501436 -0.0104986364 0 118.990425 4186.18359 4225.0625
+[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1
+[fid003-role] dex=10 vi=1 role=0 fraction=0
+[qa-frame] label=1_0 tick=2 dex=10 requested=47 applied=47 role=0 fraction=0 stamp=559481474714700 0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 0.681998432 -0.0764472783 0.727347255 0 0 0.994521976 0.104528464 0 -0.7313537 -0.0712882504 0.678262353 0 -0 -924.905396 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0
+[qa-bound] tick=2 node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1
+[qa-bound] tick=2 node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1
+[qa-bound] tick=2 node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1
+[qa-bound] tick=2 node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1
+[qa-bound] tick=2 node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1
+[qa-bound] tick=2 node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 0.0135455085 -0.0021023408 -0.00768026384 -0.00767821632 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0145257777 -0.00196046499 -0.0071619628 -0.00716005359 40.8662758 116.418411 4176.78857 4215.66992
+[qa-state] tick=2 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=2 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1
+[fid003-role] dex=10 vi=2 role=0 fraction=0
+[qa-frame] label=2_0 tick=3 dex=10 requested=135 applied=135 role=0 fraction=0 stamp=559481674352700 0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 -0.707106829 -0.0739127919 0.703233182 0 0 0.994521976 0.104528464 0 -0.707106829 0.0739127919 -0.703233182 0 -0 -924.905457 -4297.21143 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0
+[qa-bound] tick=3 node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1
+[qa-bound] tick=3 node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1
+[qa-bound] tick=3 node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1
+[qa-bound] tick=3 node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1
+[qa-bound] tick=3 node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1
+[qa-bound] tick=3 node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0140441982 -0.00203264109 -0.00742563652 -0.00742365699 0 0.0273498837 -0.00110374542 -0.00110345113 -0.0140441982 0.00203264109 0.00742563652 0.00742365699 39.5114174 105.18428 4135.74805 4174.64014
+[qa-state] tick=3 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=3 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1
+[fid003-role] dex=10 vi=3 role=0 fraction=0
+[qa-frame] label=3_0 tick=4 dex=10 requested=180 applied=180 role=0 fraction=0 stamp=559482461402100 0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 -1 9.13816933e-09 -8.69438708e-08 0 0 0.994521916 0.104528464 0 8.74227837e-08 0.104528464 -0.994521916 0 2.91038305e-11 -924.905273 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0
+[qa-bound] tick=4 node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1
+[qa-bound] tick=4 node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1
+[qa-bound] tick=4 node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1
+[qa-bound] tick=4 node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1
+[qa-bound] tick=4 node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1
+[qa-bound] tick=4 node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975
+[qa-state] tick=4 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,2 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0
+[qa-draw] dex=10 tick=4 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1
+[fid003-role] dex=10 vi=4 role=0 fraction=0

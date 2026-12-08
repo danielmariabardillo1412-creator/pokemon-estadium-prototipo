@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="575" viewBox="0 0 1020 575">
+<rect width="1020" height="575" fill="#f2f4f8"/>
+<g font-family="monospace" fill="#102640">
+<text x="25" y="34" font-size="21">Desempate de profundidad: concordancia por vista y por muestra</text>
+<text x="25" y="60" font-size="15">Métrica: porcentaje dentro de 2/255. Último (≤) y primero (&lt;). Verde: ≥99,5%.</text>
+<text x="25" y="98" font-size="15">Pokémon / cámara</text>
+<text x="225" y="98" font-size="14">Último s0</text>
+<text x="319" y="98" font-size="14">s1</text>
+<text x="413" y="98" font-size="14">s2</text>
+<text x="507" y="98" font-size="14">s3</text>
+<text x="601" y="98" font-size="14">Primero s0</text>
+<text x="695" y="98" font-size="14">s1</text>
+<text x="789" y="98" font-size="14">s2</text>
+<text x="883" y="98" font-size="14">s3</text>
+<text x="25" y="131" font-size="15">Caterpie / 0°</text>
+<rect x="215" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="131" font-size="15">98.405</text>
+<rect x="309" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="131" font-size="15">98.613</text>
+<rect x="403" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="131" font-size="15">98.562</text>
+<rect x="497" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="131" font-size="15">98.494</text>
+<rect x="591" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="131" font-size="15">98.470</text>
+<rect x="685" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="131" font-size="15">98.703</text>
+<rect x="779" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="131" font-size="15">98.649</text>
+<rect x="873" y="111" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="131" font-size="15">98.568</text>
+<text x="25" y="166" font-size="15">Caterpie / 47°</text>
+<rect x="215" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="166" font-size="15">96.636</text>
+<rect x="309" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="166" font-size="15">96.487</text>
+<rect x="403" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="166" font-size="15">96.498</text>
+<rect x="497" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="166" font-size="15">96.579</text>
+<rect x="591" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="166" font-size="15">96.499</text>
+<rect x="685" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="166" font-size="15">96.414</text>
+<rect x="779" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="166" font-size="15">96.447</text>
+<rect x="873" y="146" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="166" font-size="15">96.449</text>
+<text x="25" y="201" font-size="15">Caterpie / 135°</text>
+<rect x="215" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="201" font-size="15">96.906</text>
+<rect x="309" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="201" font-size="15">96.832</text>
+<rect x="403" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="201" font-size="15">96.886</text>
+<rect x="497" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="201" font-size="15">96.893</text>
+<rect x="591" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="201" font-size="15">97.088</text>
+<rect x="685" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="201" font-size="15">97.069</text>
+<rect x="779" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="201" font-size="15">97.120</text>
+<rect x="873" y="181" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="201" font-size="15">97.072</text>
+<text x="25" y="236" font-size="15">Caterpie / 180°</text>
+<rect x="215" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="225" y="236" font-size="15">99.873</text>
+<rect x="309" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="319" y="236" font-size="15">99.867</text>
+<rect x="403" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="413" y="236" font-size="15">99.776</text>
+<rect x="497" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="507" y="236" font-size="15">99.746</text>
+<rect x="591" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="601" y="236" font-size="15">99.864</text>
+<rect x="685" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="695" y="236" font-size="15">99.837</text>
+<rect x="779" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="789" y="236" font-size="15">99.725</text>
+<rect x="873" y="216" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="883" y="236" font-size="15">99.665</text>
+<text x="25" y="271" font-size="15">Metapod / 0°</text>
+<rect x="215" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="271" font-size="15">98.619</text>
+<rect x="309" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="271" font-size="15">98.429</text>
+<rect x="403" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="271" font-size="15">98.419</text>
+<rect x="497" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="271" font-size="15">98.631</text>
+<rect x="591" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="271" font-size="15">98.570</text>
+<rect x="685" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="271" font-size="15">98.338</text>
+<rect x="779" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="271" font-size="15">98.331</text>
+<rect x="873" y="251" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="271" font-size="15">98.546</text>
+<text x="25" y="306" font-size="15">Metapod / 47°</text>
+<rect x="215" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="306" font-size="15">96.892</text>
+<rect x="309" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="306" font-size="15">96.972</text>
+<rect x="403" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="306" font-size="15">96.975</text>
+<rect x="497" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="306" font-size="15">96.951</text>
+<rect x="591" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="306" font-size="15">97.210</text>
+<rect x="685" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="306" font-size="15">97.352</text>
+<rect x="779" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="306" font-size="15">97.356</text>
+<rect x="873" y="286" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="306" font-size="15">97.302</text>
+<text x="25" y="341" font-size="15">Metapod / 135°</text>
+<rect x="215" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="341" font-size="15">99.079</text>
+<rect x="309" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="341" font-size="15">98.990</text>
+<rect x="403" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="341" font-size="15">98.984</text>
+<rect x="497" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="341" font-size="15">99.061</text>
+<rect x="591" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="341" font-size="15">99.065</text>
+<rect x="685" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="341" font-size="15">98.983</text>
+<rect x="779" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="341" font-size="15">98.970</text>
+<rect x="873" y="321" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="341" font-size="15">99.049</text>
+<text x="25" y="376" font-size="15">Metapod / 180°</text>
+<rect x="215" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="225" y="376" font-size="15">99.929</text>
+<rect x="309" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="319" y="376" font-size="15">99.878</text>
+<rect x="403" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="413" y="376" font-size="15">99.920</text>
+<rect x="497" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="507" y="376" font-size="15">99.907</text>
+<rect x="591" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="601" y="376" font-size="15">99.904</text>
+<rect x="685" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="695" y="376" font-size="15">99.865</text>
+<rect x="779" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="789" y="376" font-size="15">99.904</text>
+<rect x="873" y="356" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="883" y="376" font-size="15">99.888</text>
+<text x="25" y="411" font-size="15">Krabby / 0°</text>
+<rect x="215" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="411" font-size="15">99.245</text>
+<rect x="309" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="411" font-size="15">99.261</text>
+<rect x="403" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="411" font-size="15">99.238</text>
+<rect x="497" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="411" font-size="15">99.264</text>
+<rect x="591" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="411" font-size="15">99.216</text>
+<rect x="685" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="411" font-size="15">99.190</text>
+<rect x="779" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="411" font-size="15">99.231</text>
+<rect x="873" y="391" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="411" font-size="15">99.205</text>
+<text x="25" y="446" font-size="15">Krabby / 47°</text>
+<rect x="215" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="225" y="446" font-size="15">99.185</text>
+<rect x="309" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="319" y="446" font-size="15">99.252</text>
+<rect x="403" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="413" y="446" font-size="15">99.312</text>
+<rect x="497" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="507" y="446" font-size="15">99.217</text>
+<rect x="591" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="601" y="446" font-size="15">99.097</text>
+<rect x="685" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="695" y="446" font-size="15">99.210</text>
+<rect x="779" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="789" y="446" font-size="15">99.270</text>
+<rect x="873" y="426" width="88" height="29" rx="4" fill="#f2ccb4"/>
+<text x="883" y="446" font-size="15">99.192</text>
+<text x="25" y="481" font-size="15">Krabby / 135°</text>
+<rect x="215" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="225" y="481" font-size="15">99.715</text>
+<rect x="309" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="319" y="481" font-size="15">99.725</text>
+<rect x="403" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="413" y="481" font-size="15">99.622</text>
+<rect x="497" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="507" y="481" font-size="15">99.733</text>
+<rect x="591" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="601" y="481" font-size="15">99.726</text>
+<rect x="685" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="695" y="481" font-size="15">99.749</text>
+<rect x="779" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="789" y="481" font-size="15">99.626</text>
+<rect x="873" y="461" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="883" y="481" font-size="15">99.746</text>
+<text x="25" y="516" font-size="15">Krabby / 180°</text>
+<rect x="215" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="225" y="516" font-size="15">99.696</text>
+<rect x="309" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="319" y="516" font-size="15">99.696</text>
+<rect x="403" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="413" y="516" font-size="15">99.641</text>
+<rect x="497" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="507" y="516" font-size="15">99.657</text>
+<rect x="591" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="601" y="516" font-size="15">99.664</text>
+<rect x="685" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="695" y="516" font-size="15">99.673</text>
+<rect x="779" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="789" y="516" font-size="15">99.613</text>
+<rect x="873" y="496" width="88" height="29" rx="4" fill="#acd8b8"/>
+<text x="883" y="516" font-size="15">99.628</text>
+<text x="25" y="556" font-size="15">Cuatro muestras por vista; no es una métrica de imagen resuelta ni una aprobación.</text>
+</g></svg>
