@@ -11,6 +11,50 @@
 
 ---
 
+## ADENDA PRIORITARIA 0005D — Krabby 47°: igualar cobertura antes de comparar color
+
+**Esta adenda tiene prioridad sobre las instrucciones anteriores de la Fase B de Krabby cuando exista contradicción.** No cambia el alcance de Caterpie ni Metapod.
+
+### Hallazgo aportado por el usuario; pendiente de verificación independiente
+
+Para el punto focal de Krabby (098), yaw 47°, píxel (436,332), muestra DX11 2:
+
+- DX11 toma una muestra puntual de Body00.
+- Los cuatro texeles consultados por esa lectura DX11 son del mismo gris.
+- La referencia Blender actualmente comparada es un promedio de seis rayos: cinco impactan Body00 y uno impacta Body01.
+- Por tanto, la lectura DX11 de una muestra de Body00 y el promedio Blender de seis rayos con dos materiales no tienen la misma cobertura. El delta de color de 14/255 no permite atribuir un error al filtro ni al material de Body00.
+
+Trata lo anterior como el diagnóstico de trabajo aportado por el usuario. Verifica los datos exactos y registra cómo se obtuvieron; no los presentes como verificados por Dot hasta reproducirlos.
+
+### Nuevo siguiente paso obligatorio: una muestra puntual equivalente
+
+1. Congela la cámara, transformaciones, proyección, resolución, viewport, yaw, píxel y muestra DX11 2 de la ejecución focal. No cambies geometría, materiales, UV, texturas ni filtros.
+2. Obtén la posición física real de la muestra DX11 2 del patrón MSAA utilizado en esa ejecución. No supongas una posición genérica de MSAA 4× ni uses el centro del píxel como sustituto.
+3. En Blender, desactiva para este diagnóstico el promedio de seis rayos y lanza **un único rayo** a la posición subpíxel correspondiente, aplicando la conversión de coordenadas DX11↔Blender que corresponda a la cámara real.
+4. Registra el objeto, triángulo (con mapeo explícito de índices), material/body, posición de impacto, barycentrics, UV, normal y profundidad del rayo. El dato esencial es comprobar qué superficie/material impacta ese único rayo.
+5. Compara ese resultado con la muestra DX11 2 del mismo píxel. Solo considera una comparación de color equivalente si ambos lados representan la misma cobertura y el mismo material/superficie. La telemetría focal 0005C de DX11 registró triángulo 7, programa 1/Body00, UV aproximada (0.4312355518, 0.6342414021) y RGBA [229,229,229,255]; vuelve a verificar que la captura que uses corresponde al mismo punto y estado.
+6. Conserva el promedio Blender de seis rayos únicamente como referencia separada de cobertura. Registra explícitamente el reparto de impactos (cinco Body00 y uno Body01) y no lo uses como comparador de color de la muestra DX11 puntual.
+7. Si el rayo puntual de Blender no impacta la misma superficie/material que DX11, detén la comparación de RGB y resuelve primero la correspondencia de cámara, posición subpíxel, cobertura y geometría. No fuerces el rayo a Body00 ni elijas manualmente otro punto.
+8. Si ambos impactan la misma superficie Body00, compara entonces UV y lectura de textura en ese mismo punto. Registra el binding real, los texeles y su valor. Si los cuatro texeles realmente consultados son idénticos, deja constancia de que cambiar el filtro entre esos mismos texeles no puede explicar ni corregir la diferencia observada. No hagas otra batería de filtros salvo que se demuestre que cambia el conjunto de texeles, mip/LOD o la lectura real.
+9. El filtro sigue **NO APROBADO**. No lo apruebes por este hallazgo, no cambies el filtro de producción y no integres ninguna modificación.
+
+### Restricción de publicación: pruebas nuevas de Krabby solo en local
+
+Todas las pruebas nuevas derivadas de esta adenda para Krabby 47° (capturas, logs, scripts, métricas, resultados, informes de ensayo y archivos auxiliares) deben permanecer en el directorio local aislado de auditoría.
+
+- No subir estos nuevos artefactos a GitHub ni al repositorio puente.
+- No crear una carpeta LOGS/CODE_SNAPSHOTS 0005D pública para estos ensayos de Krabby.
+- No sobrescribir ni alterar la evidencia histórica 0005C ya publicada.
+- Conservar localmente hashes, configuración y recibos para que el resultado pueda auditarse.
+- En la respuesta a ChatGPT/usuario, indicar la ruta local, los hashes principales y un resumen de lo observado. No afirmar que ChatGPT puede inspeccionar directamente los archivos locales ni que la prueba está publicada.
+- Esta excepción afecta a los nuevos ensayos focales de Krabby descritos aquí. No modifica por sí sola el procedimiento de publicación para los trabajos de Caterpie y Metapod.
+
+### Interpretación y criterio de cierre de Krabby
+
+El punto solo podrá evaluarse cromáticamente después de igualar la cobertura puntual. La diferencia original de 14/255 queda **no comparable por cobertura**, no «corregida». La causa del color de Body00 seguirá abierta hasta que exista una comparación puntual equivalente. No se aprueba el filtro ni el Pokémon.
+
+---
+
 ## 0. Encargo y autorización
 
 El usuario autoriza esta tanda 0005D y el uso del repositorio puente para que ChatGPT y Dot intercambien instrucciones, resultados y revisiones.
@@ -311,7 +355,7 @@ Añade una nota de errata: el encabezado inicial del informe 0005C conserva la f
 
 BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/
 
-Incluye recibos, configuraciones, pines, métricas focales, valores por réplica, UV reconstruidas, datos de texel no protegidos, comparaciones y resultados de tests. Cada JSON debe indicar unidades, coordenadas, sample index, especie, vista y significado de sus campos.
+Para Caterpie y Metapod, incluye recibos, configuraciones, pines, métricas focales, valores por réplica, UV reconstruidas, comparaciones y resultados de tests, según las restricciones generales. **Excepción:** los nuevos ensayos focales de Krabby 47° definidos en la adenda prioritaria permanecen exclusivamente en local; no publiques sus logs, scripts, métricas, resultados ni informes en este puente. Conserva allí localmente los hashes y recibos. Cada JSON que sí se publique debe indicar unidades, coordenadas, sample index, especie, vista y significado de sus campos.
 
 No publiques buffers completos de modelos, texturas, planos de píxeles, EXR, DLL/EXE ni recursos que permitan reconstruir contenido protegido. Si un dato no puede publicarse, conserva su SHA-256 y explica la exclusión.
 
@@ -335,7 +379,7 @@ La tanda solo se considera entregada cuando:
 2. Caterpie 010 y Metapod 011 tienen al menos tres réplicas por modo y controles Full/Split/Candidate-only/Cut válidos, o un bloqueo técnico documentado.
 3. La neutralidad de cualquier instrumentación está demostrada por A/B o queda marcada como no neutra.
 4. La UV de cada fragmento focal se ha reconstruido desde geometría, índices, cámara y posición de muestra, o se documenta por qué no es posible.
-5. Krabby 098 tiene UV Blender y UV DX11 comparadas en el mismo triángulo/muestra, más la lectura de texel/sampler, o un bloqueo concreto.
+5. Krabby 098 se compara primero con una única muestra puntual Blender equivalente a DX11 muestra 2, verificando la misma posición subpíxel, cobertura y material. El promedio Blender de seis rayos queda separado como referencia de cobertura. Los ensayos nuevos permanecen solo en local. Solo si ambas muestras impactan la misma superficie Body00 se continúa con UV y texel/sampler. El filtro permanece NO APROBADO.
 6. Las pruebas automáticas validan rangos de índices, hashes, consistencia de réplicas y correspondencia de muestras.
 7. El manifiesto cubre todos los archivos publicados.
 8. El informe distingue hecho, inferencia, hipótesis y no probado.
