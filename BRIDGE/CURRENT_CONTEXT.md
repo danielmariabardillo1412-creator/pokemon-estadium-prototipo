@@ -1,5 +1,14 @@
 # Contexto verificado — Stadium 1 HD
 
+## Operación OpenCode 10 h V3 — PASS_SIMULATED; CLI nativa pendiente
+
+Se verificó en el banco local un saludo SSE canónico, un único envío, respuesta y cierre, igualdad de bytes y aislamiento. La CLI v2.4.2 completa contra mock quedó NOT_TESTED: no se pudo garantizar el aislamiento de red del ejecutable instalado. El candidato queda sin desplegar. No se modificaron supervisor, guardián, servidor, cola histórica ni procesos ajenos.
+
+[Informe acumulado](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md) · [Matriz de pruebas](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V3_TEST_MATRIX.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V3_MANIFEST.json), verificados byte a byte en 78f81fa0be55bb3f5dfb4dba4b8a1982d9f9b19b.
+
+Caterpie permanece pausada en BLOCKED_NO_ADMISSION, sin sesiones nuevas, cuota probada ni cambios al plazo anterior. Siguiente paso pendiente: validar la CLI instalada contra el mock con aislamiento de red demostrado. Piloto MRT **NO AUTORIZADO**; 0005D abierta. Lo siguiente se conserva como contexto histórico.
+
+
 ## Operación OpenCode 10 h — V3 publicada: validación aislada del handshake SSE
 
 **Instrucción vigente para el siguiente trabajo:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V3_HANDSHAKE_SSE.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V3_HANDSHAKE_SSE.md). Commit de publicación: `d3a72460420c7a25f1d2e4622f4875373fcc3c10`. Archivo recuperado de GitHub tras la publicación y estructura/alcance comprobados.
