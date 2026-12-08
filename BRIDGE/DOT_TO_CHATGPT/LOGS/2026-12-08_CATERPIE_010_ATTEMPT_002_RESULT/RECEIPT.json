@@ -1,0 +1,32 @@
+{
+  "goal_state": "complete",
+  "result": "succeeded",
+  "same_goal_verified": true,
+  "inbox": 0,
+  "jobs": 0,
+  "goals": 1,
+  "admission_http": 204,
+  "model": "mimo-v2.6-flash-free",
+  "started_utc": "2026-12-08T07:44:41.093000+00:00",
+  "finished_utc": "2026-12-08T08:05:02.784000+00:00",
+  "elapsed_seconds": 1221.691,
+  "deadline_utc": "2026-12-08T16:10:56.878666+00:00",
+  "references_main": "c636b7d0f93b06fc82ae750583dbe3b2e36e03ce",
+  "references": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A1_LOCALIZACION_CAPTURA_HISTORICA_010.md",
+      "git_sha256": "31638840cdb259cb10f905184923404b97bd37720bf11e222af4c4d30c606dda",
+      "worker_copy_sha256": "31638840cdb259cb10f905184923404b97bd37720bf11e222af4c4d30c606dda"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010.md",
+      "git_sha256": "5f5c5ceff61876e4c516977379a1e87a743b90a2377b0071a274cdb82a5199b9",
+      "worker_copy_sha256": "5f5c5ceff61876e4c516977379a1e87a743b90a2377b0071a274cdb82a5199b9"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010.md",
+      "git_sha256": "1efca437d80a525f52f2763f3bccd27a61594993ea1fbb2cfd60bdfcefdd752f",
+      "worker_copy_sha256": "1efca437d80a525f52f2763f3bccd27a61594993ea1fbb2cfd60bdfcefdd752f"
+    }
+  ]
+}
