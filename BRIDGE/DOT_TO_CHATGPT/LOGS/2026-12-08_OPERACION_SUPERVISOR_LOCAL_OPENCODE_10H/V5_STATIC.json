@@ -1,0 +1,110 @@
+{
+  "executable": {
+    "name": "opencode-cli.exe",
+    "size_bytes": 278504840,
+    "sha256": "f75c8a3e10804376c8bfabd604477c7e94dbaf916b0fa9ab7a80bc2ed2a1689e",
+    "file_version": "1.4.4",
+    "product_version": "1.4.4",
+    "embedded_cli_version": "2.4.2",
+    "listener": "127.0.0.1:41687",
+    "observed_pid": 26376
+  },
+  "anchors": {
+    "bundle_version": {
+      "marker_offset": "0xa6fab26",
+      "slice_offset": "0xa6fab17",
+      "slice_bytes": 74,
+      "slice_sha256": "eda71aa1323d675199010fa23123819f4ba90ddd25579bc35ac3b912fabcdb0a"
+    },
+    "model_contract": {
+      "marker_offset": "0xa8f1581",
+      "slice_offset": "0xa8f1581",
+      "slice_bytes": 76,
+      "slice_sha256": "9c4501f7184c954bfab170c2dddffdc2f3aef4e639d5132cfef84ac92a15eab6"
+    },
+    "model_http_handler": {
+      "marker_offset": "0xb25e595",
+      "slice_offset": "0xb25e595",
+      "slice_bytes": 205,
+      "slice_sha256": "aa24577cdfa2d7e74f27b0819297141dfe8b0e1074dc49911fd191f49f22fae4"
+    },
+    "model_service": {
+      "marker_offset": "0xb1603cd",
+      "slice_offset": "0xb1603cd",
+      "slice_bytes": 324,
+      "slice_sha256": "329c1f42bd21029ef1f4cfe5b5da8b593d1c307cfb2e205e39d3f9cb5a102016"
+    },
+    "model_projection": {
+      "marker_offset": "0xb13454d",
+      "slice_offset": "0xb13454d",
+      "slice_bytes": 140,
+      "slice_sha256": "0bc01b6a53a91f8a3be2246c2e7341a2a1c47e6199921764548be252e93ecc2e"
+    },
+    "goal_terminal_hook": {
+      "marker_offset": "0xb20bc74",
+      "slice_offset": "0xb20bc74",
+      "slice_bytes": 360,
+      "slice_sha256": "7655fa06825d976462db6945532c82fb1443834cdd330e2cc89c63d8cbad5b01"
+    },
+    "goal_pause_active": {
+      "marker_offset": "0xb20ac1b",
+      "slice_offset": "0xb20ac0c",
+      "slice_bytes": 65,
+      "slice_sha256": "bdfd69ceda47d672541719afba7ae5ef7918fa8e3f70d33bf7e8c7f2834fb5e8"
+    },
+    "goal_explicit_resume": {
+      "marker_offset": "0xb20c1f7",
+      "slice_offset": "0xb20c1b1",
+      "slice_bytes": 425,
+      "slice_sha256": "3d865094f5fb51b6b5edef43849a6f44c8b51198953fc9fa4bfab2c1f77adaf0"
+    },
+    "goal_new_identity": {
+      "marker_offset": "0xb20c3f8",
+      "slice_offset": "0xb20c3f8",
+      "slice_bytes": 524,
+      "slice_sha256": "ded2431277d49df33e057e05c3a7b3853ec2d0f9c5074c65bce49207a34997b3"
+    },
+    "goal_rpc": {
+      "marker_offset": "0xb18b5e6",
+      "slice_offset": "0xb18b5e6",
+      "slice_bytes": 185,
+      "slice_sha256": "3881fcd4e015dbc31f09786b6c2ca70268c099f21e4535b3a7d1d570fdfbbdce"
+    },
+    "quota_classifier": {
+      "marker_offset": "0xb092f8a",
+      "slice_offset": "0xb092f67",
+      "slice_bytes": 182,
+      "slice_sha256": "009ea91ee9f8250471a6452dc4f878dd52e874cc6efcfc432231a8109ee712be"
+    },
+    "failed_execution_projection": {
+      "marker_offset": "0xb133cb8",
+      "slice_offset": "0xb133c5e",
+      "slice_bytes": 291,
+      "slice_sha256": "d4c04d0e025c0aeee9c459f0b041e5a5cc906184d6b2b94470be974fd72fea1c"
+    },
+    "active_wait": {
+      "marker_offset": "0xa8f2865",
+      "slice_offset": "0xa8f2865",
+      "slice_bytes": 95,
+      "slice_sha256": "5d17dedadf11b285a270b6cb42d3840d2f40abe5366069f053fadd6d8fe95ab5"
+    },
+    "command_contract": {
+      "marker_offset": "0xf96ae25",
+      "slice_offset": "0xf96ae25",
+      "slice_bytes": 486,
+      "slice_sha256": "dde4b1ae03ca39ae646cf10d322eed54a56e78ce130e76d083516b5e84bed9f1"
+    },
+    "model_api_client": {
+      "marker_offset": "0xa895902",
+      "slice_offset": "0xa895902",
+      "slice_bytes": 200,
+      "slice_sha256": "2141a37a551fa8045f2c878be0d06a261ebfd2fb5408a0f3cd84f5ba776b2c48"
+    }
+  },
+  "read_only_hashes": {
+    "worker.py": "f614101a2bcd9e2cb09b53a4d884af1620e179014173bbe42c041dd74bc62b88",
+    "queue_supervisor.py": "925f62781d405a5bd974dd3e0be2f2812d88c223adde7dc07429c6388ebc5c0f",
+    "profile/queue_v2.json": "99983ebdd385d4f99dea3d75310f4a44854e6a3dc4b365511f44afdc73882479",
+    "Propuesta10H/Activation/deadline.json": "12b1593be9e6db8aeaeb88c62494d4da0e25ac41675dfacf5edd439d7a732dcd"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "scope": "OC-005-004 / 2026-12-07; historical not V5 runtime",
+  "source": "QueueLedger.jsonl",
+  "source_sha256": "821fe5fed0b6c4b390316a1c7404914d7a2cded0fd11148fb08417a8e852bf6e",
+  "events": [
+    {
+      "line": 2,
+      "utc": "2026-12-07T13:22:49.151+00:00",
+      "event": "provider_clock",
+      "model": "mimo-v2.6-flash-free",
+      "outcome": "failed",
+      "busy_ms": 1796639464739,
+      "idle_ms": 1796641230869
+    },
+    {
+      "line": 3,
+      "utc": "2026-12-07T13:22:49.262+00:00",
+      "event": "quota",
+      "model": "mimo-v2.6-flash-free",
+      "not_before_ms": 1796691355869
+    },
+    {
+      "line": 7,
+      "utc": "2026-12-07T13:23:09.608+00:00",
+      "event": "goal_admitted",
+      "model": "deepseek-v4.1-flash-free"
+    },
+    {
+      "line": 12,
+      "utc": "2026-12-07T13:23:10.837+00:00",
+      "event": "provider_clock",
+      "model": "deepseek-v4.1-flash-free",
+      "outcome": "failed",
+      "busy_ms": 1796649789611,
+      "idle_ms": 1796641230869
+    },
+    {
+      "line": 14,
+      "utc": "2026-12-07T13:23:30.844+00:00",
+      "event": "provider_clock",
+      "model": "deepseek-v4.1-flash-free",
+      "outcome": "failed",
+      "busy_ms": 1796649789611,
+      "idle_ms": 1796649791696
+    },
+    {
+      "line": 15,
+      "utc": "2026-12-07T13:23:30.849+00:00",
+      "event": "quota",
+      "model": "deepseek-v4.1-flash-free",
+      "not_before_ms": 1796691355803
+    },
+    {
+      "line": 16,
+      "utc": "2026-12-07T13:23:30.891+00:00",
+      "event": "switch_model",
+      "model": "hy4-flash-free",
+      "previous": "deepseek-v4.1-flash-free"
+    },
+    {
+      "line": 19,
+      "utc": "2026-12-07T13:23:30.910+00:00",
+      "event": "goal_admitted",
+      "model": "hy4-flash-free"
+    },
+    {
+      "line": 22,
+      "utc": "2026-12-07T13:23:50.919+00:00",
+      "event": "provider_clock",
+      "model": "hy4-flash-free",
+      "outcome": "failed",
+      "busy_ms": 1796649810911,
+      "idle_ms": 1796649811320
+    },
+    {
+      "line": 23,
+      "utc": "2026-12-07T13:23:50.934+00:00",
+      "event": "quota",
+      "model": "hy4-flash-free",
+      "not_before_ms": 1796691354934
+    },
+    {
+      "line": 28,
+      "utc": "2026-12-07T13:24:52.560+00:00",
+      "event": "switch_model",
+      "model": "subq-savant-1.4-free",
+      "previous": "hy4-flash-free"
+    },
+    {
+      "line": 30,
+      "utc": "2026-12-07T13:24:52.580+00:00",
+      "event": "goal_admitted",
+      "model": "subq-savant-1.4-free"
+    },
+    {
+      "line": 33,
+      "utc": "2026-12-07T13:25:12.590+00:00",
+      "event": "provider_clock",
+      "model": "subq-savant-1.4-free",
+      "outcome": "failed",
+      "busy_ms": 1796649892581,
+      "idle_ms": 1796649811320
+    },
+    {
+      "line": 50,
+      "utc": "2026-12-07T14:08:38.229+00:00",
+      "event": "provider_clock",
+      "model": "subq-savant-1.4-free",
+      "outcome": "succeeded",
+      "busy_ms": 1796649892581,
+      "idle_ms": 1796652499848
+    },
+    {
+      "line": 51,
+      "utc": "2026-12-07T14:08:38.230+00:00",
+      "event": "candidate_ready_review",
+      "model": "subq-savant-1.4-free",
+      "files": 13
+    }
+  ],
+  "confirmed_switch_then_admission": [
+    {
+      "switch_line": 16,
+      "admission_line": 19,
+      "delay_ms": 19
+    },
+    {
+      "switch_line": 28,
+      "admission_line": 30,
+      "delay_ms": 20
+    }
+  ],
+  "limits": [
+    "No server correlation IDs in this export",
+    "No model-only control in the historical record",
+    "No explicit MiMo-to-DeepSeek switch event observed"
+  ]
+}
