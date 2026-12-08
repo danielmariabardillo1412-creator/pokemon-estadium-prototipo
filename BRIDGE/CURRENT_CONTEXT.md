@@ -8,7 +8,7 @@
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Instrucción activa pendiente:** [Adenda 07 — Causa de selección de triángulos y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), continuación de 0005D tras el resultado PARTIAL de Adenda 06. Prioridad: atribuir la selección de triángulos distintos en Caterpie (395,124) m2 y Metapod (547,437) m0; validar en copias aisladas el orden sRGB de las siete muestras Eye de Metapod; localizar el origen del desplazamiento UV de (322,290) m1. Adendas 03–06 quedan como procedimientos/evidencias ya ejecutados; el flag SRV sigue sin aprobación para producción. No repetir WARP, barridos ni pruebas anteriores; no minimizar triángulos ni modificar producción u originales.
+**Instrucción de la prueba ejecutada:** [Adenda 07 — Causa de selección de triángulos y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), continuación de 0005D tras el resultado PARTIAL de Adenda 06. Prioridad: atribuir la selección de triángulos distintos en Caterpie (395,124) m2 y Metapod (547,437) m0; validar en copias aisladas el orden sRGB de las siete muestras Eye de Metapod; localizar el origen del desplazamiento UV de (322,290) m1. Adendas 03–06 quedan como procedimientos/evidencias ya ejecutados; el flag SRV sigue sin aprobación para producción. No repetir WARP, barridos ni pruebas anteriores; no minimizar triángulos ni modificar producción u originales.
 
 **Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
@@ -44,6 +44,16 @@
 - No se integró ningún cambio ni se ampliaron pruebas. 0005D sigue abierta, 0005C sigue siendo la última auditoría completada. No se aprueba el SRV para producción.
 
 **Nueva instrucción de cola — Adenda 07:** [instrucción completa](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), publicada en main en el commit e7a6b7e0f03f821276df88a3360617549ffb1078. Trabajo acotado a Caterpie 010/180° y Metapod 011/135°: investigar cobertura, transformación, solapamiento, profundidad y orden de draw en los dos puntos IDENTITY; comprobar dos rutas SRV sRGB/UNORM con decode posterior en siete puntos Eye; atribuir el desplazamiento UV de Metapod (322,290) m1. La reproducción del promedio histórico de seis rayos es secundaria y solo se permite si se recuperan posiciones/pesos exactos. No repetir WARP, capacidades, 23 muestras ni vistas completas; no cambiar producción, originales, GLB, UV o texturas; no minimizar triángulos; Krabby excluido.
+
+## Adenda 07 publicada y verificada
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md) · [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_07/) · [scripts y SHA-256](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_07/). Se verificaron byte a byte los 25 archivos del commit de evidencia 9f14945b59c073edde225a62969c387485fccd62 antes de actualizar este contexto.
+
+- **A — cobertura identificada en ambos puntos:** clip post-VS medido y tres réplicas neutras por especie. Con ajuste a 1/256 px, Caterpie pierde cobertura en Body00 #324/#327 y gana BodySpc #32; en Metapod entran caras más cercanas y la GPU elige BodySpc #2531 por delante de #1900. COVERAGE_EDGE_RULE en ambos. El posible empate 1902/2531 no se certifica sin D32 real del candidato que pierde.
+- **B — PASS experimental:** Eye con UNORM, filtrar y luego decodificar sRGB, reproduce exactamente RGBA8 de Blender en las siete muestras × tres réplicas. Máximo error lineal 0,000434. BodySpc sin cambios; control Caterpie fijado, no repetido.
+- **C — causa principal atribuida:** atributos UV de esquina y Mapping coinciden. El ajuste subpíxel explica el 92,784 % del desplazamiento U en (322,290) m1; la reconstrucción reproduce la UV GPU a <8e-8.
+- **D — NO REPRODUCIBLE:** el recibo histórico no registra las seis posiciones y pesos de Cycles.
+- No se integró ningún cambio ni se ampliaron modelos. El flag SRV de color y los modelos no están aprobados para producción. 0005D sigue abierta; 0005C sigue siendo la última auditoría completada.
 
 ## Proyecto local activo
 
@@ -140,7 +150,7 @@ Las auditorías y las instrucciones anteriores se conservan como histórico. Si 
 - [Adenda 04 histórica — Prioridad MSAA y diagnóstico de texturas](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md)
 - [Adenda 05 — Capacidades del formato y control WARP](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_05_CAPACIDADES_FORMATO_Y_CONTROL_WARP.md)
 - [Adenda 06 histórica — Diagnóstico de residuos post-SRV](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md)
-- [Adenda 07 activa — Rasterización y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md)
+- [Adenda 07 — Rasterización y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md)
 
 ## Protección permanente
 
