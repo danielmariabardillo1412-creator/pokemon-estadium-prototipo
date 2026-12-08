@@ -1,0 +1,100 @@
+{
+  "candidate_files": 0,
+  "cli_version": "2.4.2",
+  "deadline_utc": "2026-12-08T16:10:56.878666+00:00",
+  "guardian_server_and_unrelated_cli_identical_after_pause": true,
+  "identities": {
+    "guardian": {
+      "command_sha256": "78c7fafcf5ddaf3ee9ab6ffe384d9c6e9352f35a3ba40fb87168eb3825c76170",
+      "image_name": "pythonw.exe",
+      "image_sha256": "d72294fb338bc2fc8896d25a7395a4db466425427e1559e77185d5135a830681",
+      "parent": 2576,
+      "pid": 26464,
+      "utc": "2026-12-07T13:24:51.9103910Z"
+    },
+    "new": {
+      "command_sha256": "c1d02db560a57ad35f482db64d324d868238130456688bd57bd9de32fe347d9e",
+      "image_name": "python.exe",
+      "image_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "parent": 26464,
+      "pid": 33828,
+      "utc": "2026-12-08T06:09:57.9267510Z"
+    },
+    "old": {
+      "command_sha256": "c1d02db560a57ad35f482db64d324d868238130456688bd57bd9de32fe347d9e",
+      "image_name": "python.exe",
+      "image_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+      "parent": 26464,
+      "pid": 34648,
+      "utc": "2026-12-07T13:25:52.3613380Z"
+    },
+    "other_cli_before": [
+      {
+        "command_sha256": "8da9dbaa71c435758328157fac9af267a446705589b6d98ba86f451512e944d6",
+        "image_name": "opencode-cli.exe",
+        "image_sha256": "f75c8a3e10804376c8bfabd604477c7e94dbaf916b0fa9ab7a80bc2ed2a1689e",
+        "parent": 42764,
+        "pid": 18796,
+        "utc": "2026-12-08T01:58:09.2635870Z"
+      }
+    ],
+    "server": {
+      "command_sha256": "0e741289d90cbebae04a357b6eac8790a832abcbbaec6b2fa8b76440975c3c8c",
+      "image_name": "opencode-cli.exe",
+      "image_sha256": "f75c8a3e10804376c8bfabd604477c7e94dbaf916b0fa9ab7a80bc2ed2a1689e",
+      "parent": 42084,
+      "pid": 26376,
+      "utc": "2026-12-07T04:29:11.1165110Z"
+    }
+  },
+  "launch_clock_utc": "2026-12-08T06:10:56.878666+00:00",
+  "legacy_deliveries_sha256": {
+    "OC-005-004": "bd78ccc6e1711688d61f01b214674243c391dce03c6bccf276abe15be3297d4e",
+    "OC-005-005": "728583a3fd025778794831086576fe181fb46822226179caa89c1a2a702885e2",
+    "OC-005-006": "41699e225696b2bc68d13b64d71c517bd1db88701fd9169fdee970b17895ec61"
+  },
+  "legacy_ledger_sha256": "821fe5fed0b6c4b390316a1c7404914d7a2cded0fd11148fb08417a8e852bf6e",
+  "legacy_state_and_ledger_verified_after_pause": true,
+  "legacy_state_sha256": "99983ebdd385d4f99dea3d75310f4a44854e6a3dc4b365511f44afdc73882479",
+  "local_metadata_sha256": {
+    "adoption.json": "38110bd653c632a3d934e46676d0dd53796fbea98ff2c63acb6c69d29bcaaefd",
+    "deadline.json": "12b1593be9e6db8aeaeb88c62494d4da0e25ac41675dfacf5edd439d7a732dcd",
+    "gate_receipt.json": "1fcf23d30b4b8dbeb8296d135462e8841eb0fc080f5d51dedcba4712938bde53",
+    "run.json": "e94e55a4a61d5b8d82747268510c4d7a47d00c3f09fed255594e8aa82bde8d86",
+    "workspace/events.jsonl": "a0fce67742ad6d9661e56106f2bf0be8491c8b98065bc0de712c1e46e1c07733"
+  },
+  "model": "opencode/mimo-v2.6-flash-free",
+  "offline_followup": {
+    "binary_stdin_exact_bytes": true,
+    "end_to_end_real_inference_proven": false,
+    "fresh_session_handshake_suppressed_prompt_forwarded": 0,
+    "fresh_session_sanitized_connected_and_binary_stdin_prompt_forwarded": 1,
+    "initial_synthetic_idle_prompt_forwarded": 1,
+    "windows_text_fixture_crlf_mismatch_not_reproduced_with_binary_stdin": true
+  },
+  "pause": true,
+  "real_fallbacks_observed": 0,
+  "real_quota_errors_observed": 0,
+  "registered_prompt": false,
+  "run_id": "caterpie010-5338e9a234c842379122ddeafad1b70f",
+  "session_busy": 0,
+  "session_id_sha256": "227171e7d4ccab798a82f6461827f4913866c3f74cb977ddfb77c53cdec18431",
+  "session_idle": 0,
+  "state": "BLOCKED_NO_ADMISSION",
+  "test_counts": {
+    "adoption": 4,
+    "core_affected": 5,
+    "deadline": 5,
+    "gate": 5,
+    "installed_cli_wire": 1,
+    "process": 9,
+    "transport": 11
+  },
+  "worker": {
+    "alive_after_scoped_pause": false,
+    "birth_filetime_100ns": 134411838569395132,
+    "command_sha256": "2b2fe6848777444899fda594b2b4bbdf5a2045f6411707478524593dca9a1359",
+    "parent_pid": 33828,
+    "pid": 41252
+  }
+}

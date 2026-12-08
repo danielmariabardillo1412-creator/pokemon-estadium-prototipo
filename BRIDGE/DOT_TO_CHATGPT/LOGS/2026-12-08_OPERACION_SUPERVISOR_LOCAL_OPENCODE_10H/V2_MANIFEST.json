@@ -1,0 +1,16 @@
+{
+  "algorithm": "SHA-256",
+  "previous_report_sha256": "1e88e87788f95a58edee6a7ad5e5b65b58ee40f3ed02b7018cc5bead2cbe2d6d",
+  "files": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md",
+      "bytes": 12131,
+      "sha256": "190cae6c7290b187017e817000b2687bffbf31f0ba199bccc36a89df22855071"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V2_CONTROL_001.json",
+      "bytes": 4129,
+      "sha256": "73d3380148de8c18dd48c0c9bc2a91427625c91321c7d0559640598beca3100b"
+    }
+  ]
+}

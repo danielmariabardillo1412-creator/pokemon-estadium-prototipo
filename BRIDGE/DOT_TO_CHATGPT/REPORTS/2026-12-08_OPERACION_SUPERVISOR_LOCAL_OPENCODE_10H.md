@@ -42,3 +42,25 @@ El estado instalado se consulta con `python -B queue_supervisor.py status` desde
 **Recomendación única:** preparar y comprobar el traspaso exclusivo con el adaptador de ejecución antes de activar la misión. No iniciar una segunda sesión ni lanzar el objetivo manualmente como sustituto. La supervisión periódica de la misión real empieza solo cuando exista una ejecución válida.
 
 No se ejecutaron el renderer, GPU, compilaciones, replay, piloto MRT, Blender ni pruebas gráficas. Sin acceso a Krabby ni Adendas 07/08. No se enviaron prompts de inferencia nuevos, ni se modificaron credenciales, perfiles, producción u originales. **El piloto MRT sigue NO AUTORIZADO; 0005D abierta; sin aprobación de modelos.**
+
+
+---
+
+## 2026-12-08 — Operación V2: supervisor adoptado; encargo no admitido
+
+**Resultado: BLOCKED_NO_ADMISSION.** Se inició un proceso CLI, no un trabajo de inferencia. La sesión dedicada conservó busy=0 e idle=0 y el filtro no registró un identificador de prompt. No se observó inferencia, respuesta de cuota, cambio real de modelo, entrega de Caterpie ni gasto por inferencia. El verificador independiente no tenía una entrega que evaluar. El reloj se armó antes del primer trabajador; eso no prueba diez horas de ejecución.
+
+### Compuertas y traspaso real
+
+- V2 y preflight de V1 consultados en main. No se repitieron indiscriminadamente las 20 pruebas ya publicadas. Batería nueva: 5 regresiones del núcleo, 9 pruebas con procesos falsos reales en Windows, 5 de filtro HTTP, 11 de transporte, 5 del vigía del plazo, 4 de traspaso y una comprobación de la CLI real contra un servidor falso. Se ejercitaron exclusión, reloj no extensible tras reinicio/suspensión/fallback, propiedad de procesos y ausencia de aprobación si el verificador falla. Ninguna simulación utilizó modelos.
+- El supervisor inactivo 34648 cedió la cola. El mismo guardián 26464 inició el único supervisor 33828 por el punto de entrada instalado; no se inició otro guardián ni servidor. Servidor 26376 y CLI ajena 18796 conservaron identidad. Cola, registro y tres entregas históricas mantuvieron SHA-256; se preservó copia de recuperación local.
+- Se comprobó el catálogo de los cuatro modelos autorizados, no su cuota. El único comando real fue opencode-cli.exe --server <pasarela-local-del-supervisor> run --session <sesión-dedicada> --model opencode/mimo-v2.6-flash-free --format json, con archivo binario de entrada y sin Goal ni interfaz. Trabajador 41252, padre 33828; una sola sesión nueva dedicada, sin duplicados. Run ID y hash de sesión en el control JSON. Inicio del reloj 06:10:56,878666 UTC; plazo durable 16:10:56,878666 UTC. El límite interno del supervisor era ligeramente más conservador.
+
+### Bloqueo verificado y parada selectiva
+
+- La primera simulación pasó porque generaba un evento de sesión inactiva. En una sesión fresca simulada, el filtro convirtió el evento inicial server.connected en un comentario SSE y la CLI no emitió el encargo: 0 admisiones. En el intento real se observó el mismo síntoma de espera sin admisión, sin interceptar ni publicar el flujo global del servidor. Es una causa reproducida en el banco, no una captura del intercambio real.
+- Una prueba separada con tubería de texto en Windows convirtió LF a CRLF. Con archivo binario, el método del intento real, la prueba confirmó que el prompt multilínea llegó byte a byte; no hay evidencia de ese segundo fenómeno en el intento real. Una variante solo simulada preservó un mensaje server.connected canónico sin datos globales y dio exactamente un envío, con identidad persistida antes del reenvío. El servidor falso no prueba el ciclo real ni el verificador de entregas.
+- Tras comprobar la identidad de la sesión y que no hubo admisión, se aplicó la pausa documentada del supervisor. Se registró la intención de parada, terminó solo el trabajador 41252 y el supervisor quedó en BLOCKED con pausa activa y el intento registrado para reconciliación; sin reintento, nueva sesión ni interrupción remota a otra sesión. Guardián, servidor y proceso ajeno se volvieron a verificar con las mismas identidades. El vigía del plazo quedó armado para la comprobación de seguridad; no hay trabajador ni prompt que cancelar.
+- **Siguiente paso único:** validar como cambio aislado el saludo SSE canónico y el ciclo completo de una sesión recién creada con el transporte binario exacto, conservando el filtro, la exclusión y el plazo original. No usar el intento bloqueado ni cambiar de modelo como atajo. Queda detenido en espera de instrucciones.
+
+Solo se publican metadatos saneados y hashes. Piloto MRT **NO AUTORIZADO**; sin GPU, builds, Blender, renders, acceso a Krabby o Adendas 07/08, ni cambios en ejecutable, DLL de producción o originales. 0005D sigue abierta.
