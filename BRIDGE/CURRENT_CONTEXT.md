@@ -1,3 +1,9 @@
+## Caterpie 010 · 002 ADMITIDO por Goal/API
+
+[Recibo saneado](DOT_TO_CHATGPT/REPORTS/2026-12-08_CATERPIE_010_ATTEMPT_002_ADMITTED.md), verificado en `d7f44c16a65cc28a543c59aea6d8f8d8443dfdb9`. Un solo Goal en la sesión existente; HTTP 204, Goal activo, mensaje correspondiente e inicio de ejecución confirmados. MiMo Free, sin cambio de modelo ni reenvío. Dot supervisa. Plazo original intacto, corte puntual local preparado. No es una entrega aprobada. Piloto MRT **NO AUTORIZADO**; 0005D abierta.
+
+Lo siguiente se conserva como histórico.
+
 ## Caterpie 010 · 002 autorizado, todavía no enviado
 
 [Control de elegibilidad](DOT_TO_CHATGPT/REPORTS/2026-12-08_CATERPIE_010_ATTEMPT_002_WAITING.md), verificado en `6183c0642bd349aeb775532554194d8f6efe24a8`. GO nativo solo en la sesión existente y con modelo gratuito verificado. Catálogo a las 07:41 UTC: HTTP 200, 0/4 IDs autorizados. No hubo POST ni se cambió de modelo; no es una prueba de cuota. Dot revisará periódicamente hasta el plazo original. La parada selectiva para Goal/API debe estar verificada antes de cualquier envío. Piloto MRT **NO AUTORIZADO**; 0005D abierta.
