@@ -1,5 +1,14 @@
 # Contexto verificado — Stadium 1 HD
 
+## Operación OpenCode 10 h — revisión V2 publicada, misión aún no iniciada
+
+**Instrucción vigente:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V2.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V2.md). Esta V2 complementa y prevalece sobre la instrucción V1. Añade las compuertas pendientes de adopción por un único supervisor, ejecución directa headless con `opencode run` (sin Goal), propiedad inequívoca del trabajador, deadline persistente de diez horas y parada selectiva que no afecte al guardián, servidor ni procesos ajenos.
+
+**Baseline verificado del preflight:** 20/20 pruebas del núcleo aislado con transporte falso; no equivalen a integración. Tres entregas de la cola antigua (004/005/006) conservadas y no atribuibles a Caterpie. Supervisor v2/guardián/servidor observados vivos y sesión inactiva en el último control; volver a validar PIDs. Los cuatro IDs gratuitos reaparecieron en el catálogo, pero la cuota de inferencia no se probó. Misión Caterpie no iniciada: cero nuevas sesiones, cero objetivos y reloj de diez horas sin comenzar.
+
+**Acción autorizada:** completar las pruebas de adopción exclusiva y parada selectiva. Si todas las compuertas V2 pasan, arrancar automáticamente la misión Caterpie 010 con CLI no interactiva y fallback gratuito. Si alguna falla, no iniciar ni crear un supervisor paralelo. El piloto MRT sigue **NO AUTORIZADO**; no acceder a Krabby ni Adendas 07/08.
+
+
 **Actualizado:** 2026-12-08.  
 **Función de este repositorio:** puente público de documentación y revisión Dot ↔ ChatGPT. No es el proyecto del juego.  
 **Rama obligatoria del puente:** main. No crear ramas nuevas en este repositorio.
