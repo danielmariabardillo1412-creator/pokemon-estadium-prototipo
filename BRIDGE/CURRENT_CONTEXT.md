@@ -6,6 +6,15 @@
 
 ## Estado actual y prioridad
 
+## Adenda 09 en cola — matriz de cierre 0005D
+
+**Nueva instrucción publicada en main:** [0005D Adenda 09 — Matriz de cierre, brechas y siguiente paso mínimo](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md), commit `ee9f3e98eefac3f88f68602f6c91180811fdb863`.
+
+Alcance estrictamente documental: reconciliar la instrucción original 0005D y las Adendas 02–08 con los criterios de aceptación; verificar manifiestos y referencias públicas; clasificar PASS/PARTIAL/BLOCKED/SUPERSEDED/EXCLUDED/OPTIONAL_NOT_REPRODUCIBLE; recomendar un único siguiente paso mínimo. No ejecutar GPU, Blender, builds, renders, reconstrucciones ni nuevas pruebas. No tocar producción ni originales. No acceder ni resumir pruebas privadas de Krabby; la exclusión posterior sigue vigente.
+
+La Adenda 08 está cerrada experimentalmente. La auditoría 0005D permanece abierta: Adenda 09 debe determinar documentalmente qué criterios quedan pendientes y si la exclusión de Krabby requiere una decisión de alcance del usuario. No declarar aprobación visual ni integración.
+
+
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
 **Última instrucción ejecutada:** [Adenda 08 — Certificación de profundidad de Metapod](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md). Resultado **DEPTH_TIE_CONFIRMED**. En la muestra 0 de Metapod 135° ambos triángulos cubren (547.375,437.125) y producen D32 `0x3f7eb60d` antes del test. Gana #2531 con LESS_EQUAL; coinciden las cuatro muestras con la Adenda 07 en las tres réplicas. [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/). Los 12 archivos fueron verificados byte a byte en el commit de evidencias `a7802ec735fe20397c070852f9d81b57d8e9c93d`. Sin cambio de producción ni aprobación visual; 0005D sigue abierta.
