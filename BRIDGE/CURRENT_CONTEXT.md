@@ -20,6 +20,8 @@
 - El desempate global de profundidad se descarta como corrección. No hay un modelo aprobado, integración ni ampliación de catálogo. Se trabaja solo sobre 010, 011 y 098. Venomoth queda aparcado.
 - El usuario ha aprobado la investigación aislada 0005D y la publicación en el puente de informes, código propio de auditoría, telemetría numérica saneada, hashes y comparativas derivadas no protegidas. No autoriza cambios en producción, originales, Koffing, Ruta B, recursos protegidos ni interrupción de procesos activos. Las pruebas privadas nuevas de Krabby permanecen fuera del puente por instrucción expresa y no forman parte de la Adenda 02.
 
+**Resultado de la Adenda 02 (entrega parcial verificada):** [informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_02/), [reproducción y manifiesto](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_02/). Evidencia: 349ec64c4151cb94ce78d098058da3068e084abc. El clon de IA sin máscara reprodujo el original en las dos especies, con un único DrawIndexed. Caterpie: 98, 111 y 112 forman un conjunto 1-minimal para la muestra focal, sin equivalencia visual general. Metapod: 19 primitivas reproducen la muestra en tres procesos, pero falta demostrar minimalidad. 0005C sigue siendo la última auditoría completada; ningún modelo aprobado.
+
 ## Proyecto local activo
 
 Último baseline local documentado: F:/StadionLab/StadiumHD_Renderer_004, rama stadium-hd-audit-004, SHA 1134f29ed80cef583707f9cbe367f70c0ddc32d5.
