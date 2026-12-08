@@ -8,7 +8,7 @@
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Instrucción de la prueba ejecutada:** [Adenda 07 — Causa de selección de triángulos y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), continuación de 0005D tras el resultado PARTIAL de Adenda 06. Prioridad: atribuir la selección de triángulos distintos en Caterpie (395,124) m2 y Metapod (547,437) m0; validar en copias aisladas el orden sRGB de las siete muestras Eye de Metapod; localizar el origen del desplazamiento UV de (322,290) m1. Adendas 03–06 quedan como procedimientos/evidencias ya ejecutados; el flag SRV sigue sin aprobación para producción. No repetir WARP, barridos ni pruebas anteriores; no minimizar triángulos ni modificar producción u originales.
+**Última instrucción ejecutada:** [Adenda 07 — Rasterización y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), resultado publicado y verificado en el commit de evidencias `9f14945b59c073edde225a62969c387485fccd62`. La causa de cobertura subpíxel quedó identificada en Caterpie y Metapod; la ruta UNORM→filtrado→decode sRGB reprodujo exactamente las siete muestras Eye; la causa principal del desplazamiento UV quedó atribuida. La única incertidumbre focal pendiente de esta línea es certificar la profundidad pre-test de Metapod #1902 frente a #2531. El SRV experimental y cualquier cambio siguen sin aprobación para producción.
 
 **Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
@@ -43,7 +43,7 @@
 - Metapod Eye: siete muestras COLORSPACE con UV fijas en ambas rutas; el sRGB se decodifica en distinto orden respecto al filtrado. En (322,290) m1 también hay diferencia UV anterior. Trece residuos de la comparativa antigua no se reproducen por encima de 2/255 con el rayo puntual: UNRESOLVED respecto a su origen en el promedio histórico.
 - No se integró ningún cambio ni se ampliaron pruebas. 0005D sigue abierta, 0005C sigue siendo la última auditoría completada. No se aprueba el SRV para producción.
 
-**Nueva instrucción de cola — Adenda 07:** [instrucción completa](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), publicada en main en el commit e7a6b7e0f03f821276df88a3360617549ffb1078. Trabajo acotado a Caterpie 010/180° y Metapod 011/135°: investigar cobertura, transformación, solapamiento, profundidad y orden de draw en los dos puntos IDENTITY; comprobar dos rutas SRV sRGB/UNORM con decode posterior en siete puntos Eye; atribuir el desplazamiento UV de Metapod (322,290) m1. La reproducción del promedio histórico de seis rayos es secundaria y solo se permite si se recuperan posiciones/pesos exactos. No repetir WARP, capacidades, 23 muestras ni vistas completas; no cambiar producción, originales, GLB, UV o texturas; no minimizar triángulos; Krabby excluido.
+**Adenda 07 ejecutada y publicada con resultado documentado:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md). El trabajo B y C queda cerrado experimentalmente; el único punto de seguimiento es la posible igualdad de profundidad de Metapod #1902/#2531.
 
 ## Adenda 07 publicada y verificada
 
@@ -54,6 +54,14 @@
 - **C — causa principal atribuida:** atributos UV de esquina y Mapping coinciden. El ajuste subpíxel explica el 92,784 % del desplazamiento U en (322,290) m1; la reconstrucción reproduce la UV GPU a <8e-8.
 - **D — NO REPRODUCIBLE:** el recibo histórico no registra las seis posiciones y pesos de Cycles.
 - No se integró ningún cambio ni se ampliaron modelos. El flag SRV de color y los modelos no están aprobados para producción. 0005D sigue abierta; 0005C sigue siendo la última auditoría completada.
+
+## Adenda 08 activa — certificar profundidad de Metapod
+
+**Instrucción de cola:** [0005D Adenda 08 — Certificación de profundidad por candidato en Metapod](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md), publicada en main en el commit `a9ee6e57e576606574b862bad206ffcbc3950650`.
+
+Alcance único: Metapod 011, vista 135°, píxel (547,437), muestra 0, posición física corregida (547.375, 437.125). Certificar si los candidatos #1902 y #2531 cubren la misma muestra y producen profundidad pre-test idéntica en DX11; reproducir el depth test LESS_EQUAL en recursos clonados y capturar la identidad ganadora junto con el D32 final. No inferir el empate desde el replay CPU.
+
+No repetir las pruebas ya cerradas de color Eye, UV, Caterpie ni WARP. No tocar producción ni originales, no cambiar depth state/draw order/MSAA/SRV, no minimizar triángulos y no interrumpir procesos. Krabby, Venomoth, Koffing y StadiumBattleFX quedan fuera de esta adenda. Mantener 0005D abierta hasta publicar y verificar los recibos, scripts y hashes.
 
 ## Proyecto local activo
 
