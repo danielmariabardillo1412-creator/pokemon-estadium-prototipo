@@ -6,6 +6,12 @@
 
 ## Estado actual y prioridad
 
+## Revisión documental de la sonda de Caterpie — PARTIAL
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010/MANIFEST.json). Archivos verificados byte a byte en `916e1396bf1a8d6d29b33d0dbde6283ad8540fd2`. El PS histórico del banco ya evalúa por muestra y usa `SV_SampleIndex`. Una única etiqueta MRT en la misma invocación podría identificar la escritura aceptada; la neutralidad de RT0 sigue sin medir y `SV_Coverage` de entrada no demuestra que la muestra pase profundidad.
+
+El único siguiente paso propuesto, **no autorizado**, es un piloto focal de Caterpie (430,396) m3 con MRT mínimo, sin cambiar RT0 y con parada ante cualquier alteración. No se hicieron ensayos, no se reabrieron las Adendas 07/08, no se consultó Krabby y 0005D sigue abierta.
+
 ## A0 Fase 1 completada — registros Full cotejados
 
 [Informe documental](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A0_FASE_1_010_011.md) · [Recibo](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/Recibo.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/MANIFEST.json). Tres archivos verificados byte a byte en el commit `3ae7a8d2993f95703c8768d22b2d7761a20ae52b`. Los controles Full históricos de (430,396) m3 y (322,288) m2 pueden reutilizarse; atribución del fragmento de color **PARTIAL** porque no quedó capturada en la misma escritura del RGB histórico.
