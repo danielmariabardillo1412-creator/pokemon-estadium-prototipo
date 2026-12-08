@@ -6,18 +6,17 @@
 
 ## Estado actual y prioridad
 
-## Adenda 09 en cola — matriz de cierre 0005D
+## Adenda 09 publicada y verificada — matriz de cierre 0005D
 
-**Nueva instrucción publicada en main:** [0005D Adenda 09 — Matriz de cierre, brechas y siguiente paso mínimo](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_09_MATRIZ_CIERRE_Y_BRECHAS.md), commit `ee9f3e98eefac3f88f68602f6c91180811fdb863`.
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_09_MATRIZ_CIERRE.md) · [Matriz de 30 filas](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_09/MatrizCierre.json) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_09/MANIFEST.json). Los tres archivos coinciden byte a byte con la publicación de evidencias `e6e49c621a779470524ab1e8dc555364ba9663a1` en main. No se ejecutó ningún ensayo ni se accedió a material privado de Krabby; producción y originales intactos.
 
-Alcance estrictamente documental: reconciliar la instrucción original 0005D y las Adendas 02–08 con los criterios de aceptación; verificar manifiestos y referencias públicas; clasificar PASS/PARTIAL/BLOCKED/SUPERSEDED/EXCLUDED/OPTIONAL_NOT_REPRODUCIBLE; recomendar un único siguiente paso mínimo. No ejecutar GPU, Blender, builds, renders, reconstrucciones ni nuevas pruebas. No tocar producción ni originales. No acceder ni resumir pruebas privadas de Krabby; la exclusión posterior sigue vigente.
-
-La Adenda 08 está cerrada experimentalmente. La auditoría 0005D permanece abierta: Adenda 09 debe determinar documentalmente qué criterios quedan pendientes y si la exclusión de Krabby requiere una decisión de alcance del usuario. No declarar aprobación visual ni integración.
-
+- **Criterios originales §12:** PASS 12.2, 12.3, 12.4 y 12.6–12.10, con los límites de la matriz; PARTIAL 12.1 por pines/estado histórico incompletos; EXCLUDED_BY_LATER_SCOPE 12.5 (Krabby). Los PASS de métodos y entrega parcial no aprueban Pokémon.
+- **Fase A:** siguen parciales la identidad del escritor RGB y el muestreo del Full histórico en los puntos originales (430,396) m3 y (322,288) m2. El empate de Metapod en (547,437) m0 quedó cerrado por Adenda 08; es otro punto. PASS focal de cobertura y política Eye en los casos documentados, UV con causa principal acotada y promedio histórico opcional no reproducible. SUPERSEDED: continuar minimizando e igualar color antes de cobertura en Krabby.
+- **Cierre formal BLOCKED:** 0005D sigue abierta; falta validación independiente de vistas, materiales y regresiones (Adenda 07 §10), y una decisión expresa que separe del cierre la Fase B de Krabby. La exclusión vigente prohíbe consultar o publicar material privado y no equivale a superar 12.5. No hay un siguiente experimento autorizado por esta cola. Siguiente paso recomendado: definir el alcance documental del futuro cierre con el usuario, sin tocar producción ni abrir nuevos ensayos.
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Última instrucción ejecutada:** [Adenda 08 — Certificación de profundidad de Metapod](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md). Resultado **DEPTH_TIE_CONFIRMED**. En la muestra 0 de Metapod 135° ambos triángulos cubren (547.375,437.125) y producen D32 `0x3f7eb60d` antes del test. Gana #2531 con LESS_EQUAL; coinciden las cuatro muestras con la Adenda 07 en las tres réplicas. [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/). Los 12 archivos fueron verificados byte a byte en el commit de evidencias `a7802ec735fe20397c070852f9d81b57d8e9c93d`. Sin cambio de producción ni aprobación visual; 0005D sigue abierta.
+**Adenda experimental cerrada más reciente:** [Adenda 08 — Certificación de profundidad de Metapod](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_08_CERTIFICACION_PROFUNDIDAD_METAPOD.md). Resultado **DEPTH_TIE_CONFIRMED**. En la muestra 0 de Metapod 135° ambos triángulos cubren (547.375,437.125) y producen D32 `0x3f7eb60d` antes del test. Gana #2531 con LESS_EQUAL; coinciden las cuatro muestras con la Adenda 07 en las tres réplicas. [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_08_PROFUNDIDAD_METAPOD.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_08/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_08/). Los 12 archivos fueron verificados byte a byte en el commit de evidencias `a7802ec735fe20397c070852f9d81b57d8e9c93d`. Sin cambio de producción ni aprobación visual; 0005D sigue abierta.
 
 **Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
@@ -41,7 +40,7 @@ La Adenda 08 está cerrada experimentalmente. La auditoría 0005D permanece abie
 
 **Adenda 05 y continuación de Adenda 04 verificadas:** [informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/), [manifiesto y reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/). Commit de 19 archivos verificados: 97437be2280d3277c7cae542bdb1c77c92d3a9f4. NVIDIA y WARP admiten el contrato exacto 4×, calidad 0 y mismas posiciones de muestra. WARP no cambia al habilitar SRV en color en los 12 ensayos; no implica defecto del driver. En las vistas de Caterpie 180° y Metapod 135° con el flag de color, se recuperaron 427 y 1609 muestras dentro de 2/255, respectivamente, con profundidad y cobertura idénticas. Metapod tiene 5 nuevos residuos sobre 2/255 y su métrica resuelta baja ligeramente. Quedan máximos de 57/255 y 24/255. Sin aprobación visual general ni cambios en producción. La auditoría 0005D permanece abierta y 0005C sigue siendo la última completada.
 
-**Adenda 06 ejecutada y publicada con resultado PARTIAL:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md). El detalle verificado se conserva en la sección de resultados que sigue. La nueva cola activa es Adenda 07.
+**Adenda 06 ejecutada y publicada con resultado PARTIAL:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md). El detalle verificado se conserva en la sección de resultados que sigue. Adenda 07 fue su continuación.
 
 ## Adenda 06 publicada y verificada: resultado PARTIAL
 
@@ -52,7 +51,7 @@ La Adenda 08 está cerrada experimentalmente. La auditoría 0005D permanece abie
 - Metapod Eye: siete muestras COLORSPACE con UV fijas en ambas rutas; el sRGB se decodifica en distinto orden respecto al filtrado. En (322,290) m1 también hay diferencia UV anterior. Trece residuos de la comparativa antigua no se reproducen por encima de 2/255 con el rayo puntual: UNRESOLVED respecto a su origen en el promedio histórico.
 - No se integró ningún cambio ni se ampliaron pruebas. 0005D sigue abierta, 0005C sigue siendo la última auditoría completada. No se aprueba el SRV para producción.
 
-**Adenda 07 ejecutada y publicada con resultado documentado:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md). El trabajo B y C queda cerrado experimentalmente; el único punto de seguimiento es la posible igualdad de profundidad de Metapod #1902/#2531.
+**Adenda 07 ejecutada y publicada con resultado documentado:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_07_RASTERIZACION_COLORSPACE.md). B tiene PASS focal, C atribuye la causa principal; la duda de profundidad pendiente en ese informe se resolvió luego en Adenda 08.
 
 ## Adenda 07 publicada y verificada
 
