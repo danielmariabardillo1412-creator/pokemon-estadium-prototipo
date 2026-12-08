@@ -1,3 +1,15 @@
+## Operación OpenCode 10 h V4 — recuperar arquitectura original Goal/API (preparación, no activada)
+
+**Instrucción vigente para el siguiente trabajo:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V4_GOAL_ORIGINAL.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V4_GOAL_ORIGINAL.md). Commit de instrucción: `b8c7cc216aa67059ab9b0a6cbf17d76e15b5f720`. Archivo descargado de `main` y verificado byte a byte.
+
+**Decisión:** recuperar como referencia la arquitectura original Stadium del 7 de diciembre: servidor OpenCode Desktop local, sesión persistente, envío de Goal mediante API y rotación de modelos gratuitos en la misma sesión. No continuar desarrollando el adaptador CLI/SSE para esta misión salvo que la inspección demuestre que Goal/API no es compatible. El informe técnico del propietario distingue este flujo real de la campaña CLI de Pokémon Calvo y del relevo CLI/SSE del 8 de diciembre.
+
+**Fase V4 autorizada:** inventario no intrusivo, lectura del código original (`queue_guardian.py`, `worker.py`, `queue_supervisor.py` y copia legacy), reconstrucción del flujo, preparación de candidato aislado y pruebas con mock. No crear sesión real, no enviar Goal, no iniciar inferencias ni consultar cuotas reales. No iniciar Caterpie 010 ni alterar el deadline persistido. No detener/reiniciar/reconfigurar el guardián, supervisor, servidor, tarea programada, perfil, sesión ni cola 004–006. No crear procesos residentes paralelos.
+
+**Objetivo de la preparación:** integrar más adelante la misión `0005D-CATERPIE-010-ATTRIBUTION-CANDIDATE` en la cola única existente, reutilizando la arquitectura Goal/API, conservando el contexto de la misma sesión durante la rotación y manteniendo exclusión de duplicados. V4 debe entregar inventario, informe, pruebas mock, candidato/diff y plan de activación/rollback; después debe esperar autorización expresa.
+
+**Estado previo que no cambia:** V3 permanece PASS_SIMULATED (10 controles y 9 regresiones); la CLI instalada contra mock no se probó. Caterpie sigue pausada en `BLOCKED_NO_ADMISSION`. Piloto MRT **NO AUTORIZADO**; auditoría 0005D abierta. No acceso a Krabby ni Adendas 07/08.
+
 # Contexto verificado — Stadium 1 HD
 
 ## Operación OpenCode 10 h V3 — PASS_SIMULATED; CLI nativa pendiente
