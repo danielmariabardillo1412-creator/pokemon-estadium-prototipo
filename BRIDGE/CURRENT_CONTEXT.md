@@ -8,7 +8,7 @@
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Instrucción de la prueba ejecutada:** [Adenda 06 — Diagnóstico de residuos post-SRV](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md), basada en el resultado experimental de Adenda 05. Debe localizar la primera etapa divergente en los residuos de Caterpie 010 (180°) y Metapod 011 (135°), usando lecturas por muestra y la identidad del fragmento del mismo draw/invocación. Adendas 03–05 quedan como procedimientos/evidencias ya ejecutados; el flag SRV sigue sin aprobación para producción. Los conjuntos de triángulos publicados son máscaras de auditoría focales, no optimizaciones ni cambios de modelo.
+**Instrucción activa pendiente:** [Adenda 07 — Causa de selección de triángulos y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), continuación de 0005D tras el resultado PARTIAL de Adenda 06. Prioridad: atribuir la selección de triángulos distintos en Caterpie (395,124) m2 y Metapod (547,437) m0; validar en copias aisladas el orden sRGB de las siete muestras Eye de Metapod; localizar el origen del desplazamiento UV de (322,290) m1. Adendas 03–06 quedan como procedimientos/evidencias ya ejecutados; el flag SRV sigue sin aprobación para producción. No repetir WARP, barridos ni pruebas anteriores; no minimizar triángulos ni modificar producción u originales.
 
 **Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
@@ -32,7 +32,7 @@
 
 **Adenda 05 y continuación de Adenda 04 verificadas:** [informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/), [manifiesto y reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/). Commit de 19 archivos verificados: 97437be2280d3277c7cae542bdb1c77c92d3a9f4. NVIDIA y WARP admiten el contrato exacto 4×, calidad 0 y mismas posiciones de muestra. WARP no cambia al habilitar SRV en color en los 12 ensayos; no implica defecto del driver. En las vistas de Caterpie 180° y Metapod 135° con el flag de color, se recuperaron 427 y 1609 muestras dentro de 2/255, respectivamente, con profundidad y cobertura idénticas. Metapod tiene 5 nuevos residuos sobre 2/255 y su métrica resuelta baja ligeramente. Quedan máximos de 57/255 y 24/255. Sin aprobación visual general ni cambios en producción. La auditoría 0005D permanece abierta y 0005C sigue siendo la última completada.
 
-**Nueva instrucción de cola — Adenda 06:** [instrucción completa](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md), publicada en main en el commit bf11a4c1b5675dc4aa4d36f48f24f650a8fa9887. Trabajo acotado a los residuos post-SRV de Caterpie 010 (180°) y Metapod 011 (135°). Prioridades: Caterpie muestra 2 en (395,124), Δ57/255; Metapod muestra 0 en (547,437), Δ24/255; además, el grupo Metapod (321–334,269–303). Debe capturarse la identidad del fragmento en el mismo draw/invocación que produce el color y compararse con un rayo Blender equivalente, separando UV, muestreo, material, shader y salida RT. Sin repetir WARP/capacidades ni vistas completas, sin cambios de parámetros, producción u originales; Krabby excluido; sin minimización de triángulos.
+**Adenda 06 ejecutada y publicada con resultado PARTIAL:** [instrucción](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md); [informe y evidencias](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_06_RESIDUOS_POST_SRV.md). El detalle verificado se conserva en la sección de resultados que sigue. La nueva cola activa es Adenda 07.
 
 ## Adenda 06 publicada y verificada: resultado PARTIAL
 
@@ -42,6 +42,8 @@
 - Caterpie 180°, (395,124) m2: DX11 BodySpc #32, Blender Body00 #324 (GLB). Metapod 135°, (547,437) m0: DX11 BodySpc #2531, Blender BodySpc #1900 (GLB). En ambos el primer desacuerdo es IDENTITY, no se ha determinado aún la causa exacta de selección.
 - Metapod Eye: siete muestras COLORSPACE con UV fijas en ambas rutas; el sRGB se decodifica en distinto orden respecto al filtrado. En (322,290) m1 también hay diferencia UV anterior. Trece residuos de la comparativa antigua no se reproducen por encima de 2/255 con el rayo puntual: UNRESOLVED respecto a su origen en el promedio histórico.
 - No se integró ningún cambio ni se ampliaron pruebas. 0005D sigue abierta, 0005C sigue siendo la última auditoría completada. No se aprueba el SRV para producción.
+
+**Nueva instrucción de cola — Adenda 07:** [instrucción completa](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md), publicada en main en el commit e7a6b7e0f03f821276df88a3360617549ffb1078. Trabajo acotado a Caterpie 010/180° y Metapod 011/135°: investigar cobertura, transformación, solapamiento, profundidad y orden de draw en los dos puntos IDENTITY; comprobar dos rutas SRV sRGB/UNORM con decode posterior en siete puntos Eye; atribuir el desplazamiento UV de Metapod (322,290) m1. La reproducción del promedio histórico de seis rayos es secundaria y solo se permite si se recuperan posiciones/pesos exactos. No repetir WARP, capacidades, 23 muestras ni vistas completas; no cambiar producción, originales, GLB, UV o texturas; no minimizar triángulos; Krabby excluido.
 
 ## Proyecto local activo
 
@@ -137,7 +139,8 @@ Las auditorías y las instrucciones anteriores se conservan como histórico. Si 
 - [Adenda 03 — Validación de lectura MSAA](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_03_VALIDACION_READBACK_MSAA.md)
 - [Adenda 04 histórica — Prioridad MSAA y diagnóstico de texturas](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_04_PRIORIDAD_MSAA_Y_DIAGNOSTICO_TEXTURAS.md)
 - [Adenda 05 — Capacidades del formato y control WARP](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_05_CAPACIDADES_FORMATO_Y_CONTROL_WARP.md)
-- [Adenda 06 activa — Diagnóstico de residuos post-SRV](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md)
+- [Adenda 06 histórica — Diagnóstico de residuos post-SRV](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_06_DIAGNOSTICO_RESIDUOS_POST_SRV.md)
+- [Adenda 07 activa — Rasterización y política sRGB](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_07_RASTERIZACION_Y_COLORSPACE.md)
 
 ## Protección permanente
 
