@@ -1,0 +1,59 @@
+{
+  "base": "af135558d8a6f359c1473ee7eeeba6bfc61da8cc",
+  "files": [
+    {
+      "path": "same_binary_probe.py",
+      "sha256": "2039d4fd481d02255eff68893ea08ce756d545e8674bc28fd259fc908318a1f7",
+      "source_sha256": "2039d4fd481d02255eff68893ea08ce756d545e8674bc28fd259fc908318a1f7",
+      "origin": "F:/Stadium03C-0005B/same_binary_probe.py"
+    },
+    {
+      "path": "score_same_binary.py",
+      "sha256": "ce6934a60fa2c538df53699ae49bf1eaff208ae176a0c13ad249645dfd9cc5d6",
+      "source_sha256": "ce6934a60fa2c538df53699ae49bf1eaff208ae176a0c13ad249645dfd9cc5d6",
+      "origin": "F:/Stadium03C-0005B/score_same_binary.py"
+    },
+    {
+      "path": "score_replicates.py",
+      "sha256": "dea7810bf10f3926124d5724111190cca86732a495c9e7792a20a93568d693a1",
+      "source_sha256": "dea7810bf10f3926124d5724111190cca86732a495c9e7792a20a93568d693a1",
+      "origin": "F:/Stadium03C-0005B/score_replicates.py"
+    },
+    {
+      "path": "focal_probe.py",
+      "sha256": "5287649c2f6c3b630672fdca74357d108da38b4ae715fba3dbd5b657d83e421c",
+      "source_sha256": "5287649c2f6c3b630672fdca74357d108da38b4ae715fba3dbd5b657d83e421c",
+      "origin": "F:/Stadium03C-0005B/focal_probe.py"
+    },
+    {
+      "path": "score_focal.py",
+      "sha256": "d10ce0bbcacbf56b2671212f954b6904a418179bc5444c627339a9a1bd55f6db",
+      "source_sha256": "d10ce0bbcacbf56b2671212f954b6904a418179bc5444c627339a9a1bd55f6db",
+      "origin": "F:/Stadium03C-0005B/score_focal.py"
+    },
+    {
+      "path": "mrt_probe.py",
+      "sha256": "882da1958aa99406a9ed52e94f29f2df369d1243581a33443d2554ef37a0f65e",
+      "source_sha256": "882da1958aa99406a9ed52e94f29f2df369d1243581a33443d2554ef37a0f65e",
+      "origin": "F:/Stadium03C-0005B/mrt_probe.py"
+    },
+    {
+      "path": "score_mrt.py",
+      "sha256": "92ed9f3d37152d548be07aef284bccabf14cfa8d2caa3a3ca156cbc0f6272bbc",
+      "source_sha256": "92ed9f3d37152d548be07aef284bccabf14cfa8d2caa3a3ca156cbc0f6272bbc",
+      "origin": "F:/Stadium03C-0005B/score_mrt.py"
+    },
+    {
+      "path": "validate.py",
+      "sha256": "b471639ad1024294320ad5e918817f2f0906277dda351fd5f0c9ba7c439dfe37",
+      "source_sha256": "b471639ad1024294320ad5e918817f2f0906277dda351fd5f0c9ba7c439dfe37",
+      "origin": "F:/Stadium03C-0005B/validate.py"
+    },
+    {
+      "path": "REPRODUCIR.md",
+      "sha256": "0d0aa49380deca9b6b4ae4cf8ff6f5e30033c58b87fea3b816a11503c8cb375c",
+      "source_sha256": "0d0aa49380deca9b6b4ae4cf8ff6f5e30033c58b87fea3b816a11503c8cb375c",
+      "origin": "F:/Stadium03C-0005B/REPRODUCIR.md"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+[
+  {
+    "label": "0_0",
+    "yaw": 0,
+    "sample_hashes": {
+      "A1": "6eec21ea89ff79b78fd06b0c0518dd121c1b824857fb03f32f01bcabd7ea63ed",
+      "A2": "eb18d0a9f0c4c543ec25cabf910ad3512502ae61b994febd0e7b0d59f1fc2b8d",
+      "A3": "21e96de7b10fb0e527fa966b666db59a65108080667fa6a20c70f3219708b649",
+      "B": "b152e7c1ff8bc2aec769535994ff47d2c943098277146a3c88d1e34fbee8ecc0",
+      "B2": "98fe83c750ca098b85f7b155e012a1451879512d184ed5565513bf9e1dc64751"
+    },
+    "body00": {
+      "agreed_depth_opaque": 2672,
+      "exactly_repeatable": 2672,
+      "stable_AB_beyond2": 397,
+      "stable_AB_decoded_max": 24,
+      "before_matched": {
+        "count": 2672,
+        "within_2": 0.8491766467065869,
+        "mae": [
+          0.08682634730538923,
+          0.5273203592814372,
+          1.3207335329341316
+        ],
+        "max": [
+          5,
+          16,
+          29
+        ],
+        "percentiles": [
+          0.0,
+          6.0,
+          9.0,
+          16.0
+        ]
+      },
+      "after_matched": {
+        "count": 2672,
+        "within_2": 0.9966317365269461,
+        "mae": [
+          0.023952095808383235,
+          0.04303892215568862,
+          0.060254491017964075
+        ],
+        "max": [
+          5,
+          16,
+          29
+        ],
+        "percentiles": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "other": {
+      "agreed_depth_opaque": 144705,
+      "exactly_repeatable": 139783,
+      "stable_AB_beyond2": 0,
+      "stable_AB_decoded_max": 1,
+      "before_matched": {
+        "count": 139783,
+        "within_2": 0.9972958085031799,
+        "mae": [
+          0.12329825515262943,
+          0.1511342581000551,
+          0.15191403818776247
+        ],
+        "max": [
+          148,
+          115,
+          115
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "after_matched": {
+        "count": 139783,
+        "within_2": 0.9972958085031799,
+        "mae": [
+          0.1234842577423578,
+          0.151334568581301,
+          0.15192119213352123
+        ],
+        "max": [
+          148,
+          115,
+          115
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  {
+    "label": "1_0",
+    "yaw": 47,
+    "sample_hashes": {
+      "A1": "89dd9cf1d7959995918d75718fe55ea5ec32afbd6c999a0f84082be4c495c74a",
+      "A2": "1f34938f587438380dda86408802ad952ec9a30e20a1b44d01576f6bfee0421f",
+      "A3": "e4548a6f8a91daa29e1b75fe9bf12612e76f567cf45098617483c81ab0502fdc",
+      "B": "c0c8aeb344ea488a97312d3bdc15aaeeb580a8bae1d5f7eb1048f370e030b7bb",
+      "B2": "bb878e9bde54cf700df9f21e643b5732eb9c144cfdb6bcfd2285e3a407c095b6"
+    },
+    "body00": {
+      "agreed_depth_opaque": 2311,
+      "exactly_repeatable": 2307,
+      "stable_AB_beyond2": 320,
+      "stable_AB_decoded_max": 23,
+      "before_matched": {
+        "count": 2307,
+        "within_2": 0.8617251842219332,
+        "mae": [
+          0.11486779367143476,
+          0.5517988729952319,
+          1.305158214130906
+        ],
+        "max": [
+          14,
+          44,
+          67
+        ],
+        "percentiles": [
+          0.0,
+          5.0,
+          9.0,
+          15.940000000000055
+        ]
+      },
+      "after_matched": {
+        "count": 2307,
+        "within_2": 0.9917641959254443,
+        "mae": [
+          0.06068487212830516,
+          0.14434330299089726,
+          0.2141309059384482
+        ],
+        "max": [
+          14,
+          41,
+          61
+        ],
+        "percentiles": [
+          0.0,
+          0.0,
+          1.0,
+          1.9400000000000546
+        ]
+      }
+    },
+    "other": {
+      "agreed_depth_opaque": 132083,
+      "exactly_repeatable": 127495,
+      "stable_AB_beyond2": 7,
+      "stable_AB_decoded_max": 94,
+      "before_matched": {
+        "count": 127495,
+        "within_2": 0.9973489156437507,
+        "mae": [
+          0.10906310051374564,
+          0.1200909839601553,
+          0.1069218400721597
+        ],
+        "max": [
+          205,
+          136,
+          115
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "after_matched": {
+        "count": 127495,
+        "within_2": 0.9974038197576376,
+        "mae": [
+          0.10504725675516687,
+          0.1172673438174046,
+          0.10535315110396486
+        ],
+        "max": [
+          205,
+          136,
+          115
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  {
+    "label": "2_0",
+    "yaw": 135,
+    "sample_hashes": {
+      "A1": "5f775e73dbca6060e9876135b7e397aec26b772c3082f6223d7600aa3c805e63",
+      "A2": "39a486563d133db32bf437e701e8b293fa2aef4fa390e0dc6440efd34488cf7d",
+      "A3": "f6a226b80ff9e5c071be2a3a7cfa3de866e99fc85f897b53f88675dc22d1cbe9",
+      "B": "c492c2bc52554a8a04d56fd62a19dfb1f16187a38d6b2f1a7ce7ad1a983ab620",
+      "B2": "af4c7de76653800db9059fe1e23f399a7c395d526f022020acd50f201c191e4c"
+    },
+    "body00": {
+      "agreed_depth_opaque": 679,
+      "exactly_repeatable": 679,
+      "stable_AB_beyond2": 60,
+      "stable_AB_decoded_max": 23,
+      "before_matched": {
+        "count": 679,
+        "within_2": 0.9101620029455081,
+        "mae": [
+          0.06332842415316642,
+          0.3475699558173785,
+          0.8379970544918999
+        ],
+        "max": [
+          2,
+          10,
+          23
+        ],
+        "percentiles": [
+          0.0,
+          2.0,
+          7.0,
+          15.0
+        ]
+      },
+      "after_matched": {
+        "count": 679,
+        "within_2": 0.9970544918998527,
+        "mae": [
+          0.020618556701030927,
+          0.047128129602356406,
+          0.055964653902798235
+        ],
+        "max": [
+          2,
+          8,
+          14
+        ],
+        "percentiles": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "other": {
+      "agreed_depth_opaque": 137425,
+      "exactly_repeatable": 132539,
+      "stable_AB_beyond2": 17,
+      "stable_AB_decoded_max": 142,
+      "before_matched": {
+        "count": 132539,
+        "within_2": 0.9983552011106165,
+        "mae": [
+          0.05596843193324229,
+          0.09569258859656403,
+          0.09187484438542617
+        ],
+        "max": [
+          143,
+          96,
+          79
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "after_matched": {
+        "count": 132539,
+        "within_2": 0.9982269369770407,
+        "mae": [
+          0.06636537170191416,
+          0.10202280083598035,
+          0.0951342623680577
+        ],
+        "max": [
+          143,
+          96,
+          79
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  {
+    "label": "3_0",
+    "yaw": 180,
+    "sample_hashes": {
+      "A1": "4d383092048008d664e8fe4c7c92796943d2db480611671026226a0f5a6bcbc2",
+      "A2": "5aca3b40cee626539015e036e3bda6d23d663f007bf4af64c0d5694825a657a6",
+      "A3": "fb26e63830195c3e3cfc12ce91437183f9abf200f69abad0459c90fff6aa01c9",
+      "B": "4b5234ee4ffc694141165299b23cc2ca1b77fc6d66a9a80958380ce77d7de26e",
+      "B2": "20e9ca0cf818ced4d8f1c08459aabd68c73ac47d81fd8012a2cf6aa245151341"
+    },
+    "body00": {
+      "agreed_depth_opaque": 913,
+      "exactly_repeatable": 913,
+      "stable_AB_beyond2": 100,
+      "stable_AB_decoded_max": 20,
+      "before_matched": {
+        "count": 913,
+        "within_2": 0.8871851040525739,
+        "mae": [
+          0.07338444687842278,
+          0.4019715224534502,
+          0.9649507119386638
+        ],
+        "max": [
+          2,
+          10,
+          20
+        ],
+        "percentiles": [
+          0.0,
+          3.0,
+          8.0,
+          14.879999999999995
+        ]
+      },
+      "after_matched": {
+        "count": 913,
+        "within_2": 0.9989047097480832,
+        "mae": [
+          0.01642935377875137,
+          0.028477546549835708,
+          0.044906900328587074
+        ],
+        "max": [
+          2,
+          8,
+          14
+        ],
+        "percentiles": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "other": {
+      "agreed_depth_opaque": 146725,
+      "exactly_repeatable": 140004,
+      "stable_AB_beyond2": 14,
+      "stable_AB_decoded_max": 141,
+      "before_matched": {
+        "count": 140004,
+        "within_2": 0.9982500499985715,
+        "mae": [
+          0.08844747292934488,
+          0.116010971115111,
+          0.10116853804177023
+        ],
+        "max": [
+          141,
+          93,
+          81
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "after_matched": {
+        "count": 140004,
+        "within_2": 0.9981500528556327,
+        "mae": [
+          0.09042598782891917,
+          0.11784663295334419,
+          0.10372560783977601
+        ],
+        "max": [
+          141,
+          93,
+          81
+        ],
+        "percentiles": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  }
+]

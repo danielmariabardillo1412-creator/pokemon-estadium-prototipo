@@ -140,3 +140,7 @@ Los resultados y estados de 0002 y anteriores se conservan como histórico. Si u
 ## Actualización verificada — auditoría 0005
 
 [Auditoría 0005: material, UV y filtrado](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005_MATERIAL_UV_FILTRADO.md). Se completó la comparación factorial de Caterpie y la comparación original/por muestra en Metapod y Krabby. La evaluación por muestra y el dominio del filtro aportan efectos distintos; obligar mip 0 no elimina todos los residuos. Se trazaron los puntos críticos de los tres materiales en GPU y Blender. Algunos desvíos ya aparecen en las UV; otros son sensibles a la instrucción de muestreo. Ningún modelo se aprobó visualmente ni se amplió el catálogo. Continuar con captura de UV, derivadas, texeles y color simultáneos solo en puntos focales antes de generalizar.
+
+## Actualización verificada — auditoría 0005B
+
+[Control con una sola DLL y lectura focal](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005B_CONTROL_MISMA_DLL_Y_MRT.md). Body00 mejora al activar el perfil de filtrado experimental sin recompilar; 38 de 539.821 muestras no objetivo repetibles aún difieren más de 2/255. La lectura MRT demuestra que en ciertos puntos cambia el triángulo observado y el color a igual profundidad, de modo que no se debe usar siempre un pase de ID aparte como identidad del fragmento de color. Continúan pendientes la clasificación de las 38 muestras y la paridad de los tres controles. No desplegado.

@@ -1,0 +1,296 @@
+[
+  {
+    "dex": 10,
+    "x": 430,
+    "y": 396,
+    "label": "3_0",
+    "program": 6,
+    "uv_artifact": "77416571186264f8ecf71fbb3ba1186ab680c2e0cd0e521178bcdf4dc1471e58",
+    "sampler_artifact": "855b1a074095f7bf8b778ebdfa417e111d8fb0a0031ddb3531f94c0f3dfddadd",
+    "rows": [
+      {
+        "sample": 0,
+        "uv": [
+          0.20516705513000488,
+          0.2290136069059372
+        ],
+        "primitive": 243,
+        "program": 6,
+        "expected_program": 6,
+        "expected_primitive": 243,
+        "direct_sample_level0_r": 0.3619134724140167,
+        "ddx": 0.004943210165947676,
+        "ddy": 0.0032127401791512966,
+        "readback_sample_index": 0,
+        "actual_color": [
+          92,
+          131,
+          69,
+          255
+        ],
+        "previous_noninstrumented": [
+          92,
+          131,
+          69,
+          255
+        ],
+        "depth": 0.9951280951499939,
+        "prev_depth": 0.9951280951499939,
+        "unchanged_sample_context": true,
+        "blender_uv": [
+          0.20516636967658997,
+          0.2290135622024536
+        ]
+      },
+      {
+        "sample": 1,
+        "uv": [
+          0.20308995246887207,
+          0.22963297367095947
+        ],
+        "primitive": 243,
+        "program": 6,
+        "expected_program": 6,
+        "expected_primitive": 243,
+        "direct_sample_level0_r": 0.30980393290519714,
+        "ddx": 0.004935974720865488,
+        "ddy": 0.0032101438846439123,
+        "readback_sample_index": 1,
+        "actual_color": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "previous_noninstrumented": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951245188713074,
+        "prev_depth": 0.9951245188713074,
+        "unchanged_sample_context": true,
+        "blender_uv": [
+          0.2030886858701706,
+          0.22963249683380127
+        ]
+      },
+      {
+        "sample": 2,
+        "uv": [
+          0.2071986198425293,
+          0.23044978082180023
+        ],
+        "primitive": 243,
+        "program": 6,
+        "expected_program": 6,
+        "expected_primitive": 243,
+        "direct_sample_level0_r": 0.30980393290519714,
+        "ddx": 0.00495080417022109,
+        "ddy": 0.0032169907353818417,
+        "readback_sample_index": 2,
+        "actual_color": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "previous_noninstrumented": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951321482658386,
+        "prev_depth": 0.9951321482658386,
+        "unchanged_sample_context": true,
+        "blender_uv": [
+          0.20719802379608154,
+          0.23044991493225098
+        ]
+      },
+      {
+        "sample": 3,
+        "uv": [
+          0.20479273796081543,
+          0.23101972043514252
+        ],
+        "primitive": 98,
+        "program": 6,
+        "expected_program": 6,
+        "expected_primitive": 108,
+        "direct_sample_level0_r": 0.30980393290519714,
+        "ddx": 0.0048555852845311165,
+        "ddy": 0.0025658824015408754,
+        "readback_sample_index": 3,
+        "actual_color": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "previous_noninstrumented": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "depth": 0.9951275587081909,
+        "prev_depth": 0.9951275587081909,
+        "unchanged_sample_context": false,
+        "blender_uv": [
+          0.20479163527488708,
+          0.23101955652236938
+        ]
+      }
+    ]
+  },
+  {
+    "dex": 11,
+    "x": 322,
+    "y": 288,
+    "label": "2_0",
+    "program": 2,
+    "uv_artifact": "6380a294779a6e36ebf22b91803c426902ec6bf38be86084bb55ad1c98ca7a4f",
+    "sampler_artifact": "dbf51cf230ff26af3372f305602ae9f09af8a01d7806d24ae961b39b3c98b336",
+    "rows": [
+      {
+        "sample": 0,
+        "uv": [
+          0.22282910346984863,
+          -0.8039909601211548
+        ],
+        "primitive": 64,
+        "program": 2,
+        "expected_program": 2,
+        "expected_primitive": 76,
+        "direct_sample_level0_r": 0.87890625,
+        "ddx": 0.02746504731476307,
+        "ddy": 0.006354716140776873,
+        "readback_sample_index": 0,
+        "actual_color": [
+          241,
+          243,
+          241,
+          255
+        ],
+        "previous_noninstrumented": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "prev_depth": 0.9956566691398621,
+        "unchanged_sample_context": false,
+        "blender_uv": [
+          0.2228056639432907,
+          -0.8039872646331787
+        ]
+      },
+      {
+        "sample": 1,
+        "uv": [
+          0.23534345626831055,
+          -0.8047982454299927
+        ],
+        "primitive": 64,
+        "program": 2,
+        "expected_program": 2,
+        "expected_primitive": 76,
+        "direct_sample_level0_r": 0.87890625,
+        "ddx": 0.027366621419787407,
+        "ddy": 0.00633286265656352,
+        "readback_sample_index": 1,
+        "actual_color": [
+          241,
+          243,
+          241,
+          255
+        ],
+        "previous_noninstrumented": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "prev_depth": 0.9956488609313965,
+        "unchanged_sample_context": false,
+        "blender_uv": [
+          0.2353205680847168,
+          -0.8047959804534912
+        ]
+      },
+      {
+        "sample": 2,
+        "uv": [
+          0.16621160507202148,
+          -0.7932894229888916
+        ],
+        "primitive": 148,
+        "program": 2,
+        "expected_program": 2,
+        "expected_primitive": 76,
+        "direct_sample_level0_r": 0.1968994140625,
+        "ddx": 0.014876794070005417,
+        "ddy": 0.0072265989147126675,
+        "readback_sample_index": 2,
+        "actual_color": [
+          123,
+          150,
+          66,
+          255
+        ],
+        "previous_noninstrumented": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "prev_depth": 0.9956979155540466,
+        "unchanged_sample_context": false,
+        "blender_uv": [
+          0.16620036959648132,
+          -0.7932784557342529
+        ]
+      },
+      {
+        "sample": 3,
+        "uv": [
+          0.22238612174987793,
+          -0.8007937073707581
+        ],
+        "primitive": 29,
+        "program": 2,
+        "expected_program": 2,
+        "expected_primitive": 76,
+        "direct_sample_level0_r": 0.87890625,
+        "ddx": 0.03652457892894745,
+        "ddy": 0.014484686776995659,
+        "readback_sample_index": 3,
+        "actual_color": [
+          241,
+          243,
+          241,
+          255
+        ],
+        "previous_noninstrumented": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "prev_depth": 0.9956589341163635,
+        "unchanged_sample_context": false,
+        "blender_uv": [
+          0.2223433256149292,
+          -0.8007857799530029
+        ]
+      }
+    ]
+  }
+]
