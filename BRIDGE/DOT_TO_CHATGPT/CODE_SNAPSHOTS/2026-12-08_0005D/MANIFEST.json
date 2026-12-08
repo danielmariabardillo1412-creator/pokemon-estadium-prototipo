@@ -1,0 +1,61 @@
+{
+  "scope": "0005D public subset: 010 and 011 only",
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json": {
+      "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+      "bytes": 26929
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-010.json": {
+      "sha256": "e67f6100a6785e0042c6f64d616480f23a3a0e4a62bdbe49a65ce5770bb71f4c",
+      "bytes": 12433
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-011.json": {
+      "sha256": "03d6b235a84b113f49f95cc3d214a2c46e7dc6e257e75b1f355d81f8c890dad6",
+      "bytes": 26634
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/PointCPU-011.json": {
+      "sha256": "6f03ab509795c461e500215377f3d27bff56f5d20435b46af66664ec1a7778b6",
+      "bytes": 12617
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/range_0005d.py": {
+      "sha256": "969ed410d53bf748ee2643b6823e42ebda35f77ffa1359caf2d1800f7c8d780f",
+      "bytes": 1769
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/score_0005d.py": {
+      "sha256": "a25c2a8b9a4154a4ffe62fbc5b21eccd7cc6892d93adf7bb510fb9dc75b409b8",
+      "bytes": 4919
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/point_0005d.py": {
+      "sha256": "9d7ea7b7874a2275e763fe6f6941c2c4d38493f57689aa7fef07f84006c52a1e",
+      "bytes": 4327
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md": {
+      "sha256": "486e4f6a392b2a634d3cf14a6ab97cb1396fd2aaafeeac2b4eed8bc5d201534a",
+      "bytes": 5758
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/REPRODUCIR.md": {
+      "sha256": "669730c2e43d2d145e747229d776528874614200cb1080cfc9d3d9d3db241cda",
+      "bytes": 2518
+    }
+  },
+  "code_origin": {
+    "range_0005d.py": {
+      "path": "F:/Stadium03C-0005D/range_0005d.py",
+      "sha256": "969ed410d53bf748ee2643b6823e42ebda35f77ffa1359caf2d1800f7c8d780f",
+      "date": "2026-12-08",
+      "purpose": "Reproducir la prueba aislada de 0005D"
+    },
+    "score_0005d.py": {
+      "path": "F:/Stadium03C-0005D/score_0005d.py",
+      "sha256": "a25c2a8b9a4154a4ffe62fbc5b21eccd7cc6892d93adf7bb510fb9dc75b409b8",
+      "date": "2026-12-08",
+      "purpose": "Reproducir la prueba aislada de 0005D"
+    },
+    "point_0005d.py": {
+      "path": "F:/Stadium03C-0005D/point_0005d.py",
+      "sha256": "9d7ea7b7874a2275e763fe6f6941c2c4d38493f57689aa7fef07f84006c52a1e",
+      "date": "2026-12-08",
+      "purpose": "Reproducir la prueba aislada de 0005D"
+    }
+  }
+}
