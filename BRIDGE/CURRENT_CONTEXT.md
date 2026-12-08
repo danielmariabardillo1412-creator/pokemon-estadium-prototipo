@@ -6,11 +6,17 @@
 
 ## Estado actual y prioridad
 
-## Propuesta técnica 010/011 — pendiente de autorización
+## A0 Fase 1 completada — registros Full cotejados
+
+[Informe documental](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A0_FASE_1_010_011.md) · [Recibo](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/Recibo.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/MANIFEST.json). Tres archivos verificados byte a byte en el commit `3ae7a8d2993f95703c8768d22b2d7761a20ae52b`. Los controles Full históricos de (430,396) m3 y (322,288) m2 pueden reutilizarse; atribución del fragmento de color **PARTIAL** porque no quedó capturada en la misma escritura del RGB histórico.
+
+La autorización cubrió únicamente la Fase 1 documental. No se repitió Full, ni se ejecutaron GPU, builds, Blender o renders. **Fase 2 en espera de autorización expresa:** se propone un solo piloto de sonda en Caterpie, con parada si cambia el RGB histórico u otro valor de control. Sin ampliación, sin acceso a Krabby, producción intacta y 0005D abierta.
+
+## Propuesta técnica 010/011 — antecedente de Fase 1
 
 [Propuesta de atribución de Full y validación independiente](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_PROPUESTA_TECNICA_010_011.md) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_PROPUESTA_010_011/MANIFEST.json). Ambos archivos verificados byte a byte en el commit `75ac60f689ba24495ff0b1d10ccef692a703012c`. Solo propuesta documental: no se ejecutaron ensayos, no se cambió producción ni se consultó evidencia privada.
 
-**Siguiente paso recomendado, aún sin autorización: solo A0.** Verificar si los recibos históricos bastan para recuperar Full en Caterpie (430,396) m3 y Metapod (322,288) m2, y solo si no bastan reproducir el control sin sonda (máximo tres réplicas por especie, en copia aislada). A1 (instrumentación) y B (validación independiente por vista/material) necesitan autorizaciones posteriores. La 0005D sigue abierta y ningún modelo está aprobado.
+La propuesta queda preservada como antecedente. El propietario limitó A0 a la revisión de registros existentes; se aplicó ese alcance y el resultado consta arriba. Fases experimentales y validación por vista/material no autorizadas.
 
 ## Alcance confirmado por el propietario
 
