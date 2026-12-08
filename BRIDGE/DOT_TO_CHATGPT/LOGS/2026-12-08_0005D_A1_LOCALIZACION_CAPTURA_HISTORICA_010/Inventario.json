@@ -1,0 +1,674 @@
+{
+  "scope": "Caterpie 010 / Range-010 Rep0–2-full / 3_0 / (430,396) / m3",
+  "pilot_authorized": false,
+  "base_main": "396486a982788b60e98b1e06a248a51af5ab6d0a",
+  "candidate_extensions": [
+    ".cso",
+    ".dxbc",
+    ".etl",
+    ".gfxr",
+    ".gputrace",
+    ".pix",
+    ".pix3",
+    ".pixrun",
+    ".pso",
+    ".rdc",
+    ".rtrack",
+    ".trace",
+    ".wpix"
+  ],
+  "archive_extensions": [
+    ".7z",
+    ".cab",
+    ".gz",
+    ".rar",
+    ".tar",
+    ".tgz",
+    ".xz",
+    ".zip",
+    ".zst"
+  ],
+  "historical_anchors": {
+    "0": {
+      "receipt": "f99835fc9cfb438d8b292e5e1968b10453e432f330135c4bcaee89bf7dceb41e",
+      "scene_log": "1f8bc55c7f7eab5283253e8f3d8c24fa0ba31ebf2d496705ea80e1c2e550e1c6",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "rgba_m3": [
+        204,
+        198,
+        120,
+        255
+      ],
+      "depth_m3": "0x3f7ec0ae",
+      "offset_m3": [
+        0.125,
+        0.375
+      ],
+      "resolve": [
+        113,
+        139,
+        77,
+        255
+      ]
+    },
+    "1": {
+      "receipt": "c61ad26d67e483c7fcc38f6f718a837c5fa7943ee2abde82d423d3f7aabe10fe",
+      "scene_log": "ad7f1e0db1499b3c8eca3e44a2ac11e54c55f2138a108f5d162fd20d08d438a6",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "rgba_m3": [
+        204,
+        198,
+        120,
+        255
+      ],
+      "depth_m3": "0x3f7ec0ae",
+      "offset_m3": [
+        0.125,
+        0.375
+      ],
+      "resolve": [
+        113,
+        139,
+        77,
+        255
+      ]
+    },
+    "2": {
+      "receipt": "d06b2b69fc6804f3a1a25d4d3cd822b435095609cae696c6b5b67ca29b26628d",
+      "scene_log": "bd4dca8d040b0064bee0e28cc44899d5a5c17d088618f24cc86b3d4485605507",
+      "focal_sha256": "4189a3b5d963bf7b06f2a3e5a759cd08647935dc055ea152decd00e7a6e3116a",
+      "rgba_m3": [
+        204,
+        198,
+        120,
+        255
+      ],
+      "depth_m3": "0x3f7ec0ae",
+      "offset_m3": [
+        0.125,
+        0.375
+      ],
+      "resolve": [
+        113,
+        139,
+        77,
+        255
+      ]
+    }
+  },
+  "locations": [
+    {
+      "id": "range-010",
+      "scope": "Range-010 completo, incluido Rep0–2-full, otras variantes, Build010 y hosts",
+      "files_examined_metadata": 523,
+      "selected_texts_scanned": 24,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": [
+        {
+          "file": "Rep0-full/010-coverage/scene.log",
+          "bytes": 17501,
+          "modified_utc": "2026-12-08T01:11:00.362267+00:00",
+          "created_utc": "2026-12-08T01:10:58.556183+00:00",
+          "sha256": "1f8bc55c7f7eab5283253e8f3d8c24fa0ba31ebf2d496705ea80e1c2e550e1c6",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Recibo/salida histórica parcial: identifica evento lógico y estado de auditoría, no identidad del PS ligado.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        },
+        {
+          "file": "Rep1-full/010-coverage/scene.log",
+          "bytes": 17501,
+          "modified_utc": "2026-12-08T01:11:38.325876+00:00",
+          "created_utc": "2026-12-08T01:11:32.283269+00:00",
+          "sha256": "ad7f1e0db1499b3c8eca3e44a2ac11e54c55f2138a108f5d162fd20d08d438a6",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Recibo/salida histórica parcial: identifica evento lógico y estado de auditoría, no identidad del PS ligado.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        },
+        {
+          "file": "Rep2-full/010-coverage/scene.log",
+          "bytes": 17501,
+          "modified_utc": "2026-12-08T01:11:41.473621+00:00",
+          "created_utc": "2026-12-08T01:11:39.234096+00:00",
+          "sha256": "bd4dca8d040b0064bee0e28cc44899d5a5c17d088618f24cc86b3d4485605507",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Recibo/salida histórica parcial: identifica evento lógico y estado de auditoría, no identidad del PS ligado.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "range-recibos",
+      "scope": "archivos de primer nivel relacionados con 010, lanzador Range y archivos candidatos",
+      "files_examined_metadata": 9,
+      "selected_texts_scanned": 2,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "adenda02-010",
+      "scope": "expediente 010 completo, incluidas reconstrucción offline y réplicas clonadas",
+      "files_examined_metadata": 2257,
+      "selected_texts_scanned": 88,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "adenda04-010",
+      "scope": "todas las ejecuciones explícitas OM-010/010, OM010 y ficheros de primer nivel pertinentes",
+      "files_examined_metadata": 2081,
+      "selected_texts_scanned": 145,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": [
+        {
+          "file": "OM-010-0-0/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:40.979409+00:00",
+          "created_utc": "2026-12-08T02:58:40.978902+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-0-0-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:08.780309+00:00",
+          "created_utc": "2026-12-08T03:00:08.779309+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-0-1/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:49.008786+00:00",
+          "created_utc": "2026-12-08T02:58:49.008786+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-0-1-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:15.371871+00:00",
+          "created_utc": "2026-12-08T03:00:15.371871+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-0-2/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:49.465744+00:00",
+          "created_utc": "2026-12-08T02:59:49.464748+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-0-2-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:21.796709+00:00",
+          "created_utc": "2026-12-08T03:00:21.796709+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-0/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:42.911038+00:00",
+          "created_utc": "2026-12-08T02:58:42.911038+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-0-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:10.680750+00:00",
+          "created_utc": "2026-12-08T03:00:10.680750+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-1/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:01.763954+00:00",
+          "created_utc": "2026-12-08T02:59:01.763954+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-1-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:16.901909+00:00",
+          "created_utc": "2026-12-08T03:00:16.901909+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-2/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:50.991556+00:00",
+          "created_utc": "2026-12-08T02:59:50.991556+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-1-2-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:23.420237+00:00",
+          "created_utc": "2026-12-08T03:00:23.420237+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-0/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:45.140977+00:00",
+          "created_utc": "2026-12-08T02:58:45.140977+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-0-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:12.194920+00:00",
+          "created_utc": "2026-12-08T03:00:12.194920+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-1/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:03.642872+00:00",
+          "created_utc": "2026-12-08T02:59:03.641871+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-1-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:18.599569+00:00",
+          "created_utc": "2026-12-08T03:00:18.599569+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-2/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:52.558621+00:00",
+          "created_utc": "2026-12-08T02:59:52.558621+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-2-2-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:24.984909+00:00",
+          "created_utc": "2026-12-08T03:00:24.984909+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-0/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:47.163021+00:00",
+          "created_utc": "2026-12-08T02:58:47.163021+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-0-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:13.754665+00:00",
+          "created_utc": "2026-12-08T03:00:13.753664+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-1/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:15.965521+00:00",
+          "created_utc": "2026-12-08T02:59:15.965521+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-1-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:20.172542+00:00",
+          "created_utc": "2026-12-08T03:00:20.172542+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-2/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:59:54.454844+00:00",
+          "created_utc": "2026-12-08T02:59:54.454844+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-3-2-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:26.524254+00:00",
+          "created_utc": "2026-12-08T03:00:26.524254+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-0/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:35.637538+00:00",
+          "created_utc": "2026-12-08T02:58:35.637538+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-0-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:04.020580+00:00",
+          "created_utc": "2026-12-08T03:00:04.020580+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-0-Full/scene.log",
+          "bytes": 6364,
+          "modified_utc": "2026-12-08T03:00:04.076539+00:00",
+          "created_utc": "2026-12-08T03:00:02.975821+00:00",
+          "sha256": "26d1e0d856ade8ce63471b08f819b4a4393de036c40d9c632daad565bba90dc3",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Referencia, reconstrucción o control; no vincula DXBC y objeto PS con draws del Full histórico.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        },
+        {
+          "file": "OM-010-all-1/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:37.566978+00:00",
+          "created_utc": "2026-12-08T02:58:37.566978+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-1-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:05.603442+00:00",
+          "created_utc": "2026-12-08T03:00:05.603442+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-1-Full/scene.log",
+          "bytes": 6364,
+          "modified_utc": "2026-12-08T03:00:05.656560+00:00",
+          "created_utc": "2026-12-08T03:00:04.584633+00:00",
+          "sha256": "8e687045f794a37abe852f4a1413249586a6067ffb728738e759f2ee72ae0816",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Referencia, reconstrucción o control; no vincula DXBC y objeto PS con draws del Full histórico.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        },
+        {
+          "file": "OM-010-all-2/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T02:58:39.261801+00:00",
+          "created_utc": "2026-12-08T02:58:39.260800+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-2-Full/ps_internal.dxbc",
+          "bytes": 26212,
+          "modified_utc": "2026-12-08T03:00:07.134011+00:00",
+          "created_utc": "2026-12-08T03:00:07.134011+00:00",
+          "sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+          "kind": "DXBC",
+          "classification": "NOT_LINKED_TO_HISTORICAL_FULL",
+          "reason": "Control posterior: volcado de creación o diagnóstico; no consta enlace al Full histórico.",
+          "static_indicators": [],
+          "signature_hex": "44584243"
+        },
+        {
+          "file": "OM-010-all-2-Full/scene.log",
+          "bytes": 6364,
+          "modified_utc": "2026-12-08T03:00:07.193064+00:00",
+          "created_utc": "2026-12-08T03:00:06.126717+00:00",
+          "sha256": "926d51d135070cf2c2da567be79385152c2a979c8b801a22648aafe988bb8ee1",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Referencia, reconstrucción o control; no vincula DXBC y objeto PS con draws del Full histórico.",
+          "static_indicators": [
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adenda06-010",
+      "scope": "controles y MRT posteriores etiquetados 010; se comparan solo como posibles falsos positivos",
+      "files_examined_metadata": 87,
+      "selected_texts_scanned": 7,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "antecedente-0005-010",
+      "scope": "solo rutas explícitas 010 del antecedente 0005",
+      "files_examined_metadata": 39,
+      "selected_texts_scanned": 1,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "antecedente-0005C-010",
+      "scope": "solo archivos Index-010, excluidos directorios compartidos",
+      "files_examined_metadata": 4,
+      "selected_texts_scanned": 0,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "repo-motor",
+      "scope": "raíz/evidence: solo candidatos directos y subdirectorios que nombran el experimento o capturas/backups; lectura estática",
+      "files_examined_metadata": 0,
+      "selected_texts_scanned": 0,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": []
+    },
+    {
+      "id": "puente-main",
+      "scope": "recibos y referencias públicas de 010; índice de main para nombres de capturas/trazas/archivos, filtrado por 010 o 0005D",
+      "files_examined_metadata": 14,
+      "selected_texts_scanned": 2,
+      "archives_listed": 0,
+      "archives_unreadable": 0,
+      "errors": [],
+      "candidates": [
+        {
+          "file": "DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json",
+          "bytes": 96373,
+          "modified_utc": "2026-12-08T03:01:27.294869+00:00",
+          "created_utc": "2026-12-08T03:01:27.294869+00:00",
+          "sha256": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+          "kind": "texto/telemetría",
+          "classification": "PARTIAL_REFERENCE",
+          "reason": "Referencia, reconstrucción o control; no vincula DXBC y objeto PS con draws del Full histórico.",
+          "static_indicators": [
+            "shader_hash",
+            "logged_draw",
+            "logged_state",
+            "rt_or_depth_state"
+          ]
+        }
+      ]
+    }
+  ],
+  "bridge_tree": {
+    "scoped_entries_examined": 182,
+    "capture_or_archive_candidates": []
+  },
+  "known_control_dxbc": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+  "result": "NOT_FOUND_IN_SEARCHED_SCOPE",
+  "new_gpu_or_replay_runs": 0,
+  "authenticated_chain": null,
+  "search_notes": [
+    "Filenames and selected text content only; archives were not present in the scanned scope.",
+    "Targeted root checks of project and historical prefixes found no candidate archive linked to 0005D.",
+    "Excluded mixed, private and unrelated work; no recursive machine-wide search.",
+    "DXBC file signature confirmed for all 30; no shader compiler version inferred."
+  ]
+}
