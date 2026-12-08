@@ -1,0 +1,7 @@
+# Caterpie 010 · intento 002 · espera de modelo gratuito
+
+**2026-12-08, 07:41 UTC — WAITING_FOR_ELIGIBLE_MODEL. No enviado.** El propietario autorizó el intento 002 por Goal/API nativa, una sola admisión en la sesión existente, con coste cero y bajo el mismo plazo. El servidor local respondió HTTP 200 al catálogo, pero no aparecía ninguno de los cuatro modelos autorizados del proveedor público OpenCode: MiMo, DeepSeek, Hy4 ni SubQ. Esto no demuestra agotamiento de cuota. No se llamó a ningún proveedor, no se cambió de modelo y no se emitió un POST de Goal. No existe recibo de admisión 002.
+
+La sesión original respondió HTTP 200: mismo modelo configurado, sin actividad registrada, con el directorio y las restricciones del candidato 010. Los controles inmediatamente anteriores de la misma sesión encontraron cero mensajes/pendientes/Goal; el trabajador 001 sigue ausente. El cuaderno verificado conserva SHA-256 `847831123964cc38aae4a716b6d63eebb1c125f9884f2b658b431a3cf18aa6d9`, y el plazo durable sigue siendo 16:10:56.878666 UTC.
+
+Dot programó revisiones del catálogo y del estado en intervalos aproximados de 30 minutos, sin participación de Codes. Si aparece un modelo elegible, todavía debe verificarse una parada selectiva para Goal/API al plazo original: el vigía V2 actualmente depende del recibo de un trabajador CLI y no cubre por sí solo el Goal nativo. No se reanudó el supervisor CLI. No se extendió el plazo, no se duplicó una sesión y no se tocaron los originales ni las colas históricas. Piloto MRT **NO AUTORIZADO**; 0005D abierta.
