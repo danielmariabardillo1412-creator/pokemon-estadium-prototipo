@@ -1,0 +1,4256 @@
+[
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "original",
+    "rep": 0,
+    "resources": [
+      2642368,
+      4229,
+      9
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "b00330fae35ba189cfda71edacefbf22f71001a61844308b8ce0aea8b0e03c5a",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "original",
+    "rep": 0,
+    "resources": [
+      2589888,
+      4109,
+      9
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "b00330fae35ba189cfda71edacefbf22f71001a61844308b8ce0aea8b0e03c5a",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 0,
+    "resources": [
+      2548888,
+      4090,
+      8
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "e5b0c67cc4957f09ca6a259aa83b46016ee1e2113a5c69203de22a21877d4696",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 0,
+    "resources": [
+      2554816,
+      4089,
+      7
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "e5b0c67cc4957f09ca6a259aa83b46016ee1e2113a5c69203de22a21877d4696",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "original",
+    "rep": 1,
+    "resources": [
+      2550956,
+      4112,
+      8
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "7f7f3cda1be395132c2140338d7c2dab9b5d7a5a294a0b338c2f4582d29d0708",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "original",
+    "rep": 1,
+    "resources": [
+      2522632,
+      4178,
+      7
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "7f7f3cda1be395132c2140338d7c2dab9b5d7a5a294a0b338c2f4582d29d0708",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 1,
+    "resources": [
+      2545296,
+      4178,
+      8
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "ed64af5538089a65825c52d842909b4a64b1f90550d013b26ca6dcdafd6e09d5",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 1,
+    "resources": [
+      2738820,
+      4182,
+      6
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "ed64af5538089a65825c52d842909b4a64b1f90550d013b26ca6dcdafd6e09d5",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "original",
+    "rep": 2,
+    "resources": [
+      2753728,
+      4182,
+      5
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "dfbd981678de9989277e60d54e1507049007be4f8a9907ab289d5dccb5594272",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "original",
+    "rep": 2,
+    "resources": [
+      2730932,
+      4200,
+      5
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "dfbd981678de9989277e60d54e1507049007be4f8a9907ab289d5dccb5594272",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "A",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 2,
+    "resources": [
+      2728780,
+      4200,
+      4
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "pre": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "58e1a8056f3ade62a660c81b4e99cace89c5e781daa7a0609c6d381dbd727b4a"
+      }
+    },
+    "matches_historical": {
+      "pre": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin A after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[cmd] Dispatch historical 4 indices pre",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "463f3827c09e3a55b0a5032c9b1c4c26dc89343968a828b94b8fa45d26852904",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  },
+  {
+    "species": "011",
+    "pixel": [
+      322,
+      288
+    ],
+    "yaw": 135,
+    "mode": "E",
+    "config": "keep:27,28,29,64,65,148,167,168,172",
+    "rep": 2,
+    "resources": [
+      2724064,
+      4200,
+      4
+    ],
+    "rgba_resolve": [
+      211,
+      220,
+      197,
+      255
+    ],
+    "historical_resolve": [
+      211,
+      219,
+      197,
+      255
+    ],
+    "historical": [
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956566691398621,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956488609313965,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956979155540466,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255
+      },
+      {
+        "rgba": [
+          211,
+          219,
+          197,
+          255
+        ],
+        "depth": 0.9956589341163635,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255
+      }
+    ],
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956566691398621,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956488609313965,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              123,
+              150,
+              66,
+              255
+            ],
+            "depth": 0.9956979155540466,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.48235294222831726,
+              0.5882353186607361,
+              0.25882354378700256,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              241,
+              243,
+              241,
+              255
+            ],
+            "depth": 0.9956589341163635,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.9529411792755127,
+              0.9450980424880981,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          211,
+          220,
+          197,
+          255
+        ],
+        "sha256": "0d9fca315aa237e4ffb01a4e33e8962c1d46c60f7627e4da7aad73897c544064"
+      }
+    },
+    "matches_historical": {
+      "independent": false
+    },
+    "diff": true,
+    "commands": [
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+      "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+      "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+      "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+      "dll_source_before": "6498fe9ae6df0c4bbbffe11937c5dd7864e8d7329a6abe5abb567d6fbd8e01f1",
+      "dll_source": "6255d8824fdb8ca5dc2f8e28720fd0f3a73241d3883ac50c494a6f1083a4d25e",
+      "dll": "05ecb5c56a05fa8ede96f7c48c65a5fa9a9fafb70fad73ed14370b2ed3dc1236",
+      "programs": {
+        "BodySpc": 1,
+        "Eye": 2
+      },
+      "shader": "adc1d568d8eafc015c83e0bae81ddec4e7f2814b8300ad3c34de1744f0555156",
+      "map_header": "56f246e50af0a004668ca5a92a2c381734417bdd11234e9d26f088076dc1677c",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "new_host": "02d83b2b38137087b9eb59755eb2bffb0af2d795692149f9482a9d2740a98541",
+      "new_source": "2e87f971e994da326529399cb3a9d5b6e9c554151fdad236ac23bd07469da92d",
+      "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+    },
+    "fixed_draw_state": {
+      "camera": {
+        "label": "2_0",
+        "tick": "3",
+        "dex": "11",
+        "requested": "135",
+        "applied": "135",
+        "role": "0",
+        "fraction": "0",
+        "model": [
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.00967686623,
+          0.0,
+          0.0,
+          107.093758,
+          94.3436279,
+          1.0
+        ],
+        "view": [
+          -0.707106829,
+          -0.0739127919,
+          0.703233182,
+          0.0,
+          0.0,
+          0.994521976,
+          0.104528464,
+          0.0,
+          -0.707106829,
+          0.0739127919,
+          -0.703233182,
+          0.0,
+          -0.0,
+          -924.905457,
+          -4297.21143,
+          1.0
+        ],
+        "projection": [
+          1.88145304,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.60508895,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.00026667,
+          -1.0,
+          0.0,
+          0.0,
+          -40.0053329,
+          0.0
+        ]
+      },
+      "state": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "mode": "0",
+        "cutoff": "0.5",
+        "depth": "1,1,4",
+        "stencil": "0",
+        "cull": "1",
+        "ccw": "1",
+        "clip": "1",
+        "scissor_on": "1",
+        "msaa": "1",
+        "blend": "0",
+        "a2c": "0",
+        "alpha_blend": "2,1,1",
+        "sample_mask": "4294967295",
+        "encode": "1",
+        "srv_sampler_slots": [
+          "29,20,1,1",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0",
+          "0,0,0,0"
+        ]
+      },
+      "binding": {
+        "tick": "3",
+        "node": "23",
+        "mesh": "0",
+        "primitive": "1",
+        "viewport": "0,0,900,650,0,1",
+        "scissor": "0,0,900,650",
+        "shader_matrix": [
+          -0.0128739895,
+          -0.00186327484,
+          -0.00680690818,
+          -0.00680509349,
+          0.0,
+          0.0250710025,
+          -0.00101177767,
+          -0.00101150793,
+          -0.0128739895,
+          0.00186327484,
+          0.00680690818,
+          0.00680509349,
+          -125.513657,
+          -2113.83472,
+          4313.51807,
+          4352.36279
+        ]
+      },
+      "idx": [
+        0,
+        0,
+        0,
+        "R32_UINT",
+        1038
+      ],
+      "order": [
+        1,
+        2
+      ]
+    },
+    "sample_receipt": "463f3827c09e3a55b0a5032c9b1c4c26dc89343968a828b94b8fa45d26852904",
+    "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+    "flag_variant": "Color"
+  }
+]

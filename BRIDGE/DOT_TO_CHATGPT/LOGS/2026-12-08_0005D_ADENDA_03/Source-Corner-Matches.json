@@ -1,0 +1,214 @@
+{
+  "010": [
+    {
+      "sample": 0,
+      "scene_face": 3913,
+      "material": "BodyVco01",
+      "program": 6,
+      "corner_matches": [
+        {
+          "triangle": 243,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 0.5762139558792114,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.8974232644819082,
+            0.22901314463787248
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "scene_face": 3913,
+      "material": "BodyVco01",
+      "program": 6,
+      "corner_matches": [
+        {
+          "triangle": 243,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 0.5762139558792114,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.8984511511770883,
+            0.22962967805302048
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "scene_face": 3913,
+      "material": "BodyVco01",
+      "program": 6,
+      "corner_matches": [
+        {
+          "triangle": 243,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 0.5762139558792114,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.8964000762523118,
+            0.2304479051361629
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "scene_face": 3768,
+      "material": "BodyVco01",
+      "program": 6,
+      "corner_matches": [
+        {
+          "triangle": 98,
+          "geometry_error": 1.862645149230957e-09,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 0.5390626192092896,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.8976046944018474,
+            0.2310180474447796
+          ]
+        }
+      ]
+    }
+  ],
+  "011": [
+    {
+      "sample": 0,
+      "scene_face": 3436,
+      "material": "Eye",
+      "program": 2,
+      "corner_matches": [
+        {
+          "triangle": 64,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 2.6490581035614014,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.36140585223741095,
+            -0.8039877012677823
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 1,
+      "scene_face": 3436,
+      "material": "Eye",
+      "program": 2,
+      "corner_matches": [
+        {
+          "triangle": 64,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 2.6490581035614014,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.3676656157339797,
+            -0.8048007191010536
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 2,
+      "scene_face": 3520,
+      "material": "Eye",
+      "program": 2,
+      "corner_matches": [
+        {
+          "triangle": 148,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 2.594233989715576,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.33310241799420603,
+            -0.7932851110690985
+          ]
+        }
+      ]
+    },
+    {
+      "sample": 3,
+      "scene_face": 3401,
+      "material": "Eye",
+      "program": 2,
+      "corner_matches": [
+        {
+          "triangle": 29,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 2.6082561016082764,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.36117888309381385,
+            -0.8007884472280367
+          ]
+        }
+      ]
+    }
+  ]
+}

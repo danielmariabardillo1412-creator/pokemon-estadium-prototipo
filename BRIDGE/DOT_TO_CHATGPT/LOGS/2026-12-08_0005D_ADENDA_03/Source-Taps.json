@@ -1,0 +1,362 @@
+{
+  "010": {
+    "match": {
+      "sample": 3,
+      "scene_face": 3768,
+      "material": "BodyVco01",
+      "program": 6,
+      "corner_matches": [
+        {
+          "triangle": 98,
+          "geometry_error": 1.862645149230957e-09,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 0.5390626192092896,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.8976046944018474,
+            0.2310180474447796
+          ]
+        }
+      ]
+    },
+    "position_xy": [
+      430.625,
+      396.875
+    ],
+    "sample": 3,
+    "uv_effective_blender_ray": [
+      0.20479061119630515,
+      0.2310180474447796
+    ],
+    "uv_projected_glb": [
+      0.20478878483397445,
+      0.2310182901438855
+    ],
+    "uv_abs_diff": [
+      1.826362330703546e-06,
+      2.42699105895694e-07
+    ],
+    "texture_sha256": "49e45824465195bf4d17bf99737566b4aba3f6081959c6c9653b4d179c1f5abd",
+    "size": [
+      512,
+      512
+    ],
+    "srv_sampler": "28,20,1,1",
+    "texture_only_blender_ray": {
+      "taps": [
+        {
+          "x": 104,
+          "y": 117,
+          "weight": 0.14158282927661944,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 105,
+          "y": 117,
+          "weight": 0.0771768789962222,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 104,
+          "y": 118,
+          "weight": 0.5056242382151437,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 105,
+          "y": 118,
+          "weight": 0.2756160535120146,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        }
+      ],
+      "encoded": [
+        0.30980392156862746,
+        0.44313725490196076,
+        0.23137254901960785,
+        1.0
+      ],
+      "interpolate_before_decode": [
+        79,
+        113,
+        59
+      ],
+      "decode_before_interpolate": [
+        79,
+        113,
+        59
+      ]
+    },
+    "texture_only_projected_glb": {
+      "taps": [
+        {
+          "x": 104,
+          "y": 117,
+          "weight": 0.14170685153158272,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 105,
+          "y": 117,
+          "weight": 0.07692859479904031,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 104,
+          "y": 118,
+          "weight": 0.5064353134735007,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        },
+        {
+          "x": 105,
+          "y": 118,
+          "weight": 0.27492924019587633,
+          "bytes": [
+            79,
+            113,
+            59,
+            255
+          ]
+        }
+      ],
+      "encoded": [
+        0.30980392156862746,
+        0.44313725490196076,
+        0.23137254901960785,
+        1.0
+      ],
+      "interpolate_before_decode": [
+        79,
+        113,
+        59
+      ],
+      "decode_before_interpolate": [
+        79,
+        113,
+        59
+      ]
+    },
+    "warning": "Canonical audit atlas sampled at CPU inputs. Exact live texture binding and readback must be attributed to the same neutral PS invocation."
+  },
+  "011": {
+    "match": {
+      "sample": 2,
+      "scene_face": 3520,
+      "material": "Eye",
+      "program": 2,
+      "corner_matches": [
+        {
+          "triangle": 148,
+          "geometry_error": 0.0,
+          "corner_match": [
+            0,
+            1,
+            2
+          ],
+          "uv_errors": {
+            "identity": 2.594233989715576,
+            "flip_v": 0.0,
+            "invert_v": 1.0
+          },
+          "raw_glb_uva": [
+            0.33310241799420603,
+            -0.7932851110690985
+          ]
+        }
+      ]
+    },
+    "position_xy": [
+      322.125,
+      288.625
+    ],
+    "sample": 2,
+    "uv_effective_blender_ray": [
+      0.1662048359884123,
+      -0.7932851110690985
+    ],
+    "uv_projected_glb": [
+      0.16620013019253843,
+      -0.7932809032908071
+    ],
+    "uv_abs_diff": [
+      4.705795873860552e-06,
+      4.207778291354103e-06
+    ],
+    "texture_sha256": "6bdddc9851a1a5137dcdc262da7380e2b01c4dcdd3ddd427b5fa2646a5d8da0c",
+    "size": [
+      256,
+      512
+    ],
+    "srv_sampler": "29,20,1,1",
+    "texture_only_blender_ray": {
+      "taps": [
+        {
+          "x": 42,
+          "y": 105,
+          "weight": 0.6299120232484452,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        },
+        {
+          "x": 43,
+          "y": 105,
+          "weight": 0.03206484412998268,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        },
+        {
+          "x": 42,
+          "y": 106,
+          "weight": 0.32164996371800814,
+          "bytes": [
+            137,
+            167,
+            80,
+            255
+          ]
+        },
+        {
+          "x": 43,
+          "y": 106,
+          "weight": 0.016373168903563984,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        }
+      ],
+      "encoded": [
+        0.47873058510508304,
+        0.5883970552664715,
+        0.2552011733403772,
+        1.0
+      ],
+      "interpolate_before_decode": [
+        122,
+        150,
+        65
+      ],
+      "decode_before_interpolate": [
+        123,
+        151,
+        66
+      ]
+    },
+    "texture_only_projected_glb": {
+      "taps": [
+        {
+          "x": 42,
+          "y": 105,
+          "weight": 0.628656872191452,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        },
+        {
+          "x": 43,
+          "y": 105,
+          "weight": 0.031165612701802493,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        },
+        {
+          "x": 42,
+          "y": 106,
+          "weight": 0.3241097985187096,
+          "bytes": [
+            137,
+            167,
+            80,
+            255
+          ]
+        },
+        {
+          "x": 43,
+          "y": 106,
+          "weight": 0.016067716588035873,
+          "bytes": [
+            115,
+            142,
+            58,
+            255
+          ]
+        }
+      ],
+      "encoded": [
+        0.4789428061467122,
+        0.58863821554105,
+        0.2554133943820063,
+        1.0
+      ],
+      "interpolate_before_decode": [
+        122,
+        150,
+        65
+      ],
+      "decode_before_interpolate": [
+        123,
+        151,
+        66
+      ]
+    },
+    "warning": "Canonical audit atlas sampled at CPU inputs. Exact live texture binding and readback must be attributed to the same neutral PS invocation."
+  }
+}

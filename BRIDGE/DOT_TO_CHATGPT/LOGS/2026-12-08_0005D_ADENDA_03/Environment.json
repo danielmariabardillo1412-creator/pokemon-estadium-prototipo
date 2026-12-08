@@ -1,0 +1,11 @@
+{
+  "gpu": "NVIDIA GeForce GTX 1660 Ti, 596.36, 6144 MiB",
+  "compiler_d3d": "f642940ffb5dca7e548ba2270686798cf6b4c74b60e88bbb22f0991868cae3e5",
+  "os": {
+    "Caption": "Microsoft Windows 10 Pro for Workstations",
+    "Version": "10.0.19045",
+    "BuildNumber": "19045"
+  },
+  "project_commit": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "production_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31"
+}

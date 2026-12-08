@@ -1,0 +1,2579 @@
+[
+  {
+    "q": "all",
+    "rep": 0,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "sha256": "92527aca5da949784805f72d2efae22fe40a8d84cba9cac139aadb6f98a217f7"
+      }
+    },
+    "resolve": [
+      204,
+      198,
+      120,
+      255
+    ],
+    "resource_guard": [
+      2836956,
+      4128,
+      28
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "neutral": true
+  },
+  {
+    "q": "all",
+    "rep": 1,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "sha256": "92527aca5da949784805f72d2efae22fe40a8d84cba9cac139aadb6f98a217f7"
+      }
+    },
+    "resolve": [
+      204,
+      198,
+      120,
+      255
+    ],
+    "resource_guard": [
+      2830852,
+      4129,
+      6
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "neutral": true
+  },
+  {
+    "q": "all",
+    "rep": 2,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              204,
+              198,
+              120,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.800000011920929,
+              0.7764706015586853,
+              0.47058823704719543,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          204,
+          198,
+          120,
+          255
+        ],
+        "sha256": "92527aca5da949784805f72d2efae22fe40a8d84cba9cac139aadb6f98a217f7"
+      }
+    },
+    "resolve": [
+      204,
+      198,
+      120,
+      255
+    ],
+    "resource_guard": [
+      2775908,
+      4122,
+      6
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "neutral": true
+  },
+  {
+    "q": 0,
+    "rep": 0,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              220,
+              134,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.8627451062202454,
+              0.5254902243614197,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          74,
+          72,
+          57,
+          64
+        ],
+        "sha256": "b5362b37c7e7bc70ecd0c1fb39e31d0fda9d9346cd4471a30d3240c8e043b41d"
+      }
+    },
+    "resolve": [
+      74,
+      72,
+      57,
+      64
+    ],
+    "resource_guard": [
+      2782564,
+      4136,
+      6
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 1,
+    "rep": 0,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              247,
+              227,
+              141,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9686274528503418,
+              0.8901960849761963,
+              0.5529412031173706,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          76,
+          74,
+          58,
+          64
+        ],
+        "sha256": "c3ff0b5f5cbe76bb3ea8b8d63129ea5b4548033e1cc1be830689722ecf7cfac5"
+      }
+    },
+    "resolve": [
+      76,
+      74,
+      58,
+      64
+    ],
+    "resource_guard": [
+      2849804,
+      4132,
+      10
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 2,
+    "rep": 0,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              250,
+              232,
+              146,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9803921580314636,
+              0.9098039269447327,
+              0.572549045085907,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          77,
+          75,
+          60,
+          64
+        ],
+        "sha256": "dce52613d40d2e86d93ab7950896c891ab80bc7fd54cd567f2f6f698cfb36237"
+      }
+    },
+    "resolve": [
+      77,
+      75,
+      60,
+      64
+    ],
+    "resource_guard": [
+      2692356,
+      4134,
+      7
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 3,
+    "rep": 0,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              79,
+              113,
+              59,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.30980393290519714,
+              0.4431372582912445,
+              0.23137255012989044,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          34,
+          45,
+          38,
+          64
+        ],
+        "sha256": "5d5ee28bb10050f67c0bff34915fd71bac726666dead835a4b8a97e371322e8b"
+      }
+    },
+    "resolve": [
+      34,
+      45,
+      38,
+      64
+    ],
+    "resource_guard": [
+      2727516,
+      4140,
+      5
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 0,
+    "rep": 1,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              220,
+              134,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.8627451062202454,
+              0.5254902243614197,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          74,
+          72,
+          57,
+          64
+        ],
+        "sha256": "b5362b37c7e7bc70ecd0c1fb39e31d0fda9d9346cd4471a30d3240c8e043b41d"
+      }
+    },
+    "resolve": [
+      74,
+      72,
+      57,
+      64
+    ],
+    "resource_guard": [
+      2593420,
+      4222,
+      5
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 1,
+    "rep": 1,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              247,
+              227,
+              141,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9686274528503418,
+              0.8901960849761963,
+              0.5529412031173706,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          76,
+          74,
+          58,
+          64
+        ],
+        "sha256": "c3ff0b5f5cbe76bb3ea8b8d63129ea5b4548033e1cc1be830689722ecf7cfac5"
+      }
+    },
+    "resolve": [
+      76,
+      74,
+      58,
+      64
+    ],
+    "resource_guard": [
+      2671416,
+      4222,
+      32
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 2,
+    "rep": 1,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              250,
+              232,
+              146,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9803921580314636,
+              0.9098039269447327,
+              0.572549045085907,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          77,
+          75,
+          60,
+          64
+        ],
+        "sha256": "dce52613d40d2e86d93ab7950896c891ab80bc7fd54cd567f2f6f698cfb36237"
+      }
+    },
+    "resolve": [
+      77,
+      75,
+      60,
+      64
+    ],
+    "resource_guard": [
+      2432444,
+      4222,
+      6
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 3,
+    "rep": 1,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              79,
+              113,
+              59,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.30980393290519714,
+              0.4431372582912445,
+              0.23137255012989044,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          34,
+          45,
+          38,
+          64
+        ],
+        "sha256": "5d5ee28bb10050f67c0bff34915fd71bac726666dead835a4b8a97e371322e8b"
+      }
+    },
+    "resolve": [
+      34,
+      45,
+      38,
+      64
+    ],
+    "resource_guard": [
+      2613948,
+      4228,
+      31
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 0,
+    "rep": 2,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              241,
+              220,
+              134,
+              255
+            ],
+            "depth": 0.9953117966651917,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9450980424880981,
+              0.8627451062202454,
+              0.5254902243614197,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          74,
+          72,
+          57,
+          64
+        ],
+        "sha256": "b5362b37c7e7bc70ecd0c1fb39e31d0fda9d9346cd4471a30d3240c8e043b41d"
+      }
+    },
+    "resolve": [
+      74,
+      72,
+      57,
+      64
+    ],
+    "resource_guard": [
+      2772792,
+      4269,
+      23
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=1 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 1,
+    "rep": 2,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              247,
+              227,
+              141,
+              255
+            ],
+            "depth": 0.9953159093856812,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9686274528503418,
+              0.8901960849761963,
+              0.5529412031173706,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          76,
+          74,
+          58,
+          64
+        ],
+        "sha256": "c3ff0b5f5cbe76bb3ea8b8d63129ea5b4548033e1cc1be830689722ecf7cfac5"
+      }
+    },
+    "resolve": [
+      76,
+      74,
+      58,
+      64
+    ],
+    "resource_guard": [
+      2719036,
+      4269,
+      14
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=2 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 2,
+    "rep": 2,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              250,
+              232,
+              146,
+              255
+            ],
+            "depth": 0.9953103065490723,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.9803921580314636,
+              0.9098039269447327,
+              0.572549045085907,
+              1.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          77,
+          75,
+          60,
+          64
+        ],
+        "sha256": "dce52613d40d2e86d93ab7950896c891ab80bc7fd54cd567f2f6f698cfb36237"
+      }
+    },
+    "resolve": [
+      77,
+      75,
+      60,
+      64
+    ],
+    "resource_guard": [
+      2721132,
+      4269,
+      5
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  },
+  {
+    "q": 3,
+    "rep": 2,
+    "shader_runtime_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "dll": {
+      "dll": "935df61ce6eb362f065a65770a108f13746ba4947cdcef525560745265846e91",
+      "dll_source": "e8b928aed25e279c4a70adec821ea1771adcc1efc85029022ed7835c44bdd066",
+      "historical_dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+      "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+      "mapping": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28"
+    },
+    "scene": "keep:98,111,112",
+    "series": {
+      "independent": {
+        "samples": [
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.125,
+              -0.375
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              0.375,
+              -0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              19,
+              23,
+              31,
+              0
+            ],
+            "depth": 1.0,
+            "offset": [
+              -0.375,
+              0.125
+            ],
+            "coverage_proxy": 0,
+            "rgba_load_float": [
+              0.07450980693101883,
+              0.09019608050584793,
+              0.12156862765550613,
+              0.0
+            ]
+          },
+          {
+            "rgba": [
+              79,
+              113,
+              59,
+              255
+            ],
+            "depth": 0.9951275587081909,
+            "offset": [
+              0.125,
+              0.375
+            ],
+            "coverage_proxy": 255,
+            "rgba_load_float": [
+              0.30980393290519714,
+              0.4431372582912445,
+              0.23137255012989044,
+              1.0
+            ]
+          }
+        ],
+        "resolve_lut": [
+          34,
+          45,
+          38,
+          64
+        ],
+        "sha256": "5d5ee28bb10050f67c0bff34915fd71bac726666dead835a4b8a97e371322e8b"
+      }
+    },
+    "resolve": [
+      34,
+      45,
+      38,
+      64
+    ],
+    "resource_guard": [
+      2741872,
+      4269,
+      5
+    ],
+    "commands": [
+      "[qa-state] tick=1 node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+      "[qa-state] tick=1 node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=8 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+      "[qa-draw] dex=10 tick=1 node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 32 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "mask_held": true,
+    "retained_equal": false
+  }
+]
