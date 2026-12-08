@@ -1,0 +1,55 @@
+{
+  "baseline_main": "44ad33897c141624056b5b4473e1363a742b2eb9",
+  "species": "010",
+  "viability": "PARTIAL",
+  "executions_new": 0,
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010.md": {
+      "bytes": 11837,
+      "sha256": "1efca437d80a525f52f2763f3bccd27a61594993ea1fbb2cfd60bdfcefdd752f"
+    }
+  },
+  "sources": {
+    "BRIDGE/CURRENT_CONTEXT.md": {
+      "sha256": "9bc95f4c4fcd8a1b9853fd4452d88728e5de127df3f512bba8017f7b643bfc31",
+      "commit": "44ad33897c141624056b5b4473e1363a742b2eb9"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_PROPUESTA_TECNICA_010_011.md": {
+      "sha256": "e98eaabba97d438fe801a314414ce6eeb6aa93c64aea266e6968ec977328b272",
+      "commit": "75ac60f689ba24495ff0b1d10ccef692a703012c"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A0_FASE_1_010_011.md": {
+      "sha256": "c03791e09a0cdbb4915f11f32d1ef9c1ef0755d4c068148d038e89387b684efa",
+      "commit": "3ae7a8d2993f95703c8768d22b2d7761a20ae52b"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A0_FASE_1_010_011/Recibo.json": {
+      "sha256": "03573f7eb4cd5df0283d1dd6467da56c3e5e7b5d4123858b696de40339732ae0",
+      "commit": "3ae7a8d2993f95703c8768d22b2d7761a20ae52b"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D/Focal-010.json": {
+      "sha256": "9b96f297c694ad727925b50f96fcb7c98dc294847db2d6a4a4df27c5a9c04fc9",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_03/OM-Results-Full.json": {
+      "sha256": "6978d6d653f29f4dc0e64e2860c8b61b4260bbb1b0f2752a11db6ff6892aa106",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_03/build_om04.py": {
+      "sha256": "f251865f9f0b97c5d7cf012ec21aca15e83429d88711e43e85a8113b12092a4b",
+      "commit": "29c94cbe0dbc74a0833640a38cbb11f5933b4ef0"
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D/range_0005d.py": {
+      "sha256": "969ed410d53bf748ee2643b6823e42ebda35f77ffa1359caf2d1800f7c8d780f",
+      "commit": "f5a9323b9920c40e2d8240c41800704d5375b4fd"
+    }
+  },
+  "local_pins_only": {
+    "native_audit.cpp": "ae55e32394e831fe9816c60f15e131bcbbb3fbe76a79de02c4f9e69464effda0",
+    "audit.dll": "2b02d2e2986e0746766934395125d97939918e3d4159655fd8d0533b10b200f8",
+    "bio_shader.hpp": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+    "offline_disassembly_sha256": "7bf6f53fdcd69352ba44fb31ad6001385808a15156ee4c7502ca96848bb7d2ec",
+    "offline_receipt_sha256": "2619f9893c26b8473265f2483e02d156b621ba78499a22e138918dda30dde9c3",
+    "offline_reconstruction_and_34_OM_create_blob_sha256": "3351b1c4c3906989d89ac92ef2836ed649fdab9f95a5713979f65a53262809c3",
+    "historical_Full_bound_PS_blob_observed": false
+  }
+}
