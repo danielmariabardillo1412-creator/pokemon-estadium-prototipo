@@ -6,6 +6,14 @@
 
 ## Estado actual y prioridad
 
+## Compuerta de equivalencia histórica de Caterpie 010: PARTIAL
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_COMPUERTA_HISTORICA_010.md) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_COMPUERTA_HISTORICA_010/MANIFEST.json). Publicación verificada byte a byte en `29db50696e8a3a4d5fbef5646d1a8b629d3180e4`.
+
+El Full de Range-010 y el control experimental OM reproducen las cuatro muestras focales, pero el DXBC conocido fue registrado al crear el PS en OM010, no al ligarlo a los draws del Full histórico. La etiqueta MRT solo identificaría directamente al escritor de la ejecución instrumentada. La recomendación anterior de piloto queda subordinada a esta compuerta: primero localizar y autenticar una captura o traza original del Full, sin replay. **Piloto NO AUTORIZADO**; no hubo ensayos, no se consultó evidencia privada y 0005D continúa abierta.
+
+
+
 ## Revisión documental de la sonda de Caterpie — PARTIAL
 
 [Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_REVISION_NEUTRALIDAD_010/MANIFEST.json). Archivos verificados byte a byte en `916e1396bf1a8d6d29b33d0dbde6283ad8540fd2`. El PS histórico del banco ya evalúa por muestra y usa `SV_SampleIndex`. Una única etiqueta MRT en la misma invocación podría identificar la escritura aceptada; la neutralidad de RT0 sigue sin medir y `SV_Coverage` de entrada no demuestra que la muestra pase profundidad.
