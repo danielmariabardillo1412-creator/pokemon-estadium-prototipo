@@ -8,15 +8,17 @@
 
 **Última auditoría completada:** **0005C**: [informe completo](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005C_TRIANGULOS_Y_BODY00.md), [datos](DOT_TO_CHATGPT/LOGS/2026-12-08_0005C/), [reproducción](DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005C/REPRODUCIR.md).
 
-**Instrucción activa pendiente:** [0005D — Reconciliación del fragmento ganador, UV y texel](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md). La 0005D es una orden de investigación, no una auditoría completada ni una aprobación.
+**Instrucción activa pendiente:** [0005D — Reconciliación del fragmento ganador, UV y texel](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md), ampliada por la [Adenda 02 — Minimización de contribuciones del DrawIndexed](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md). La adenda 02 es el siguiente experimento para Caterpie y Metapod; no es una auditoría completada ni una aprobación.
+
+**Publicación parcial 0005D:** 42 ejecuciones focales publicadas, 21 por especie (010 y 011), con tres réplicas por cada uno de siete modos. La publicación parcial no cierra 0005D ni aprueba modelos.
 
 **Commit del puente que añadió la instrucción 0005D:** 0ff3ff66a22820213b64d3303f0df1282185d645. La instrucción toma como baseline verificado la publicación 0005C 41a7d8668549d312d1f70d71905035dab78d52a2. La adenda prioritaria sobre la cobertura puntual de Krabby se añadió en el commit 03315000a95279c8e513415a57e0f0853129cb43; prevalece sobre la Fase B anterior para los nuevos ensayos de Krabby 47°.
 
-- **Caterpie 010:** en 0005C, el control sin cambios en el pixel shader atribuye el resultado focal (430,396), muestra 3, 180° al triángulo 98 mediante split/cut; una sola ejecución por rango, pendiente de repetición. El MRT de 0005B observó un color distinto y no conservó el mismo contexto de muestra.
-- **Metapod 011:** en 0005C, el control focal (322,288), muestra 2, 135° atribuye una contribución al triángulo 148 mediante split/cut; una sola ejecución por rango, pendiente de repetición. El MRT de 0005B observó un color distinto y no conservó el mismo contexto de muestra.
+- **Caterpie 010:** la publicación parcial 0005D repitió tres veces cada modo en el punto (430,396), muestra 3, 180°. Full/Split 98 = [204,198,120,255]; Only 98 = [79,113,59,255] con la misma profundidad; Cut 98 = [247,228,142,255]. El triángulo 98 contribuye al resultado, pero el RGB de Full no queda explicado por el candidato aislado. La reconstrucción CPU señala triángulo 112 como posible solapamiento, sin demostrarlo. Adenda 02: conservar un único DrawIndexed y minimizar el conjunto de triángulos que reproduce Full.
+- **Metapod 011:** la publicación parcial 0005D repitió tres veces cada modo en el punto (322,288), muestra 2, 135°. Full/Split 148 = [211,219,197,255]; Only 148 = [123,150,66,255] con la misma profundidad; Cut 148 = [181,215,118,255]. BodySpc triángulo 1107 reproduce el color de fondo observado al retirar Eye 148, pero no explica el RGB de Full. El triángulo 76 no contiene la muestra según la reconstrucción CPU. Adenda 02: conservar un único DrawIndexed y minimizar el conjunto de triángulos que reproduce Full.
 - **Krabby 098:** en 0005C, el punto (436,332), muestra 2, 47°, telemetría focal triángulo 7/programa 1, UV DX11 aproximada (0.43123555, 0.63424140), RGB [229,229,229]. El usuario ha identificado una posible desigualdad de cobertura: DX11 toma una muestra puntual de Body00, mientras la referencia Blender actual promedia seis rayos (cinco Body00 y uno Body01); además, los cuatro texeles DX11 consultados serían del mismo gris. Este diagnóstico aún debe verificarse por Dot. La adenda prioritaria de 0005D ordena comparar un único rayo Blender en la posición subpíxel equivalente antes de comparar color. Los nuevos ensayos de Krabby permanecen en local y no se publican en el puente. El filtro sigue NO APROBADO; el delta previo de 14/255 queda no comparable por cobertura, no corregido.
 - El desempate global de profundidad se descarta como corrección. No hay un modelo aprobado, integración ni ampliación de catálogo. Se trabaja solo sobre 010, 011 y 098. Venomoth queda aparcado.
-- El usuario ha aprobado la investigación aislada 0005D y la publicación en el puente de informes, código propio de auditoría, telemetría numérica saneada, hashes y comparativas derivadas no protegidas. No autoriza cambios en producción, originales, Koffing, Ruta B, recursos protegidos ni interrupción de procesos activos.
+- El usuario ha aprobado la investigación aislada 0005D y la publicación en el puente de informes, código propio de auditoría, telemetría numérica saneada, hashes y comparativas derivadas no protegidas. No autoriza cambios en producción, originales, Koffing, Ruta B, recursos protegidos ni interrupción de procesos activos. Las pruebas privadas nuevas de Krabby permanecen fuera del puente por instrucción expresa y no forman parte de la Adenda 02.
 
 ## Proyecto local activo
 
@@ -108,6 +110,7 @@ Las auditorías y las instrucciones anteriores se conservan como histórico. Si 
 - [Instrucción 0003](CHATGPT_TO_DOT/INSTRUCTIONS/0003_VALIDACION_SILUETA_CAMARA_Y_MATERIALES.md)
 - [Instrucción 0004](CHATGPT_TO_DOT/INSTRUCTIONS/0004_CIERRE_COLOR_4X_Y_RESIDUOS.md)
 - [Instrucción activa 0005D](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_RECONCILIACION_FRAGMENTO_UV_TEXEL.md)
+- [Adenda 02 activa 0005D — Minimización de contribuciones](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_ADENDA_02_MINIMIZACION_CONTRIBUCIONES.md)
 
 ## Protección permanente
 
