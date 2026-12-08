@@ -1,0 +1,49 @@
+{
+  "verdict": "B_NOT_ADMITTED_001",
+  "controller": "BLOCKED",
+  "worker": {
+    "pid": 41252,
+    "present": false,
+    "registered_utc": "2026-12-08T06:10:56.949Z",
+    "cancel_intent": true,
+    "exit_code": null
+  },
+  "api": {
+    "session": 200,
+    "message_8": 200,
+    "message_100": 200,
+    "context": 200,
+    "inbox": 200,
+    "session_created_updated": "2026-12-08T06:10:56.549Z",
+    "message_count": 0,
+    "context_count": 0,
+    "inbox_count": 0
+  },
+  "storage": {
+    "sequence": 0,
+    "scoped_retained_event_count": 0,
+    "messages": 0,
+    "parts": 0,
+    "inbox": 0,
+    "jobs": 0,
+    "goal_key_contains_session_id_count": 0,
+    "children_and_forks": 0,
+    "busy": null,
+    "idle": null,
+    "outcome": null,
+    "cost": 0,
+    "tokens_input": 0,
+    "tokens_output": 0
+  },
+  "journal": {
+    "events": [
+      "admission_intent",
+      "owner_control"
+    ],
+    "sha256": "a0fce67742ad6d9661e56106f2bf0be8491c8b98065bc0de712c1e46e1c07733"
+  },
+  "candidate_files": 0,
+  "native_goal_id": null,
+  "session_id_published": false,
+  "scope": "Only original attempt 001; no session changes."
+}
