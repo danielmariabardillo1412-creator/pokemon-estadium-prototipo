@@ -6,7 +6,15 @@
 
 ## Estado actual y prioridad
 
-## A2 en cola — reconstrucción estática shader → DrawIndexed de Caterpie 010
+## A2 documental terminada — PARTIAL_STATIC_PATH / RUNTIME_BINDING_NOT_PROVEN
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010.md) · [Inventario y 18 filas de draw](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010/Inventario.json) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010/MANIFEST.json). Verificados byte a byte en `d9fb844edf7a3dd5e64c57d9240029961ca1795f`.
+
+Los tres Full conservan el mismo EXE/DLL fijado por sus recibos. `PS_QA_Sample` es el shader previsto para los seis draws; el literal HLSL es idéntico en Range-010 y los controles, pero los DXBC conocidos son posteriores y no prueban qué bytecode y objeto quedaron ligados en la ejecución histórica. Falta la cadena DXBC → objeto PS → PSSetShader/contexto → DrawIndexed/RT0. Con los artefactos disponibles, no cabe atribuir el RGB histórico; no repetir A1 (`NOT_FOUND_IN_SEARCHED_SCOPE`) sin pista concreta.
+
+No se repitió A1 ni se accedió a Krabby/Adendas 07–08. Sin ejecución de binarios, GPU, replay, build, compilación, nuevo DXBC, Blender, render ni ensayo. **Piloto MRT NO AUTORIZADO; 0005D abierta; ningún modelo aprobado.**
+
+## Instrucción A2 y alcance documental (histórico)
 
 **Instrucción publicada en main:** [0005D A2 — Reconstrucción estática de la ruta Pixel Shader → DrawIndexed de Caterpie 010](CHATGPT_TO_DOT/INSTRUCTIONS/0005D_A2_RECONSTRUCCION_ESTATICA_SHADER_DRAW_010.md), commit `88661019b5f46024dd933c840bb87380a1af0541`.
 
