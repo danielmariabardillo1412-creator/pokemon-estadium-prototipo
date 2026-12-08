@@ -1,3 +1,7 @@
+## 2026-12-08 · Caterpie 010 intento 002: propuesta documental verificada
+
+OpenCode terminó la misión admitida en 20 min 22 s, mismo Goal y sin trabajos pendientes. Los cinco documentos, la revisión independiente, el recibo y los hashes del [paquete publicado](https://github.com/danielmariabardillo1412-creator/pokemon-estadium-prototipo/commit/011c366738325083c6bf6dc76c07f2ce46562874) se cotejaron desde GitHub. PASS documental, PARTIAL técnico: no hay parche, prueba gráfica, atribución del RGB histórico ni corrección aprobada. El piloto MRT sigue NO AUTORIZADO y 0005D abierta. Continúa por separado la revisión de evidencias existentes sobre materiales, sin abrir otro Goal, ejecutar ensayos gráficos ni tocar producción.
+
 ## Caterpie 010 · 002 ADMITIDO por Goal/API
 
 [Recibo saneado](DOT_TO_CHATGPT/REPORTS/2026-12-08_CATERPIE_010_ATTEMPT_002_ADMITTED.md), verificado en `d7f44c16a65cc28a543c59aea6d8f8d8443dfdb9`. Un solo Goal en la sesión existente; HTTP 204, Goal activo, mensaje correspondiente e inicio de ejecución confirmados. MiMo Free, sin cambio de modelo ni reenvío. Dot supervisa. Plazo original intacto, corte puntual local preparado. No es una entrega aprobada. Piloto MRT **NO AUTORIZADO**; 0005D abierta.
