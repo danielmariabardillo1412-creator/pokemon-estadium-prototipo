@@ -1,3 +1,11 @@
+## Operación OpenCode 10 h V5 — C: continuidad real no demostrada
+
+[Informe](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_OPENCODE_10H_V5_CONTINUIDAD_GOAL.md) · [Matriz](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V5_TEST_MATRIX.md) · [Hashes](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V5_MANIFEST.json), verificados desde GitHub byte a byte en `29162afd31469b5bc86d2b0f0221979c7ae9de72`.
+
+El binario instalado indica estáticamente que cambiar modelo no arranca una generación y que un fallo terminal pausa el Goal activo. `goal resume` conserva su ID si está pausado; reenviar el objetivo como texto crea otro ID aunque conserve la sesión. Prueba real no ejecutada: no hay Windows desechable con aislamiento verificable disponible. El diario del 7 no es un control de solo cambio. V4 sin activar, Caterpie en pausa, plazo y procesos intactos. Piloto MRT **NO AUTORIZADO**; 0005D abierta. Cualquier ensayo nuevo requiere autorización.
+
+Lo siguiente se conserva como histórico.
+
 ## Operación OpenCode 10 h V4 — PASS_SIMULATED; activación no autorizada
 
 [Informe Goal/API](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_OPENCODE_10H_V4_GOAL_API.md) · [Matriz](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V4_TEST_MATRIX.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V4_MANIFEST.json), verificados desde GitHub byte a byte en `4f6f43973510d2b205029b1f8022986abfc34e81`.
