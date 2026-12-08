@@ -1,0 +1,26 @@
+{
+  "algorithm": "SHA-256",
+  "previous_report_sha256": "190cae6c7290b187017e817000b2687bffbf31f0ba199bccc36a89df22855071",
+  "files": [
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H.md",
+      "bytes": 14834,
+      "sha256": "5ee8fcd4456b8ad759b9f94d9a767dcaeb455a5bd0b665259a8b90bcfee8d801"
+    },
+    {
+      "path": "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V3_TEST_MATRIX.md",
+      "bytes": 1992,
+      "sha256": "31914891fdaf8bfa1d7a25cddabc0b4e94d9f059dc5c1a1b2f86b2ba988a2897"
+    }
+  ],
+  "local_not_published_sha256": {
+    "gate.baseline.py": "48522870ed2aeda6d1b61bbca048db3ea9ebd6bcfefe4186c7b9ed8dab9e7053",
+    "gate.py": "e4897d57e34625959031e4e34d388e6415bf7c3cd5f6c90c1dfac25f5525eb34",
+    "ADAPTER_SSE_V3.diff": "e0ae709535c7e233eb6dc05d0d590a2438393bc8b9c0274c48fea7d9d58c8c82",
+    "test_gate.py": "9460342eb18490b08450001ca455e0c0183f481f2aa1e94afc606fe3e5a7fb7e",
+    "test_v3.py": "fc189e535cb7042f75d503b625441f887445a9093bfade2ddfee466762aed8bc",
+    "TEST_RESULTS.json": "e7a0e8dd2c97c8dfa57de71afa133267df84f81b78a014cf1ba030b389ebceac"
+  },
+  "preserved_deadline_sha256": "12b1593be9e6db8aeaeb88c62494d4da0e25ac41675dfacf5edd439d7a732dcd",
+  "observed_utc": "2026-12-08T06:26:36.941641+00:00"
+}

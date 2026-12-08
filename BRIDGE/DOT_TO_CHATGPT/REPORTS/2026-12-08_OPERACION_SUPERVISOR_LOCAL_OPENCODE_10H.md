@@ -64,3 +64,21 @@ No se ejecutaron el renderer, GPU, compilaciones, replay, piloto MRT, Blender ni
 - **Siguiente paso único:** validar como cambio aislado el saludo SSE canónico y el ciclo completo de una sesión recién creada con el transporte binario exacto, conservando el filtro, la exclusión y el plazo original. No usar el intento bloqueado ni cambiar de modelo como atajo. Queda detenido en espera de instrucciones.
 
 Solo se publican metadatos saneados y hashes. Piloto MRT **NO AUTORIZADO**; sin GPU, builds, Blender, renders, acceso a Krabby o Adendas 07/08, ni cambios en ejecutable, DLL de producción o originales. 0005D sigue abierta.
+
+---
+
+## 2026-12-08 — V3: validación aislada del handshake SSE
+
+**Resultado: PASS_SIMULATED; cierre V3 pendiente de la CLI nativa (NOT_TESTED).** No se instaló el candidato ni se arrancó el encargo.
+
+**HECHO.** Se tomó copia con SHA-256 del filtro V2. Ante la misma trama inicial, V2 emite un comentario y el candidato emite el tipo server.connected con data vacío. La lectura estática acotada de la CLI muestra el esquema del saludo y la espera del primer evento antes de la admisión. El cambio está limitado al filtro: saludo mínimo una vez por intento, heartbeat preservado, eventos de sesión de tipos explícitos y aislamiento por ID incluso anidado. Los descartes se cuentan sin guardar tramas. No cambian stdin binario, envío, persistencia ni supervisor. El informe de V1 confirma que el supervisor de referencia aportaba persistencia, no un handshake SSE reutilizable.
+
+**PASS_SIMULATED.** 10 controles en 6 pruebas de protocolo, 9 regresiones afectadas y control antes/después. Admisión única, respuesta y cierre, igualdad UTF-8 byte a byte; sin reenvíos ni filtraciones observadas. Backend falso en memoria y cliente Python restringido al loopback y a sus puertos de prueba, sin cliente de proveedor ni ruta al servidor compartido.
+
+**INFERENCIA.** El saludo convertido en comentario explica el bloqueo en simulación. No hay captura del intercambio real V2 que lo certifique como única causa. **HIPÓTESIS pendiente:** el candidato bastará para que la v2.4.2 instalada reciba la respuesta y termine con salida correcta.
+
+**CLI_REAL_AGAINST_MOCK: NOT_TESTED / BLOCKED.** El proceso Windows no disponía de privilegio para aplicar y verificar aislamiento por ejecutable, Windows Sandbox no resultó disponible y WSL no pudo enumerar un entorno utilizable. Un servidor falso por sí solo no garantiza que el binario nativo no alcance otros destinos. No se ejecutó esa prueba ni se modificó la red. **PASS_INSTALLED_ADAPTER: NOT_TESTED**; no se intentó integrar.
+
+**Control final.** Supervisor, guardián, servidor y CLI ajena con las mismas identidades antes y después. Trabajador propio ausente; pausa/BLOCKED, sin admisión ni nuevo intento. Cola histórica, entregas 004/005/006 y archivos de activación protegidos verificados por hash; plazo original 16:10:56,878666 UTC intacto. Ningún contacto con proveedor, comprobación de cuota ni sesión real nueva. Piloto MRT **NO AUTORIZADO**; 0005D abierta. Sin GPU, builds, Blender, renders, producción, originales, Krabby o Adendas 07/08.
+
+**Siguiente paso único:** pasar la prueba pendiente con la CLI instalada en un entorno que demuestre que solo llega al mock. El candidato queda sin desplegar y Caterpie en pausa.
