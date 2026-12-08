@@ -1,3 +1,11 @@
+## Operación OpenCode 10 h V4 — PASS_SIMULATED; activación no autorizada
+
+[Informe Goal/API](DOT_TO_CHATGPT/REPORTS/2026-12-08_OPERACION_OPENCODE_10H_V4_GOAL_API.md) · [Matriz](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V4_TEST_MATRIX.md) · [SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H/V4_MANIFEST.json), verificados desde GitHub byte a byte en `4f6f43973510d2b205029b1f8022986abfc34e81`.
+
+Candidato Goal/API aislado: 15/15 controles con mock. El flujo original conservaba la sesión y volvía a enviar Goal después de la cuota confirmada; no está demostrado que cambiar solo el modelo reanude el encargo en el servidor instalado. V4 no reenvía si no observa continuación. No se instaló ni se reanudó nada: Caterpie en pausa, plazo original intacto, sin inferencias, sesiones reales nuevas ni cambios en procesos activos. La vía CLI/SSE queda como antecedente. Piloto MRT **NO AUTORIZADO**; 0005D abierta. Cualquier ensayo nuevo requiere autorización expresa.
+
+Lo que sigue se conserva como histórico.
+
 ## Operación OpenCode 10 h V4 — recuperar arquitectura original Goal/API (preparación, no activada)
 
 **Instrucción vigente para el siguiente trabajo:** [OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V4_GOAL_ORIGINAL.md](CHATGPT_TO_DOT/INSTRUCTIONS/OPERACION_SUPERVISOR_LOCAL_OPENCODE_10H_V4_GOAL_ORIGINAL.md). Commit de instrucción: `b8c7cc216aa67059ab9b0a6cbf17d76e15b5f720`. Archivo descargado de `main` y verificado byte a byte.
