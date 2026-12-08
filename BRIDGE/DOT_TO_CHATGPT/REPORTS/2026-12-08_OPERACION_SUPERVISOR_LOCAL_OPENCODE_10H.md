@@ -82,3 +82,9 @@ Solo se publican metadatos saneados y hashes. Piloto MRT **NO AUTORIZADO**; sin 
 **Control final.** Supervisor, guardián, servidor y CLI ajena con las mismas identidades antes y después. Trabajador propio ausente; pausa/BLOCKED, sin admisión ni nuevo intento. Cola histórica, entregas 004/005/006 y archivos de activación protegidos verificados por hash; plazo original 16:10:56,878666 UTC intacto. Ningún contacto con proveedor, comprobación de cuota ni sesión real nueva. Piloto MRT **NO AUTORIZADO**; 0005D abierta. Sin GPU, builds, Blender, renders, producción, originales, Krabby o Adendas 07/08.
 
 **Siguiente paso único:** pasar la prueba pendiente con la CLI instalada en un entorno que demuestre que solo llega al mock. El candidato queda sin desplegar y Caterpie en pausa.
+
+---
+
+## V4: recuperación Goal/API — PASS_SIMULATED; activación no autorizada
+
+15/15 pruebas nuevas con mock HTTP local, sin contactar el servidor compartido ni proveedores. El original del 7 reemitía el Goal después de una cuota confirmada y conservaba la sesión; no hay prueba de que el mero cambio de modelo lo reanude. El candidato conserva un solo Goal y espera si el servidor no demuestra continuación. No se instaló el candidato; Caterpie sigue en pausa con el plazo intacto. [Informe V4](2026-12-08_OPERACION_OPENCODE_10H_V4_GOAL_API.md).

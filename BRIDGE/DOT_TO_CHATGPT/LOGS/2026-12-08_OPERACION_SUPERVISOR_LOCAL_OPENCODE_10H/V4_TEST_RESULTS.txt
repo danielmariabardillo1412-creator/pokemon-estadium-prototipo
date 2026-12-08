@@ -1,0 +1,20 @@
+test_01_session_persisted (test_goal_v4.Tests.test_01_session_persisted) ... ok
+test_02_single_exact_goal (test_goal_v4.Tests.test_02_single_exact_goal) ... ok
+test_03_http_not_busy (test_goal_v4.Tests.test_03_http_not_busy) ... ok
+test_04_mimo_to_deepseek (test_goal_v4.Tests.test_04_mimo_to_deepseek) ... ok
+test_05_switch_readback_required (test_goal_v4.Tests.test_05_switch_readback_required) ... ok
+test_06_three_rotations (test_goal_v4.Tests.test_06_three_rotations) ... ok
+test_07_goal_and_checkpoint_retained (test_goal_v4.Tests.test_07_goal_and_checkpoint_retained) ... ok
+test_08_non_quota_errors (test_goal_v4.Tests.test_08_non_quota_errors) ... ok
+test_09_all_cooldown (test_goal_v4.Tests.test_09_all_cooldown) ... ok
+test_10_uncertain_admission (test_goal_v4.Tests.test_10_uncertain_admission) ... ok
+test_11_restart_and_ambiguous_creation (test_goal_v4.Tests.test_11_restart_and_ambiguous_creation) ... ok
+test_12_lease_atomic_legacy_preservation (test_goal_v4.Tests.test_12_lease_atomic_legacy_preservation) ... ok
+test_13_server_without_resume_must_not_resend (test_goal_v4.Tests.test_13_server_without_resume_must_not_resend) ... ok
+test_14_deadline_immutable_and_pause_zero_calls (test_goal_v4.Tests.test_14_deadline_immutable_and_pause_zero_calls) ... ok
+test_15_cost_rejected (test_goal_v4.Tests.test_15_cost_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.940s
+
+OK

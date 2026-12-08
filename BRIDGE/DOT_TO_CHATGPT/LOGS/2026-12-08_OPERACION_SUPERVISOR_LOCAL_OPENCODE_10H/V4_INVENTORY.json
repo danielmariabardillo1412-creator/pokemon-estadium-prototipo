@@ -1,0 +1,135 @@
+{
+  "bridge_main": "29463c76fb222f007c017235ce584f6028da5fee",
+  "task": "Running before and after",
+  "processes": [
+    {
+      "role": "guardian",
+      "pid": 26464,
+      "parent": 2576,
+      "created_utc": "2026-12-07T13:24:51.910391Z"
+    },
+    {
+      "role": "supervisor",
+      "pid": 33828,
+      "parent": 26464,
+      "created_utc": "2026-12-08T06:09:57.926751Z"
+    },
+    {
+      "role": "Stadium server",
+      "pid": 26376,
+      "parent": 42084,
+      "created_utc": "2026-12-07T04:29:11.116511Z",
+      "file_version": "1.4.4"
+    },
+    {
+      "role": "unrelated OpenCode server",
+      "pid": 18796,
+      "parent": 42764,
+      "created_utc": "2026-12-08T01:58:09.263587Z"
+    }
+  ],
+  "process_identities_stable": true,
+  "listener": "127.0.0.1:41687",
+  "named_mutexes_opened_for_observation_not_acquired": [
+    "guardian",
+    "supervisor"
+  ],
+  "legacy_queue_goal": null,
+  "owner_pause_marker_legacy": "absent",
+  "v2_control": "pause",
+  "v2_controller": "BLOCKED",
+  "worker": "absent",
+  "prior_deadline_utc": "2026-12-08T16:10:56.878666Z",
+  "protected": [
+    {
+      "file": "queue_guardian.py",
+      "before": "10939fc29c5757fdbc51c34b08ebe68f2e7bea09de707aefd4e96903648c8da3",
+      "after": "10939fc29c5757fdbc51c34b08ebe68f2e7bea09de707aefd4e96903648c8da3"
+    },
+    {
+      "file": "worker.py",
+      "before": "f614101a2bcd9e2cb09b53a4d884af1620e179014173bbe42c041dd74bc62b88",
+      "after": "f614101a2bcd9e2cb09b53a4d884af1620e179014173bbe42c041dd74bc62b88"
+    },
+    {
+      "file": "queue_supervisor.py",
+      "before": "925f62781d405a5bd974dd3e0be2f2812d88c223adde7dc07429c6388ebc5c0f",
+      "after": "925f62781d405a5bd974dd3e0be2f2812d88c223adde7dc07429c6388ebc5c0f"
+    },
+    {
+      "file": "legacy/queue_supervisor.py",
+      "before": "7f656d760582d64bd80d9751a5966fb141b854ffcc2866c04e6a385aaa35d1f2",
+      "after": "7f656d760582d64bd80d9751a5966fb141b854ffcc2866c04e6a385aaa35d1f2"
+    },
+    {
+      "file": "SUPERVISION_STADIUM.md",
+      "before": "5efd9b6c7e0e2ea656506bd8b8c11543af2c3d5ef307679dba57c1d754363f3c",
+      "after": "5efd9b6c7e0e2ea656506bd8b8c11543af2c3d5ef307679dba57c1d754363f3c"
+    },
+    {
+      "file": "Propuesta10H/core.py",
+      "before": "c27900558b6017f15e0cc44fef3704d73ca1d85512d261cb76d8fa642d16eb65",
+      "after": "c27900558b6017f15e0cc44fef3704d73ca1d85512d261cb76d8fa642d16eb65"
+    },
+    {
+      "file": "Propuesta10H/live_10h.py",
+      "before": "b1391f46757522ee54e895b80ccf34fb4da0883f38863bf9d978d2fc905f6b13",
+      "after": "b1391f46757522ee54e895b80ccf34fb4da0883f38863bf9d978d2fc905f6b13"
+    },
+    {
+      "file": "Propuesta10H/server_cli_transport.py",
+      "before": "60900745d7b9098bdb9d32d6d033a91e22b4c9c330a51af90d5dec15ad74ca6a",
+      "after": "60900745d7b9098bdb9d32d6d033a91e22b4c9c330a51af90d5dec15ad74ca6a"
+    },
+    {
+      "file": "profile/session.json",
+      "before": "84753c654a6d29db9df503c4b19bb3bddd2b91d66aabc185990a4c0cae4db6f2",
+      "after": "84753c654a6d29db9df503c4b19bb3bddd2b91d66aabc185990a4c0cae4db6f2"
+    },
+    {
+      "file": "profile/queue_v2.json",
+      "before": "99983ebdd385d4f99dea3d75310f4a44854e6a3dc4b365511f44afdc73882479",
+      "after": "99983ebdd385d4f99dea3d75310f4a44854e6a3dc4b365511f44afdc73882479"
+    },
+    {
+      "file": "profile/OWNER_PAUSE.json",
+      "before": null,
+      "after": null
+    },
+    {
+      "file": "logs/QueueLedger.jsonl",
+      "before": "821fe5fed0b6c4b390316a1c7404914d7a2cded0fd11148fb08417a8e852bf6e",
+      "after": "821fe5fed0b6c4b390316a1c7404914d7a2cded0fd11148fb08417a8e852bf6e"
+    },
+    {
+      "file": "Propuesta10H/Activation/deadline.json",
+      "before": "12b1593be9e6db8aeaeb88c62494d4da0e25ac41675dfacf5edd439d7a732dcd",
+      "after": "12b1593be9e6db8aeaeb88c62494d4da0e25ac41675dfacf5edd439d7a732dcd"
+    },
+    {
+      "file": "Propuesta10H/Activation/control.json",
+      "before": "91b0525c6bb69132607aa291311cefa5ede168048cb2829374147fc1135ecb47",
+      "after": "91b0525c6bb69132607aa291311cefa5ede168048cb2829374147fc1135ecb47"
+    },
+    {
+      "file": "Propuesta10H/Activation/run.json",
+      "before": "e94e55a4a61d5b8d82747268510c4d7a47d00c3f09fed255594e8aa82bde8d86",
+      "after": "e94e55a4a61d5b8d82747268510c4d7a47d00c3f09fed255594e8aa82bde8d86"
+    },
+    {
+      "file": "work/candidate/block_f/DELIVERY.json",
+      "before": "d6f6d5c470235b99d95ef2c86fb7d3da41cf13743468cacf6070bc7d567cf71d",
+      "after": "d6f6d5c470235b99d95ef2c86fb7d3da41cf13743468cacf6070bc7d567cf71d"
+    },
+    {
+      "file": "work/candidate/block_g/DELIVERY.json",
+      "before": "9a49c527a7f7ae98085c50fec1b8d60559f2e56397d63be5c9d43ae7858c2263",
+      "after": "9a49c527a7f7ae98085c50fec1b8d60559f2e56397d63be5c9d43ae7858c2263"
+    },
+    {
+      "file": "work/candidate/block_h/DELIVERY.json",
+      "before": "29e41c1cd9a194941c7bd983d88c4a19006357f110c46d2d4eb622b521b125ea",
+      "after": "29e41c1cd9a194941c7bd983d88c4a19006357f110c46d2d4eb622b521b125ea"
+    }
+  ]
+}
