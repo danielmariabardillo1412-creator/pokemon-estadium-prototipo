@@ -6,6 +6,12 @@
 
 ## Estado actual y prioridad
 
+## Propuesta técnica 010/011 — pendiente de autorización
+
+[Propuesta de atribución de Full y validación independiente](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_PROPUESTA_TECNICA_010_011.md) · [Manifiesto SHA-256](DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_PROPUESTA_010_011/MANIFEST.json). Ambos archivos verificados byte a byte en el commit `75ac60f689ba24495ff0b1d10ccef692a703012c`. Solo propuesta documental: no se ejecutaron ensayos, no se cambió producción ni se consultó evidencia privada.
+
+**Siguiente paso recomendado, aún sin autorización: solo A0.** Verificar si los recibos históricos bastan para recuperar Full en Caterpie (430,396) m3 y Metapod (322,288) m2, y solo si no bastan reproducir el control sin sonda (máximo tres réplicas por especie, en copia aislada). A1 (instrumentación) y B (validación independiente por vista/material) necesitan autorizaciones posteriores. La 0005D sigue abierta y ningún modelo está aprobado.
+
 ## Alcance confirmado por el propietario
 
 [Decisión y evaluación documental](DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_DECISION_ALCANCE_010_011.md). La evaluación actual solo incluye Caterpie (010) y Metapod (011): **PARTIAL, sin cierre técnico**. Quedan parciales la atribución de los dos controles de color históricos y la validación independiente de vistas, materiales y regresiones. El empate de Metapod (Adenda 08) permanece cerrado en su muestra.
