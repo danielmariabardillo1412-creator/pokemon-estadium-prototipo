@@ -1,0 +1,781 @@
+{
+  "010": {
+    "physical_xy": [
+      395.125,
+      124.625
+    ],
+    "sample": 2,
+    "pixel": [
+      395,
+      124
+    ],
+    "gpu": {
+      "x": 395,
+      "y": 124,
+      "sample": 2,
+      "rgba": [
+        238,
+        122,
+        71,
+        255
+      ],
+      "depth": 0.995611310005188,
+      "offset": [
+        -0.375,
+        0.125
+      ],
+      "baseline_rgba": [
+        238,
+        122,
+        71,
+        255
+      ],
+      "baseline_depth": 0.995611310005188,
+      "neutral": true,
+      "side": {
+        "id": [
+          32.0,
+          4.0,
+          2.0,
+          7.0
+        ],
+        "uv": [
+          0.8367547988891602,
+          0.9393138885498047,
+          0.5816226005554199,
+          0.9393138885498047
+        ],
+        "derivatives": [
+          -0.000489354133605957,
+          -0.004075825214385986,
+          -0.0029189586639404297,
+          -0.0022662878036499023
+        ],
+        "sample_before_manual_decode": [
+          0.9333333373069763,
+          0.47843137383461,
+          0.27843138575553894,
+          1.0
+        ],
+        "sample_decoded": [
+          0.8549927473068237,
+          0.1946178525686264,
+          0.06301004439592361,
+          1.0
+        ],
+        "material_base": [
+          0.8549927473068237,
+          0.1946178525686264,
+          0.06301004439592361,
+          1.0
+        ],
+        "fragment_depth_lod_uv1": [
+          0.9956093430519104,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "draws": [
+      {
+        "order": 0,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 0,
+        "material": "BodyVco00",
+        "program": 5,
+        "index_count": 1272,
+        "index_accessor": 8,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "d3b366f2de7583d155add21fc09d09257de8a56c85e8486e50778317c4718c71",
+        "hits": []
+      },
+      {
+        "order": 1,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 1,
+        "material": "BodySpc",
+        "program": 4,
+        "index_count": 708,
+        "index_accessor": 17,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "cd71642c0a1d5980ad76250579cb31cad07545fc9120582b088f7588a7b57747",
+        "hits": [
+          {
+            "triangle_local": 32,
+            "triplet_local": [
+              36,
+              46,
+              37
+            ],
+            "draw_order": 1,
+            "edge_unsnapped": [
+              2.4745326351101937,
+              0.7896975993047951,
+              10.639442889392852
+            ],
+            "edge_diff_24_8": [
+              2.4866180419921875,
+              0.78607177734375,
+              10.634628295898438
+            ],
+            "top_left": [
+              true,
+              false,
+              false
+            ],
+            "inside_float": true,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              0.17797689956281756,
+              0.05679776791879284,
+              0.7652253325183896
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9956113627574783,
+            "depth_24_8": 0.9956113496584238,
+            "d32_float": 0.9956113696098328,
+            "d32_24_8": 0.9956113696098328,
+            "focus_candidate": true
+          },
+          {
+            "triangle_local": 63,
+            "triplet_local": [
+              34,
+              23,
+              32
+            ],
+            "draw_order": 1,
+            "edge_unsnapped": [
+              2.4167101821307613,
+              9.890897197659509,
+              0.5023429131166139
+            ],
+            "edge_diff_24_8": [
+              2.422882080078125,
+              9.890625,
+              0.5013427734375
+            ],
+            "top_left": [
+              false,
+              true,
+              true
+            ],
+            "inside_float": true,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              0.18865882590262198,
+              0.7721261184859,
+              0.039215055611478124
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9956795112667077,
+            "depth_24_8": 0.9956795076436115,
+            "d32_float": 0.995679497718811,
+            "d32_24_8": 0.995679497718811,
+            "focus_candidate": false
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 2,
+        "material": "Body00",
+        "program": 1,
+        "index_count": 3366,
+        "index_accessor": 26,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "390b72cfd311f8a5f8819fe54b51113fce0357ecd224fad788f73fde6ca41073",
+        "hits": [
+          {
+            "triangle_local": 324,
+            "triplet_local": [
+              221,
+              103,
+              220
+            ],
+            "draw_order": 2,
+            "edge_unsnapped": [
+              1.7235296516223846,
+              14.258002844697653,
+              0.0025187380768123546
+            ],
+            "edge_diff_24_8": [
+              1.7223358154296875,
+              14.244705200195312,
+              -0.01239013671875
+            ],
+            "top_left": [
+              true,
+              false,
+              true
+            ],
+            "inside_float": true,
+            "inside_24_8": false,
+            "bary_unsnapped": [
+              0.10782808603074537,
+              0.8920143357658399,
+              0.00015757820341517434
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.995190973250544,
+            "depth_24_8": 0.9951910416956106,
+            "d32_float": 0.9951909780502319,
+            "d32_24_8": 0.9951910376548767,
+            "focus_candidate": true
+          },
+          {
+            "triangle_local": 327,
+            "triplet_local": [
+              221,
+              102,
+              103
+            ],
+            "draw_order": 2,
+            "edge_unsnapped": [
+              0.12799365355619496,
+              0.0025187380768110224,
+              1.0695242692390075
+            ],
+            "edge_diff_24_8": [
+              0.1355438232421875,
+              -0.01239013671875,
+              1.0684356689453125
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "inside_float": true,
+            "inside_24_8": false,
+            "bary_unsnapped": [
+              0.1066581194804397,
+              0.00209888427490271,
+              0.8912429962446587
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9951911289807415,
+            "depth_24_8": 0.9951902704551137,
+            "d32_float": 0.9951911568641663,
+            "d32_24_8": 0.9951902627944946,
+            "focus_candidate": false
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 3,
+        "material": "Body01",
+        "program": 2,
+        "index_count": 2808,
+        "index_accessor": 35,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "e39888f53924ec981f2bcf3b857115a3abeac7c8ffbfab8dcf528dd491022ce8",
+        "hits": []
+      },
+      {
+        "order": 4,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 4,
+        "material": "Body02",
+        "program": 3,
+        "index_count": 2856,
+        "index_accessor": 44,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "e6ad44b2d92198ee08a03cb6b9cbdc2ae9821453ed0953cd8a0a303d0915fd64",
+        "hits": []
+      },
+      {
+        "order": 5,
+        "node": 36,
+        "mesh": 0,
+        "primitive": 5,
+        "material": "BodyVco01",
+        "program": 6,
+        "index_count": 2088,
+        "index_accessor": 53,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0198614951,
+            2.51304533e-10,
+            9.18064735e-10,
+            9.17819987e-10
+          ],
+          [
+            0.0,
+            0.0273498818,
+            -0.00110374542,
+            -0.00110345113
+          ],
+          [
+            1.73634718e-09,
+            0.00287458836,
+            0.010501436,
+            0.0104986364
+          ],
+          [
+            -4.88491924e-06,
+            102.815788,
+            4127.09521,
+            4165.98975
+          ]
+        ],
+        "index_cpu_expanded_sha256": "20e98a053ccc99c5eea5b8e0e1b5fbbb6447dc21e76c2b93fc37cbf27dc85401",
+        "hits": []
+      }
+    ],
+    "source_data_sha256": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74",
+    "classification": "UNRESOLVED",
+    "model": "CPU reconstructed clip coordinates from logged constants and inferred rest pose; D3D 8-bit snapping spec, not hardware clip capture"
+  },
+  "011": {
+    "physical_xy": [
+      547.375,
+      437.125
+    ],
+    "sample": 0,
+    "pixel": [
+      547,
+      437
+    ],
+    "gpu": {
+      "x": 547,
+      "y": 437,
+      "sample": 0,
+      "rgba": [
+        157,
+        188,
+        100,
+        255
+      ],
+      "depth": 0.9949653744697571,
+      "offset": [
+        -0.125,
+        -0.375
+      ],
+      "baseline_rgba": [
+        157,
+        188,
+        100,
+        255
+      ],
+      "baseline_depth": 0.9949653744697571,
+      "neutral": true,
+      "side": {
+        "id": [
+          2531.0,
+          1.0,
+          0.0,
+          3.0
+        ],
+        "uv": [
+          0.9484810829162598,
+          0.8897377252578735,
+          0.5257594585418701,
+          0.8897377252578735
+        ],
+        "derivatives": [
+          -0.024325966835021973,
+          -0.006234526634216309,
+          0.048450469970703125,
+          0.01674354076385498
+        ],
+        "sample_before_manual_decode": [
+          0.338134765625,
+          0.5009765625,
+          0.127685546875,
+          1.0
+        ],
+        "sample_decoded": [
+          0.338134765625,
+          0.5009765625,
+          0.127685546875,
+          1.0
+        ],
+        "material_base": [
+          0.338134765625,
+          0.5009765625,
+          0.127685546875,
+          1.0
+        ],
+        "fragment_depth_lod_uv1": [
+          0.9949325323104858,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "draws": [
+      {
+        "order": 0,
+        "node": 23,
+        "mesh": 0,
+        "primitive": 0,
+        "material": "BodySpc",
+        "program": 1,
+        "index_count": 10116,
+        "index_accessor": 8,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0128739895,
+            -0.00186327484,
+            -0.00680690818,
+            -0.00680509349
+          ],
+          [
+            0.0,
+            0.0250710025,
+            -0.00101177767,
+            -0.00101150793
+          ],
+          [
+            -0.0128739895,
+            0.00186327484,
+            0.00680690818,
+            0.00680509349
+          ],
+          [
+            -125.513657,
+            -2113.83472,
+            4313.51807,
+            4352.36279
+          ]
+        ],
+        "index_cpu_expanded_sha256": "97f320f5aca5823b27752193381ed4db46eccd0cb7db9d3405cf4a2202b33504",
+        "hits": [
+          {
+            "triangle_local": 1900,
+            "triplet_local": [
+              1168,
+              1170,
+              1308
+            ],
+            "draw_order": 0,
+            "edge_unsnapped": [
+              6.600308102711835,
+              1.356086282306915,
+              4.892443980983212
+            ],
+            "edge_diff_24_8": [
+              6.590576171875,
+              1.354888916015625,
+              4.886383056640625
+            ],
+            "top_left": [
+              true,
+              false,
+              true
+            ],
+            "inside_float": true,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              0.5136890911614435,
+              0.10554154731178818,
+              0.3807693615267683
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9949938607677967,
+            "depth_24_8": 0.9949938622642717,
+            "d32_float": 0.9949938654899597,
+            "d32_24_8": 0.9949938654899597,
+            "focus_candidate": true
+          },
+          {
+            "triangle_local": 1902,
+            "triplet_local": [
+              1310,
+              1311,
+              1210
+            ],
+            "draw_order": 0,
+            "edge_unsnapped": [
+              0.35983301895541686,
+              -0.004095164776178883,
+              4.407758629354844
+            ],
+            "edge_diff_24_8": [
+              0.3560943603515625,
+              0.0009613037109375,
+              4.4117431640625
+            ],
+            "top_left": [
+              true,
+              false,
+              false
+            ],
+            "inside_float": false,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              0.07553968396937989,
+              -0.0008596972392725783,
+              0.9253200132698931
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9949653847809647,
+            "depth_24_8": 0.994965399355314,
+            "d32_float": 0.9949653744697571,
+            "d32_24_8": 0.9949653744697571,
+            "focus_candidate": false
+          },
+          {
+            "triangle_local": 1920,
+            "triplet_local": [
+              1307,
+              1306,
+              1326
+            ],
+            "draw_order": 0,
+            "edge_unsnapped": [
+              9.154722319855637,
+              4.285190349804894,
+              14.873793057675833
+            ],
+            "edge_diff_24_8": [
+              9.148193359375,
+              4.2711639404296875,
+              14.880050659179688
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "inside_float": true,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              0.3233318311639059,
+              0.1513468562212124,
+              0.5253213126148818
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.9951014721216436,
+            "depth_24_8": 0.995101516164502,
+            "d32_float": 0.9951014518737793,
+            "d32_24_8": 0.9951015114784241,
+            "focus_candidate": false
+          },
+          {
+            "triangle_local": 2531,
+            "triplet_local": [
+              1775,
+              1310,
+              1210
+            ],
+            "draw_order": 0,
+            "edge_unsnapped": [
+              -0.004095164776177995,
+              0.7540134851573588,
+              9.248486377143752
+            ],
+            "edge_diff_24_8": [
+              0.0009613037109375,
+              0.7481689453125,
+              9.266326904296875
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "inside_float": false,
+            "inside_24_8": true,
+            "bary_unsnapped": [
+              -0.00040958181830664836,
+              0.07541337923078992,
+              0.9249962025875171
+            ],
+            "reflected_clip_inside": true,
+            "depth_unsnapped": 0.994965452597314,
+            "depth_24_8": 0.9949653834626797,
+            "d32_float": 0.9949654340744019,
+            "d32_24_8": 0.9949653744697571,
+            "focus_candidate": true
+          }
+        ]
+      },
+      {
+        "order": 1,
+        "node": 23,
+        "mesh": 0,
+        "primitive": 1,
+        "material": "Eye",
+        "program": 2,
+        "index_count": 1038,
+        "index_accessor": 17,
+        "state": "mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "shader_matrix": [
+          [
+            -0.0128739895,
+            -0.00186327484,
+            -0.00680690818,
+            -0.00680509349
+          ],
+          [
+            0.0,
+            0.0250710025,
+            -0.00101177767,
+            -0.00101150793
+          ],
+          [
+            -0.0128739895,
+            0.00186327484,
+            0.00680690818,
+            0.00680509349
+          ],
+          [
+            -125.513657,
+            -2113.83472,
+            4313.51807,
+            4352.36279
+          ]
+        ],
+        "index_cpu_expanded_sha256": "c2a34a5dfc048a64397b13cb9155aecd564ec7d8239b7d7fcd947f0cbe38a8c8",
+        "hits": []
+      }
+    ],
+    "source_data_sha256": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+    "classification": "UNRESOLVED",
+    "model": "CPU reconstructed clip coordinates from logged constants and inferred rest pose; D3D 8-bit snapping spec, not hardware clip capture"
+  }
+}

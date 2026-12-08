@@ -1,0 +1,52 @@
+{
+  "available_before": {
+    "gpu_pct": 36,
+    "vram_MiB": 4051,
+    "free_ram_KiB": 2549828,
+    "related_processes": {
+      "Godot_GUI": 2,
+      "OpenCode": 2
+    },
+    "waited_without_interrupting": true
+  },
+  "guard": {
+    "min_RAM_KiB": 2406400,
+    "min_VRAM_MiB": 1400,
+    "max_GPU_pct_exclusive": 35,
+    "per_trial_in_A_B_results": true
+  },
+  "bridge_revision_at_start": "fa5519209191ad52d455e547324e97c54e161b2c",
+  "manifest_checks": {
+    "05": {
+      "manifest_sha": "50f51ec7ac6485ad34fedecd7fc80fc1094c238c3d6e82aa022eeb95f2c335c1",
+      "listed_files": 18
+    },
+    "06": {
+      "manifest_sha": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+      "listed_files": 27
+    }
+  },
+  "atlases_verified_sha256": {
+    "010": [
+      "49e45824465195bf4d17bf99737566b4aba3f6081959c6c9653b4d179c1f5abd"
+    ],
+    "011": [
+      "6bdddc9851a1a5137dcdc262da7380e2b01c4dcdd3ddd427b5fa2646a5d8da0c",
+      "84d2714fc08b7972c0a8cd52b0a80ed66d81a3be47199fed8f4f38f8d06606b7"
+    ]
+  },
+  "source_branch": "stadium-hd-audit-004",
+  "source_HEAD": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+  "source_tracked_changes": false,
+  "source_untracked_lines": 1,
+  "production_exe_sha256": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+  "color_contract": {
+    "format": 28,
+    "samples": 4,
+    "quality": 0,
+    "width": 900,
+    "height": 650,
+    "bind": 40
+  },
+  "utc_now": "2026-12-08T03:42:35.844022+00:00"
+}

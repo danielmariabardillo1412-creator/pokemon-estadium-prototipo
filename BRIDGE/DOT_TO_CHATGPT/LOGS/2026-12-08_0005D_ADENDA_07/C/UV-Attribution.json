@@ -1,0 +1,310 @@
+{
+  "status": "PASS",
+  "point": {
+    "dex": "011",
+    "yaw": 135,
+    "pixel": [
+      322,
+      290
+    ],
+    "sample": 1,
+    "physical_xy": [
+      322.875,
+      290.375
+    ],
+    "triangle_local_draw_id": 27,
+    "source_face": 3399
+  },
+  "class": "RASTER_SUBPIXEL_INTERPOLATION",
+  "gpu_measured": {
+    "raw": [
+      0.3554422855377197,
+      -0.792702317237854
+    ],
+    "effective": [
+      0.21088457107543945,
+      -0.792702317237854
+    ],
+    "replicas_reused": 3
+  },
+  "mapping": {
+    "original_node_mapping": {
+      "Location": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "Rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Scale": [
+        2.0,
+        1.0,
+        1.0
+      ]
+    },
+    "operation": "PINGPONG X with period 1",
+    "mapped_gpu_raw_matches_capture": [
+      0.21088457107543945,
+      -0.792702317237854
+    ]
+  },
+  "source_corner_uv_blender": [
+    [
+      0.3576732873916626,
+      1.8041280508041382
+    ],
+    [
+      0.324049711227417,
+      1.797116994857788
+    ],
+    [
+      0.3547804057598114,
+      1.784566044807434
+    ]
+  ],
+  "source_corner_uv_after_v_conversion": [
+    [
+      0.3576732873916626,
+      -0.8041280508041382
+    ],
+    [
+      0.324049711227417,
+      -0.7971169948577881
+    ],
+    [
+      0.3547804057598114,
+      -0.7845660448074341
+    ]
+  ],
+  "glb_corner_uv": [
+    [
+      0.3576732873916626,
+      -0.8041280508041382
+    ],
+    [
+      0.324049711227417,
+      -0.7971169948577881
+    ],
+    [
+      0.3547804057598114,
+      -0.7845660448074341
+    ]
+  ],
+  "corner_and_vertices_match_exact": true,
+  "corner_glb_triplet": [
+    28,
+    27,
+    29
+  ],
+  "source_loop_ids": [
+    10197,
+    10198,
+    10199
+  ],
+  "source_reference_barycentric_observed": {
+    "raw_glb_convention": [
+      0.3552263776089908,
+      -0.7926294928614452
+    ],
+    "effective_sampler_uv": [
+      0.21045275521798157,
+      -0.7926294928614452
+    ],
+    "raw_delta_vs_gpu": [
+      -0.00021590792872894227,
+      7.282437640876438e-05
+    ],
+    "effective_delta_vs_gpu": [
+      -0.00043181585745788453,
+      7.282437640876438e-05
+    ],
+    "perspective_weights": [
+      0.3978162705898285,
+      0.02285587228834629,
+      0.5793208479881287
+    ]
+  },
+  "source_reference_float64_same_ray": {
+    "raw_glb_convention": [
+      0.3552429501961649,
+      -0.7926398625552131
+    ],
+    "effective_sampler_uv": [
+      0.21048590039232984,
+      -0.7926398625552131
+    ],
+    "raw_delta_vs_gpu": [
+      -0.00019933534155480714,
+      6.245468264087783e-05
+    ],
+    "effective_delta_vs_gpu": [
+      -0.0003986706831096143,
+      6.245468264087783e-05
+    ],
+    "perspective_weights": [
+      0.39832840599133523,
+      0.0224457176539346,
+      0.5792258763547302
+    ]
+  },
+  "reconstructed_viewport_px": [
+    [
+      322.0513372405403,
+      287.81679149000536
+    ],
+    [
+      321.57953209575277,
+      287.0722789578731
+    ],
+    [
+      323.4899891534286,
+      292.25693190772796
+    ]
+  ],
+  "reconstructed_snapped_viewport_px": [
+    [
+      322.05078125,
+      287.81640625
+    ],
+    [
+      321.578125,
+      287.07421875
+    ],
+    [
+      323.48828125,
+      292.2578125
+    ]
+  ],
+  "models": {
+    "None": {
+      "raw_glb_convention": [
+        0.35524197871918806,
+        -0.7926395137566733
+      ],
+      "effective_sampler_uv": [
+        0.2104839574383761,
+        -0.7926395137566733
+      ],
+      "raw_delta_vs_gpu": [
+        -0.00020030681853167032,
+        6.280348118070656e-05
+      ],
+      "effective_delta_vs_gpu": [
+        -0.00040061363706334063,
+        6.280348118070656e-05
+      ],
+      "perspective_weights": [
+        0.3982924638262386,
+        0.022473946776666393,
+        0.579233589397095
+      ],
+      "linear_weights": [
+        0.3973921141122857,
+        0.022654384258652415,
+        0.5799535016290619
+      ]
+    },
+    "128": {
+      "raw_glb_convention": [
+        0.3549575184311951,
+        -0.792560180379434
+      ],
+      "effective_sampler_uv": [
+        0.2099150368623901,
+        -0.792560180379434
+      ],
+      "raw_delta_vs_gpu": [
+        -0.0004847671065246195,
+        0.00014213685842001667
+      ],
+      "effective_delta_vs_gpu": [
+        -0.0009695342130493501,
+        0.00014213685842001667
+      ],
+      "perspective_weights": [
+        0.3888672550025657,
+        0.03084324263620054,
+        0.5802895023612338
+      ],
+      "linear_weights": [
+        0.38795336787564616,
+        0.031088082901555698,
+        0.5809585492227981
+      ]
+    },
+    "256": {
+      "raw_glb_convention": [
+        0.3554423066776846,
+        -0.7927023958228883
+      ],
+      "effective_sampler_uv": [
+        0.21088461335536923,
+        -0.7927023958228883
+      ],
+      "raw_delta_vs_gpu": [
+        2.1139964889727025e-08,
+        -7.858503425772767e-08
+      ],
+      "effective_delta_vs_gpu": [
+        4.227992977945405e-08,
+        -7.858503425772767e-08
+      ],
+      "perspective_weights": [
+        0.40526811519820455,
+        0.0166117875409713,
+        0.5781200972608243
+      ],
+      "linear_weights": [
+        0.40437796532509573,
+        0.01674623468377257,
+        0.5788757999911317
+      ]
+    },
+    "512": {
+      "raw_glb_convention": [
+        0.3552690891120852,
+        -0.7926493052310757
+      ],
+      "effective_sampler_uv": [
+        0.2105381782241702,
+        -0.7926493052310757
+      ],
+      "raw_delta_vs_gpu": [
+        -0.0001731964256345142,
+        5.3012006778319076e-05
+      ],
+      "effective_delta_vs_gpu": [
+        -0.00034639285126925046,
+        5.3012006778319076e-05
+      ],
+      "perspective_weights": [
+        0.39929826425013076,
+        0.021686436709165247,
+        0.579015299040704
+      ],
+      "linear_weights": [
+        0.39839917376710576,
+        0.021860745330923356,
+        0.5797400809019709
+      ]
+    }
+  },
+  "derived_percent_of_effective_u_shift_due_to_snapping": 92.78397494519906,
+  "pinned_inputs_sha256": {
+    "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+    "blend": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+    "scene_log": "30dc8636add8548287e9a31a137311d313670fac13296418e27c6b18bf766cb0",
+    "verified_gpu06": "c00da5900e2ed43d351c90caa72d5a4a6b25de635646b7f27b952b995e0e6cc5",
+    "groups06": "a4a58d8855b6e9e5de3dd274b5ba7a36cb87d49107dd54d0a13aadcd27619ad6",
+    "blender_ray06": "2a51f83325fe63c9cebb246954b6123f0b45c50f99516b6e6e6a293d3f4449d0"
+  },
+  "limitations": [
+    "CPU reconstruction from same-draw bound matrix and printed stock fitting parameters; no new GPU or post-VS capture.",
+    "GPU barycentrics were not read directly. Only the UV at the specified sample was observed on the GPU.",
+    "This establishes the primary cause of the focal UV displacement, not a global recommendation."
+  ],
+  "spec": "https://microsoft.github.io/DirectX-Specs/d3d/archive/D3D11_3_FunctionalSpec.htm#RasterizationRules"
+}

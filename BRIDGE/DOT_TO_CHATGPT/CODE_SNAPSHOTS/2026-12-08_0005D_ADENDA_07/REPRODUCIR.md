@@ -1,0 +1,10 @@
+# Reproducción: 0005D Adenda 07
+
+Usar el equipo Windows DX11, NVIDIA GTX 1660 Ti y Blender 5.1.2, con los insumos locales ya fijados de 0003–0006. No sustituir los originales ni las dependencias con copias no verificadas. Copiar estos scripts a un directorio aislado llamado Stadium03C-0005D-Adenda07, hermano de los proyectos de auditoría previos, conservando A/, B/ y C/. Antes de lanzar cada GPU, confirmar procesos, carga, RAM libre ≥2.406.400 KiB, VRAM ≥1.400 MiB y carga <35 %. Encadenar las pruebas; nunca dos rondas GPU a la vez. No reiniciar procesos.
+
+1. Desde A: python coverage07.py y python run_layers07.py reconstruyen los candidatos usando el recibo, y enumeran los hits Blender de los dos rayos. Los logs brutos y A-Private-Coordinates.json son locales. El cálculo CPU inicial selecciona candidatos; no sustituye al stream output.
+2. Desde A, en serie: python build_geom07.py 010, python build_geom07.py 011 y python run_geom07.py. Solo se capturan los dos píxeles de A, cuatro muestras por píxel para la prueba de neutralidad, en tres réplicas. Las capturas privadas .private-so/.private-ib no se publican. Se registra únicamente la geometría proyectada de los candidatos, su triplete y las huellas de los buffers. No guardar cambios en el banco anterior.
+3. Desde B: consultar README_LIN_B.md; python predict_eye07.py, python build_eye07.py y python run_eye07.py. Este bloque necesita una ventana GPU propia.
+4. Desde C: python uv07.py. No crea capturas GPU ni recalcula toda la matriz previa.
+5. Desde la raíz de la nueva auditoría aislada: python attest07.py verifica los manifiestos y hashes del banco, originales, atlas y capturas, y calcula el resumen de A. Ante una guardia cerrada, preservar recibos existentes y aplazar, sin volver a correr las pruebas.
+6. Para verificar los bytes públicos: python verify07.py <checkout-del-puente> historical <commit-de-evidencia>. El modo remote también exige que ese commit sea el HEAD de main; después del commit de contexto debe usarse historical.
