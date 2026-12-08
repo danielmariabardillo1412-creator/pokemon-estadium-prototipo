@@ -1,0 +1,66 @@
+{
+  "integrity": {
+    "bridge": "05ca11b95af34f8f576a928700992c87c5aebe55",
+    "bridge_branch": "main",
+    "source_branch": "stadium-hd-audit-004",
+    "source_head": "1134f29ed80cef583707f9cbe367f70c0ddc32d5",
+    "source_status": [
+      "?? hd004/Audit004_CommonLighting/USUM/SmokeDx11/NativeDraw/ShaderBridge/"
+    ],
+    "hashes": {
+      "production_exe": "2c24e132a10a7a70395c6fd2412337938cdc4718d264b2b3c6992eb122c41e31",
+      "glb": "f115687a1ec01644430c46038bc6d21b22f274f06d6e9435a643fb9f806cc292",
+      "blender": "dcc95d781ec0ada089337f8e69bf7531ba1917be6ee3f7013f8764c44a2664b1",
+      "shader": "fe036d41c8e573c9033363a67f3aff4072ae8b85cdc15f3f96917329163b5f71",
+      "DLL_07": "ba5f99e05bf3ec564f76a0c753e432dee547a2307920f8197c8950e74467cd38",
+      "DLL_08": "8ac224a1e6a57fd25d409afbfb6830f8cbb9ef684116ecfe07373f20c486596e",
+      "audit_08_cpp": "cbc4cae5a18f221b45f1ff79ea7b873ea940f1b6ae8041de0ae8d920625bcb56",
+      "host": "a76084fb50a66fd903e3cca32676977f54d1300ef2c5cce0f35d0bc8ae3858b7",
+      "host_cpp": "1b81d276b5adcf6122afb7f38ebd76d0ae44c195f4fbe85d60e16825dafef916",
+      "IB": "97f320f5aca5823b27752193381ed4db46eccd0cb7db9d3405cf4a2202b33504",
+      "SO": "245795d98aa759907f274209a6fd092e4a2e4f536902bb5f2f218dcd4f63c298",
+      "pre_hlsl": "9e988147f2ca800fbf6680ff70cae17678f470bbeb86aa37b41de483ed7e1272",
+      "pre_hpp": "51653ba8c374074c1a9268307a9c2f9476732ea8c2b15600ae166f62ac947f80",
+      "observer": "5e0c5899db6b6f1c25123a73dcf8e86a261439e9619496cf860dd28c0d02017c",
+      "build": "7432f6ce9352791296c1f16165062fb9558177eacc1a10ad5336bd19f3f32d7b",
+      "manifests": {
+        "06": {
+          "sha256": "99de051a991b68055bb5d5f73c962a08ae63f3107f4000fc854db24c0876275a",
+          "files": 27
+        },
+        "07": {
+          "sha256": "e1ded945a9c65c78fee5c9da6304c242a12195fd076110b5349e44f523b6a032",
+          "files": 24
+        }
+      }
+    }
+  },
+  "resources": {
+    "timestamp_utc": "2026-12-08T04:07:47.054822+00:00",
+    "local_processes": [
+      "Godot_v4.7-stable_win64",
+      "opencode-cli",
+      "opencode-cli"
+    ],
+    "free_RAM_KiB": 2511760,
+    "gpu": "NVIDIA GeForce GTX 1660 Ti, 11, 3848"
+  },
+  "required": {
+    "RAM_KiB": 2406400,
+    "VRAM_MiB": 1400,
+    "GPU_pct_exclusive": 35
+  },
+  "initial": {
+    "free_RAM_KiB": 2098524,
+    "gpu_load_pct": 13,
+    "free_VRAM_MiB": 3888,
+    "gate": "BLOCKED_NO_LAUNCH"
+  },
+  "rejected_setup": {
+    "reason": "early_DSV_format_check",
+    "draws": 0,
+    "expected_by_mistake": 40,
+    "actual": 20,
+    "gpu_observations": 0
+  }
+}

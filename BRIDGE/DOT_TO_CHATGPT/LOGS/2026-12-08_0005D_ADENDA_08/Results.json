@@ -1,0 +1,1832 @@
+{
+  "classification": "DEPTH_TIE_CONFIRMED",
+  "replicas": [
+    {
+      "rep": 0,
+      "prelaunch": {
+        "timestamp_utc": "2026-12-08T04:07:47.676857+00:00",
+        "local_processes": [
+          "Godot_v4.7-stable_win64",
+          "opencode-cli",
+          "opencode-cli"
+        ],
+        "free_RAM_KiB": 2537352,
+        "gpu": "NVIDIA GeForce GTX 1660 Ti, 11, 3857"
+      },
+      "guard": [
+        2548088,
+        3857,
+        12
+      ],
+      "hashes": {
+        "scene": "c57b45e4afab3caa5b1ded6aa8f27218641f38eee68719b63064e368945885b1",
+        "gpu_pre": "7bdb621da9bcab5455428fef519dfd375eafd6f44701f7d2b2567c4ee872758d",
+        "gpu_replay": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "gpu07": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "IB": "97f320f5aca5823b27752193381ed4db46eccd0cb7db9d3405cf4a2202b33504",
+        "SO": "245795d98aa759907f274209a6fd092e4a2e4f536902bb5f2f218dcd4f63c298"
+      },
+      "draws": {
+        "original_states": [
+          "[qa-state]  node=23 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+          "[qa-state]  node=23 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+        ],
+        "pretest": [
+          "[qa08] pretest program=1 count=10116 format=28 bind=40 width=900 height=650 samples=4 quality=0 dsv=null replay_dsv_format=20 depth_state_preserved=4"
+        ],
+        "identity": [
+          "[qa07-draw] program=1 count=10116 first=0 base=0 instance=0 format=42 offset=0 topology=4 depthBias=0 slope=0 clamp=0 fill=3 cull=1 ccw=1 depthClip=1 scissor=1 msaa=1"
+        ],
+        "frame": [
+          "[qa-frame] label=2_0  dex=11 requested=135 applied=135 role=0 fraction=0  0.00967686623 0 0 0 0 0.00967686623 0 0 0 0 0.00967686623 0 0 107.093758 94.3436279 1 -0.707106829 -0.0739127919 0.703233182 0 0 0.994521976 0.104528464 0 -0.707106829 0.0739127919 -0.703233182 0 -0 -924.905457 -4297.21143 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+        ]
+      },
+      "mapping": {
+        "1902": {
+          "primitive_id": 1902,
+          "tri_order": 1902,
+          "triplet": [
+            1310,
+            1311,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 1902,
+            "triplet_local": [
+              1310,
+              1311,
+              1210
+            ],
+            "clip": [
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                895.1891479492188,
+                -1381.6181640625,
+                3891.733154296875,
+                3911.21435546875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                552.9948962050355,
+                439.80472879029867
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                552.99609375,
+                439.8046875
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              0.35961738326697557,
+              -0.0038162626405502387,
+              4.40770908806119
+            ],
+            "grid_edges": [
+              0.3560943603515625,
+              0.0009613037109375,
+              4.4117431640625
+            ],
+            "top_left": [
+              true,
+              false,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654340744019,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        },
+        "2531": {
+          "primitive_id": 2531,
+          "tri_order": 2531,
+          "triplet": [
+            1775,
+            1310,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 2531,
+            "triplet_local": [
+              1775,
+              1310,
+              1210
+            ],
+            "clip": [
+              [
+                913.2093505859375,
+                -1377.834228515625,
+                3803.013671875,
+                3822.5068359375
+              ],
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                557.5064677190785,
+                442.1472396223335
+              ],
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                557.5078125,
+                442.1484375
+              ],
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              -0.003816262640551571,
+              0.7536431316835897,
+              9.248556545152553
+            ],
+            "grid_edges": [
+              0.0009613037109375,
+              0.7481689453125,
+              9.266326904296875
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654936790466,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        }
+      },
+      "A1": [
+        {
+          "id": 1900,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949938654899597,
+          "pre_hex": "0x3f7eb7eb",
+          "expected_D32_hex": "0x3f7eb7eb"
+        },
+        {
+          "id": 1900,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949973821640015,
+          "pre_hex": "0x3f7eb826",
+          "expected_D32_hex": "0x3f7eb826"
+        },
+        {
+          "id": 1900,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949901700019836,
+          "pre_hex": "0x3f7eb7ad",
+          "expected_D32_hex": "0x3f7eb7ad"
+        },
+        {
+          "id": 1900,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949936866760254,
+          "pre_hex": "0x3f7eb7e8",
+          "expected_D32_hex": "0x3f7eb7e8"
+        },
+        {
+          "id": 1902,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 1902,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949703812599182,
+          "pre_hex": "0x3f7eb661",
+          "expected_D32_hex": "0x3f7eb661"
+        },
+        {
+          "id": 1902,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 1902,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 1920,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9951014518737793,
+          "pre_hex": "0x3f7ebef8",
+          "expected_D32_hex": "0x3f7ebef8"
+        },
+        {
+          "id": 1920,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9950970411300659,
+          "pre_hex": "0x3f7ebeae",
+          "expected_D32_hex": "0x3f7ebeae"
+        },
+        {
+          "id": 1920,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9951146245002747,
+          "pre_hex": "0x3f7ebfd5",
+          "expected_D32_hex": "0x3f7ebfd5"
+        },
+        {
+          "id": 2509,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 4,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9951189160346985,
+          "pre_hex": "0x3f7ec01d",
+          "expected_D32_hex": "0x3f7ec01d"
+        },
+        {
+          "id": 2529,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949460625648499,
+          "pre_hex": "0x3f7eb4c9",
+          "expected_D32_hex": "0x3f7eb4c9"
+        },
+        {
+          "id": 2529,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949430227279663,
+          "pre_hex": "0x3f7eb496",
+          "expected_D32_hex": "0x3f7eb496"
+        },
+        {
+          "id": 2531,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 2531,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949619174003601,
+          "pre_hex": "0x3f7eb5d3",
+          "expected_D32_hex": "0x3f7eb5d3"
+        },
+        {
+          "id": 2531,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 2531,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 3014,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949769973754883,
+          "pre_hex": "0x3f7eb6d0",
+          "expected_D32_hex": "0x3f7eb6d0"
+        },
+        {
+          "id": 3014,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949811100959778,
+          "pre_hex": "0x3f7eb715",
+          "expected_D32_hex": "0x3f7eb715"
+        }
+      ],
+      "A2": [
+        {
+          "sample": 0,
+          "identity": [
+            2531.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.375,
+            437.125
+          ],
+          "rgba": [
+            157,
+            188,
+            100,
+            255
+          ],
+          "D32": 0.9949653744697571,
+          "D32_hex": "0x3f7eb60d",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 0,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.375,
+              437.125
+            ],
+            "pre_float32": 0.9949653744697571,
+            "pre_hex": "0x3f7eb60d",
+            "expected_D32_hex": "0x3f7eb60d"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 1,
+          "identity": [
+            2531.0,
+            1.0,
+            1.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.875,
+            437.375
+          ],
+          "rgba": [
+            173,
+            205,
+            112,
+            255
+          ],
+          "D32": 0.9949619174003601,
+          "D32_hex": "0x3f7eb5d3",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 1,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.875,
+              437.375
+            ],
+            "pre_float32": 0.9949619174003601,
+            "pre_hex": "0x3f7eb5d3",
+            "expected_D32_hex": "0x3f7eb5d3"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 2,
+          "identity": [
+            2529.0,
+            1.0,
+            2.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.125,
+            437.625
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949460625648499,
+          "D32_hex": "0x3f7eb4c9",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 2,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.125,
+              437.625
+            ],
+            "pre_float32": 0.9949460625648499,
+            "pre_hex": "0x3f7eb4c9",
+            "expected_D32_hex": "0x3f7eb4c9"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 3,
+          "identity": [
+            2529.0,
+            1.0,
+            3.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.625,
+            437.875
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949430227279663,
+          "D32_hex": "0x3f7eb496",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 3,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.625,
+              437.875
+            ],
+            "pre_float32": 0.9949430227279663,
+            "pre_hex": "0x3f7eb496",
+            "expected_D32_hex": "0x3f7eb496"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        }
+      ]
+    },
+    {
+      "rep": 1,
+      "prelaunch": {
+        "timestamp_utc": "2026-12-08T04:07:49.822202+00:00",
+        "local_processes": [
+          "Godot_v4.7-stable_win64",
+          "opencode-cli",
+          "opencode-cli"
+        ],
+        "free_RAM_KiB": 2554940,
+        "gpu": "NVIDIA GeForce GTX 1660 Ti, 12, 3857"
+      },
+      "guard": [
+        2572688,
+        3857,
+        13
+      ],
+      "hashes": {
+        "scene": "bf9345d16ecc432b792f4e5d40f3baa630aa27cf38ddaf9bc699c94eca618e5e",
+        "gpu_pre": "7bdb621da9bcab5455428fef519dfd375eafd6f44701f7d2b2567c4ee872758d",
+        "gpu_replay": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "gpu07": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "IB": "97f320f5aca5823b27752193381ed4db46eccd0cb7db9d3405cf4a2202b33504",
+        "SO": "245795d98aa759907f274209a6fd092e4a2e4f536902bb5f2f218dcd4f63c298"
+      },
+      "draws": {
+        "original_states": [
+          "[qa-state]  node=23 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+          "[qa-state]  node=23 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+        ],
+        "pretest": [
+          "[qa08] pretest program=1 count=10116 format=28 bind=40 width=900 height=650 samples=4 quality=0 dsv=null replay_dsv_format=20 depth_state_preserved=4"
+        ],
+        "identity": [
+          "[qa07-draw] program=1 count=10116 first=0 base=0 instance=0 format=42 offset=0 topology=4 depthBias=0 slope=0 clamp=0 fill=3 cull=1 ccw=1 depthClip=1 scissor=1 msaa=1"
+        ],
+        "frame": [
+          "[qa-frame] label=2_0  dex=11 requested=135 applied=135 role=0 fraction=0  0.00967686623 0 0 0 0 0.00967686623 0 0 0 0 0.00967686623 0 0 107.093758 94.3436279 1 -0.707106829 -0.0739127919 0.703233182 0 0 0.994521976 0.104528464 0 -0.707106829 0.0739127919 -0.703233182 0 -0 -924.905457 -4297.21143 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+        ]
+      },
+      "mapping": {
+        "1902": {
+          "primitive_id": 1902,
+          "tri_order": 1902,
+          "triplet": [
+            1310,
+            1311,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 1902,
+            "triplet_local": [
+              1310,
+              1311,
+              1210
+            ],
+            "clip": [
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                895.1891479492188,
+                -1381.6181640625,
+                3891.733154296875,
+                3911.21435546875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                552.9948962050355,
+                439.80472879029867
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                552.99609375,
+                439.8046875
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              0.35961738326697557,
+              -0.0038162626405502387,
+              4.40770908806119
+            ],
+            "grid_edges": [
+              0.3560943603515625,
+              0.0009613037109375,
+              4.4117431640625
+            ],
+            "top_left": [
+              true,
+              false,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654340744019,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        },
+        "2531": {
+          "primitive_id": 2531,
+          "tri_order": 2531,
+          "triplet": [
+            1775,
+            1310,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 2531,
+            "triplet_local": [
+              1775,
+              1310,
+              1210
+            ],
+            "clip": [
+              [
+                913.2093505859375,
+                -1377.834228515625,
+                3803.013671875,
+                3822.5068359375
+              ],
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                557.5064677190785,
+                442.1472396223335
+              ],
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                557.5078125,
+                442.1484375
+              ],
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              -0.003816262640551571,
+              0.7536431316835897,
+              9.248556545152553
+            ],
+            "grid_edges": [
+              0.0009613037109375,
+              0.7481689453125,
+              9.266326904296875
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654936790466,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        }
+      },
+      "A1": [
+        {
+          "id": 1900,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949938654899597,
+          "pre_hex": "0x3f7eb7eb",
+          "expected_D32_hex": "0x3f7eb7eb"
+        },
+        {
+          "id": 1900,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949973821640015,
+          "pre_hex": "0x3f7eb826",
+          "expected_D32_hex": "0x3f7eb826"
+        },
+        {
+          "id": 1900,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949901700019836,
+          "pre_hex": "0x3f7eb7ad",
+          "expected_D32_hex": "0x3f7eb7ad"
+        },
+        {
+          "id": 1900,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949936866760254,
+          "pre_hex": "0x3f7eb7e8",
+          "expected_D32_hex": "0x3f7eb7e8"
+        },
+        {
+          "id": 1902,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 1902,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949703812599182,
+          "pre_hex": "0x3f7eb661",
+          "expected_D32_hex": "0x3f7eb661"
+        },
+        {
+          "id": 1902,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 1902,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 1920,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9951014518737793,
+          "pre_hex": "0x3f7ebef8",
+          "expected_D32_hex": "0x3f7ebef8"
+        },
+        {
+          "id": 1920,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9950970411300659,
+          "pre_hex": "0x3f7ebeae",
+          "expected_D32_hex": "0x3f7ebeae"
+        },
+        {
+          "id": 1920,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9951146245002747,
+          "pre_hex": "0x3f7ebfd5",
+          "expected_D32_hex": "0x3f7ebfd5"
+        },
+        {
+          "id": 2509,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 4,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9951189160346985,
+          "pre_hex": "0x3f7ec01d",
+          "expected_D32_hex": "0x3f7ec01d"
+        },
+        {
+          "id": 2529,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949460625648499,
+          "pre_hex": "0x3f7eb4c9",
+          "expected_D32_hex": "0x3f7eb4c9"
+        },
+        {
+          "id": 2529,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949430227279663,
+          "pre_hex": "0x3f7eb496",
+          "expected_D32_hex": "0x3f7eb496"
+        },
+        {
+          "id": 2531,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 2531,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949619174003601,
+          "pre_hex": "0x3f7eb5d3",
+          "expected_D32_hex": "0x3f7eb5d3"
+        },
+        {
+          "id": 2531,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 2531,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 3014,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949769973754883,
+          "pre_hex": "0x3f7eb6d0",
+          "expected_D32_hex": "0x3f7eb6d0"
+        },
+        {
+          "id": 3014,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949811100959778,
+          "pre_hex": "0x3f7eb715",
+          "expected_D32_hex": "0x3f7eb715"
+        }
+      ],
+      "A2": [
+        {
+          "sample": 0,
+          "identity": [
+            2531.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.375,
+            437.125
+          ],
+          "rgba": [
+            157,
+            188,
+            100,
+            255
+          ],
+          "D32": 0.9949653744697571,
+          "D32_hex": "0x3f7eb60d",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 0,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.375,
+              437.125
+            ],
+            "pre_float32": 0.9949653744697571,
+            "pre_hex": "0x3f7eb60d",
+            "expected_D32_hex": "0x3f7eb60d"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 1,
+          "identity": [
+            2531.0,
+            1.0,
+            1.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.875,
+            437.375
+          ],
+          "rgba": [
+            173,
+            205,
+            112,
+            255
+          ],
+          "D32": 0.9949619174003601,
+          "D32_hex": "0x3f7eb5d3",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 1,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.875,
+              437.375
+            ],
+            "pre_float32": 0.9949619174003601,
+            "pre_hex": "0x3f7eb5d3",
+            "expected_D32_hex": "0x3f7eb5d3"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 2,
+          "identity": [
+            2529.0,
+            1.0,
+            2.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.125,
+            437.625
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949460625648499,
+          "D32_hex": "0x3f7eb4c9",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 2,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.125,
+              437.625
+            ],
+            "pre_float32": 0.9949460625648499,
+            "pre_hex": "0x3f7eb4c9",
+            "expected_D32_hex": "0x3f7eb4c9"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 3,
+          "identity": [
+            2529.0,
+            1.0,
+            3.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.625,
+            437.875
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949430227279663,
+          "D32_hex": "0x3f7eb496",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 3,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.625,
+              437.875
+            ],
+            "pre_float32": 0.9949430227279663,
+            "pre_hex": "0x3f7eb496",
+            "expected_D32_hex": "0x3f7eb496"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        }
+      ]
+    },
+    {
+      "rep": 2,
+      "prelaunch": {
+        "timestamp_utc": "2026-12-08T04:07:52.016589+00:00",
+        "local_processes": [
+          "Godot_v4.7-stable_win64",
+          "opencode-cli",
+          "opencode-cli"
+        ],
+        "free_RAM_KiB": 2551848,
+        "gpu": "NVIDIA GeForce GTX 1660 Ti, 14, 3857"
+      },
+      "guard": [
+        2523592,
+        3857,
+        14
+      ],
+      "hashes": {
+        "scene": "430e363a6e9a7e50a10b3c259cd9dcb9384170baaad44c35e4b79dd7582f0f81",
+        "gpu_pre": "7bdb621da9bcab5455428fef519dfd375eafd6f44701f7d2b2567c4ee872758d",
+        "gpu_replay": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "gpu07": "a3915cf1785459419ea5a2066b719ae2bb0b8197ebebbac7f5016db42c2de953",
+        "IB": "97f320f5aca5823b27752193381ed4db46eccd0cb7db9d3405cf4a2202b33504",
+        "SO": "245795d98aa759907f274209a6fd092e4a2e4f536902bb5f2f218dcd4f63c298"
+      },
+      "draws": {
+        "original_states": [
+          "[qa-state]  node=23 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+          "[qa-state]  node=23 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 29,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+        ],
+        "pretest": [
+          "[qa08] pretest program=1 count=10116 format=28 bind=40 width=900 height=650 samples=4 quality=0 dsv=null replay_dsv_format=20 depth_state_preserved=4"
+        ],
+        "identity": [
+          "[qa07-draw] program=1 count=10116 first=0 base=0 instance=0 format=42 offset=0 topology=4 depthBias=0 slope=0 clamp=0 fill=3 cull=1 ccw=1 depthClip=1 scissor=1 msaa=1"
+        ],
+        "frame": [
+          "[qa-frame] label=2_0  dex=11 requested=135 applied=135 role=0 fraction=0  0.00967686623 0 0 0 0 0.00967686623 0 0 0 0 0.00967686623 0 0 107.093758 94.3436279 1 -0.707106829 -0.0739127919 0.703233182 0 0 0.994521976 0.104528464 0 -0.707106829 0.0739127919 -0.703233182 0 -0 -924.905457 -4297.21143 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+        ]
+      },
+      "mapping": {
+        "1902": {
+          "primitive_id": 1902,
+          "tri_order": 1902,
+          "triplet": [
+            1310,
+            1311,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 1902,
+            "triplet_local": [
+              1310,
+              1311,
+              1210
+            ],
+            "clip": [
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                895.1891479492188,
+                -1381.6181640625,
+                3891.733154296875,
+                3911.21435546875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                552.9948962050355,
+                439.80472879029867
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                552.99609375,
+                439.8046875
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              0.35961738326697557,
+              -0.0038162626405502387,
+              4.40770908806119
+            ],
+            "grid_edges": [
+              0.3560943603515625,
+              0.0009613037109375,
+              4.4117431640625
+            ],
+            "top_left": [
+              true,
+              false,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654340744019,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        },
+        "2531": {
+          "primitive_id": 2531,
+          "tri_order": 2531,
+          "triplet": [
+            1775,
+            1310,
+            1210
+          ],
+          "evidence07": {
+            "triangle_local": 2531,
+            "triplet_local": [
+              1775,
+              1310,
+              1210
+            ],
+            "clip": [
+              [
+                913.2093505859375,
+                -1377.834228515625,
+                3803.013671875,
+                3822.5068359375
+              ],
+              [
+                904.83447265625,
+                -1377.9488525390625,
+                3888.735107421875,
+                3908.216796875
+              ],
+              [
+                832.15478515625,
+                -1331.93017578125,
+                3848.03076171875,
+                3867.517578125
+              ]
+            ],
+            "viewport": [
+              [
+                557.5064677190785,
+                442.1472396223335
+              ],
+              [
+                554.1844743671561,
+                439.5876496496514
+              ],
+              [
+                546.824292522507,
+                436.92639681259527
+              ]
+            ],
+            "grid": [
+              [
+                557.5078125,
+                442.1484375
+              ],
+              [
+                554.18359375,
+                439.5859375
+              ],
+              [
+                546.82421875,
+                436.92578125
+              ]
+            ],
+            "unsnapped_edges": [
+              -0.003816262640551571,
+              0.7536431316835897,
+              9.248556545152553
+            ],
+            "grid_edges": [
+              0.0009613037109375,
+              0.7481689453125,
+              9.266326904296875
+            ],
+            "top_left": [
+              false,
+              true,
+              false
+            ],
+            "covers_unsnapped": false,
+            "covers_grid": true,
+            "d32_unsnapped": 0.9949654936790466,
+            "d32_grid": 0.9949654340744019,
+            "clip_pass": true
+          }
+        }
+      },
+      "A1": [
+        {
+          "id": 1900,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949938654899597,
+          "pre_hex": "0x3f7eb7eb",
+          "expected_D32_hex": "0x3f7eb7eb"
+        },
+        {
+          "id": 1900,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949973821640015,
+          "pre_hex": "0x3f7eb826",
+          "expected_D32_hex": "0x3f7eb826"
+        },
+        {
+          "id": 1900,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949901700019836,
+          "pre_hex": "0x3f7eb7ad",
+          "expected_D32_hex": "0x3f7eb7ad"
+        },
+        {
+          "id": 1900,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 15,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949936866760254,
+          "pre_hex": "0x3f7eb7e8",
+          "expected_D32_hex": "0x3f7eb7e8"
+        },
+        {
+          "id": 1902,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 1902,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949703812599182,
+          "pre_hex": "0x3f7eb661",
+          "expected_D32_hex": "0x3f7eb661"
+        },
+        {
+          "id": 1902,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 1902,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 1920,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9951014518737793,
+          "pre_hex": "0x3f7ebef8",
+          "expected_D32_hex": "0x3f7ebef8"
+        },
+        {
+          "id": 1920,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9950970411300659,
+          "pre_hex": "0x3f7ebeae",
+          "expected_D32_hex": "0x3f7ebeae"
+        },
+        {
+          "id": 1920,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 11,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9951146245002747,
+          "pre_hex": "0x3f7ebfd5",
+          "expected_D32_hex": "0x3f7ebfd5"
+        },
+        {
+          "id": 2509,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 4,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9951189160346985,
+          "pre_hex": "0x3f7ec01d",
+          "expected_D32_hex": "0x3f7ec01d"
+        },
+        {
+          "id": 2529,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949460625648499,
+          "pre_hex": "0x3f7eb4c9",
+          "expected_D32_hex": "0x3f7eb4c9"
+        },
+        {
+          "id": 2529,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949430227279663,
+          "pre_hex": "0x3f7eb496",
+          "expected_D32_hex": "0x3f7eb496"
+        },
+        {
+          "id": 2531,
+          "sample": 0,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.375,
+            437.125
+          ],
+          "pre_float32": 0.9949653744697571,
+          "pre_hex": "0x3f7eb60d",
+          "expected_D32_hex": "0x3f7eb60d"
+        },
+        {
+          "id": 2531,
+          "sample": 1,
+          "covered": true,
+          "coverage_mask": 3,
+          "xy": [
+            547.875,
+            437.375
+          ],
+          "pre_float32": 0.9949619174003601,
+          "pre_hex": "0x3f7eb5d3",
+          "expected_D32_hex": "0x3f7eb5d3"
+        },
+        {
+          "id": 2531,
+          "sample": 2,
+          "covered": false
+        },
+        {
+          "id": 2531,
+          "sample": 3,
+          "covered": false
+        },
+        {
+          "id": 3014,
+          "sample": 2,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.125,
+            437.625
+          ],
+          "pre_float32": 0.9949769973754883,
+          "pre_hex": "0x3f7eb6d0",
+          "expected_D32_hex": "0x3f7eb6d0"
+        },
+        {
+          "id": 3014,
+          "sample": 3,
+          "covered": true,
+          "coverage_mask": 12,
+          "xy": [
+            547.625,
+            437.875
+          ],
+          "pre_float32": 0.9949811100959778,
+          "pre_hex": "0x3f7eb715",
+          "expected_D32_hex": "0x3f7eb715"
+        }
+      ],
+      "A2": [
+        {
+          "sample": 0,
+          "identity": [
+            2531.0,
+            1.0,
+            0.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.375,
+            437.125
+          ],
+          "rgba": [
+            157,
+            188,
+            100,
+            255
+          ],
+          "D32": 0.9949653744697571,
+          "D32_hex": "0x3f7eb60d",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 0,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.375,
+              437.125
+            ],
+            "pre_float32": 0.9949653744697571,
+            "pre_hex": "0x3f7eb60d",
+            "expected_D32_hex": "0x3f7eb60d"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 1,
+          "identity": [
+            2531.0,
+            1.0,
+            1.0,
+            3.0
+          ],
+          "physical_xy": [
+            547.875,
+            437.375
+          ],
+          "rgba": [
+            173,
+            205,
+            112,
+            255
+          ],
+          "D32": 0.9949619174003601,
+          "D32_hex": "0x3f7eb5d3",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2531,
+            "sample": 1,
+            "covered": true,
+            "coverage_mask": 3,
+            "xy": [
+              547.875,
+              437.375
+            ],
+            "pre_float32": 0.9949619174003601,
+            "pre_hex": "0x3f7eb5d3",
+            "expected_D32_hex": "0x3f7eb5d3"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 2,
+          "identity": [
+            2529.0,
+            1.0,
+            2.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.125,
+            437.625
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949460625648499,
+          "D32_hex": "0x3f7eb4c9",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 2,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.125,
+              437.625
+            ],
+            "pre_float32": 0.9949460625648499,
+            "pre_hex": "0x3f7eb4c9",
+            "expected_D32_hex": "0x3f7eb4c9"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        },
+        {
+          "sample": 3,
+          "identity": [
+            2529.0,
+            1.0,
+            3.0,
+            12.0
+          ],
+          "physical_xy": [
+            547.625,
+            437.875
+          ],
+          "rgba": [
+            181,
+            215,
+            118,
+            255
+          ],
+          "D32": 0.9949430227279663,
+          "D32_hex": "0x3f7eb496",
+          "same_Ad07_RGBA8": true,
+          "same_Ad07_D32": true,
+          "same_Ad07_ID_and_coverage": true,
+          "same_Ad07_pattern": true,
+          "A1_winner_observation": {
+            "id": 2529,
+            "sample": 3,
+            "covered": true,
+            "coverage_mask": 12,
+            "xy": [
+              547.625,
+              437.875
+            ],
+            "pre_float32": 0.9949430227279663,
+            "pre_hex": "0x3f7eb496",
+            "expected_D32_hex": "0x3f7eb496"
+          },
+          "A1_winner_matches_D32": true,
+          "A1_winner_matches_XY": true,
+          "A1_winner_matches_coverage": true
+        }
+      ]
+    }
+  ]
+}
