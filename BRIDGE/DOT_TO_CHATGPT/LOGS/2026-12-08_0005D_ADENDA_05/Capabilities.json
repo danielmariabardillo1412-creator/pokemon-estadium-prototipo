@@ -1,0 +1,641 @@
+{
+  "nvidia": {
+    "device": [
+      [
+        1,
+        0,
+        45056
+      ]
+    ],
+    "ids": [
+      [
+        4318,
+        8578,
+        0,
+        82415,
+        0,
+        9007199255733668
+      ]
+    ],
+    "format": [
+      [
+        28,
+        0,
+        872346611
+      ],
+      [
+        19,
+        0,
+        1183920
+      ],
+      [
+        20,
+        0,
+        3346608
+      ],
+      [
+        21,
+        0,
+        80877488
+      ]
+    ],
+    "quality4": [
+      [
+        28,
+        0,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ],
+      [
+        20,
+        0,
+        1
+      ],
+      [
+        21,
+        0,
+        0
+      ]
+    ],
+    "quality1": [
+      [
+        28,
+        0,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ],
+      [
+        20,
+        0,
+        1
+      ],
+      [
+        21,
+        0,
+        1
+      ]
+    ],
+    "texture": [
+      [
+        1,
+        0,
+        32
+      ],
+      [
+        2,
+        0,
+        40
+      ],
+      [
+        3,
+        0,
+        64
+      ],
+      [
+        4,
+        0,
+        8
+      ],
+      [
+        5,
+        0,
+        8
+      ],
+      [
+        6,
+        0,
+        32
+      ]
+    ],
+    "rtv": [
+      [
+        1,
+        0,
+        28
+      ],
+      [
+        2,
+        0,
+        28
+      ],
+      [
+        6,
+        0,
+        28
+      ]
+    ],
+    "dsv": [
+      [
+        3,
+        0,
+        20
+      ]
+    ],
+    "srv": [
+      [
+        2,
+        0,
+        28
+      ],
+      [
+        4,
+        0,
+        28
+      ],
+      [
+        5,
+        0,
+        21
+      ]
+    ],
+    "desc": [
+      [
+        1,
+        900,
+        650,
+        28,
+        4,
+        0,
+        32,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        900,
+        650,
+        28,
+        4,
+        0,
+        40,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        900,
+        650,
+        19,
+        4,
+        0,
+        64,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        900,
+        650,
+        28,
+        4,
+        0,
+        8,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        900,
+        650,
+        19,
+        4,
+        0,
+        8,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        900,
+        650,
+        28,
+        1,
+        0,
+        32,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "debug_device": [
+      [
+        1,
+        0,
+        45056
+      ]
+    ],
+    "debug_queue": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "adapter": [
+      "NVIDIA GeForce GTX 1660 Ti"
+    ],
+    "debug_messages": [],
+    "full_mask": {
+      "28": {
+        "hr": "0x00000000",
+        "mask": "0x33FEF3F3",
+        "capabilities": {
+          "render_target": true,
+          "shader_sample": true,
+          "msaa_render_target": true,
+          "msaa_load": true,
+          "msaa_resolve": true,
+          "depth_stencil": false
+        }
+      },
+      "19": {
+        "hr": "0x00000000",
+        "mask": "0x001210B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": false,
+          "msaa_render_target": false,
+          "msaa_load": false,
+          "msaa_resolve": false,
+          "depth_stencil": false
+        }
+      },
+      "20": {
+        "hr": "0x00000000",
+        "mask": "0x003310B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": false,
+          "msaa_render_target": true,
+          "msaa_load": false,
+          "msaa_resolve": false,
+          "depth_stencil": true
+        }
+      },
+      "21": {
+        "hr": "0x00000000",
+        "mask": "0x04D217B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": true,
+          "msaa_render_target": false,
+          "msaa_load": true,
+          "msaa_resolve": false,
+          "depth_stencil": false
+        }
+      }
+    },
+    "pin": {
+      "host": "d2b012048934b30b2bac24752c859ed8a330f011a3a727dfc2ff1dc43a35cbcc",
+      "source": "11fc48a1c0eaf3c93bd3baa6aca88d6a270d41f323ed5429e77b47795aec5826",
+      "reader": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148",
+      "compiler": "1b394e557dcb88ea85899dcef56813f5efdd58a2048b20902e850503a537e879"
+    },
+    "log_sha": "878b688b31b1af3788083da7819e0fcc47bbe0faf3be80163386d79d09c851b5"
+  },
+  "warp": {
+    "device": [
+      [
+        5,
+        0,
+        45056
+      ]
+    ],
+    "ids": [
+      [
+        5140,
+        140,
+        0,
+        85862,
+        0,
+        2814751014983330
+      ]
+    ],
+    "format": [
+      [
+        28,
+        0,
+        67040243
+      ],
+      [
+        19,
+        0,
+        1183920
+      ],
+      [
+        20,
+        0,
+        3346608
+      ],
+      [
+        21,
+        0,
+        80877488
+      ]
+    ],
+    "quality4": [
+      [
+        28,
+        0,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ],
+      [
+        20,
+        0,
+        1
+      ],
+      [
+        21,
+        0,
+        0
+      ]
+    ],
+    "quality1": [
+      [
+        28,
+        0,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ],
+      [
+        20,
+        0,
+        1
+      ],
+      [
+        21,
+        0,
+        1
+      ]
+    ],
+    "texture": [
+      [
+        1,
+        0,
+        32
+      ],
+      [
+        2,
+        0,
+        40
+      ],
+      [
+        3,
+        0,
+        64
+      ],
+      [
+        4,
+        0,
+        8
+      ],
+      [
+        5,
+        0,
+        8
+      ],
+      [
+        6,
+        0,
+        32
+      ]
+    ],
+    "rtv": [
+      [
+        1,
+        0,
+        28
+      ],
+      [
+        2,
+        0,
+        28
+      ],
+      [
+        6,
+        0,
+        28
+      ]
+    ],
+    "dsv": [
+      [
+        3,
+        0,
+        20
+      ]
+    ],
+    "srv": [
+      [
+        2,
+        0,
+        28
+      ],
+      [
+        4,
+        0,
+        28
+      ],
+      [
+        5,
+        0,
+        21
+      ]
+    ],
+    "desc": [
+      [
+        1,
+        900,
+        650,
+        28,
+        4,
+        0,
+        32,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        900,
+        650,
+        28,
+        4,
+        0,
+        40,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        900,
+        650,
+        19,
+        4,
+        0,
+        64,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        900,
+        650,
+        28,
+        4,
+        0,
+        8,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        900,
+        650,
+        19,
+        4,
+        0,
+        8,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        900,
+        650,
+        28,
+        1,
+        0,
+        32,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "debug_device": [
+      [
+        5,
+        0,
+        45056
+      ]
+    ],
+    "debug_queue": [
+      [
+        5,
+        0,
+        0
+      ]
+    ],
+    "adapter": [
+      "Microsoft Basic Render Driver"
+    ],
+    "debug_messages": [],
+    "full_mask": {
+      "28": {
+        "hr": "0x00000000",
+        "mask": "0x03FEF3F3",
+        "capabilities": {
+          "render_target": true,
+          "shader_sample": true,
+          "msaa_render_target": true,
+          "msaa_load": true,
+          "msaa_resolve": true,
+          "depth_stencil": false
+        }
+      },
+      "19": {
+        "hr": "0x00000000",
+        "mask": "0x001210B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": false,
+          "msaa_render_target": false,
+          "msaa_load": false,
+          "msaa_resolve": false,
+          "depth_stencil": false
+        }
+      },
+      "20": {
+        "hr": "0x00000000",
+        "mask": "0x003310B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": false,
+          "msaa_render_target": true,
+          "msaa_load": false,
+          "msaa_resolve": false,
+          "depth_stencil": true
+        }
+      },
+      "21": {
+        "hr": "0x00000000",
+        "mask": "0x04D217B0",
+        "capabilities": {
+          "render_target": false,
+          "shader_sample": true,
+          "msaa_render_target": false,
+          "msaa_load": true,
+          "msaa_resolve": false,
+          "depth_stencil": false
+        }
+      }
+    },
+    "pin": {
+      "host": "d2b012048934b30b2bac24752c859ed8a330f011a3a727dfc2ff1dc43a35cbcc",
+      "source": "11fc48a1c0eaf3c93bd3baa6aca88d6a270d41f323ed5429e77b47795aec5826",
+      "reader": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148",
+      "compiler": "1b394e557dcb88ea85899dcef56813f5efdd58a2048b20902e850503a537e879"
+    },
+    "log_sha": "da7ee011ce2b3baf5add75701691470de800ef7570397b8a6fd11ce132735b8d"
+  },
+  "compatible": true
+}

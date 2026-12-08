@@ -1,0 +1,662 @@
+[
+  {
+    "species": "010",
+    "device": "nvidia",
+    "color_srv": true,
+    "rep": 0,
+    "frame_dump": false,
+    "mode": "E",
+    "label": "3_0",
+    "pixel": [
+      430,
+      396
+    ],
+    "guard": [
+      3426164,
+      4145,
+      8
+    ],
+    "states": {
+      "[qa-frame]": [
+        "[qa-frame] label=3_0  dex=10 requested=180 applied=180 role=0 fraction=0  0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 -1 9.13816933e-09 -8.69438708e-08 0 0 0.994521916 0.104528464 0 8.74227837e-08 0.104528464 -0.994521916 0 2.91038305e-11 -924.905273 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+      ],
+      "[qa-state]": [
+        "[qa-state]  node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+      ],
+      "[qa-bound]": [
+        "[qa-bound]  node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975"
+      ],
+      "[qa-draw]": [
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1"
+      ]
+    },
+    "samples": [
+      {
+        "rgba": [
+          92,
+          131,
+          69,
+          255
+        ],
+        "depth": 0.9951280951499939,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.3607843220233917,
+          0.5137255191802979,
+          0.2705882489681244,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951245188713074,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951321482658386,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951275587081909,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      }
+    ],
+    "resolve": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "lut": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "positions_match": true,
+    "commands": [
+      "[qa-target] format=28 support=872346611 quality=1 samples=4 width=900 height=650",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "scene": {
+        "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+        "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+        "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+        "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+        "dll_source_before": "c8d3bb0743c3ed960efb8f03ea44eb5e6f58c45c1f0c0b803f9416e06dcdd145",
+        "dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+        "dll": "2a23fccd16d600c50c87eb8008198c5496925596a262dc7d31fb7ee2edfc8405",
+        "programs": {
+          "Body00": 1,
+          "Body01": 2,
+          "Body02": 3,
+          "BodySpc": 4,
+          "BodyVco00": 5,
+          "BodyVco01": 6
+        },
+        "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+        "map_header": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28",
+        "glb": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74",
+        "blender": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+        "new_host": "d8bbc00c89bf7fb528150e76cc5341a6d2672f3cfb40952958529d76ac735551",
+        "new_source": "25e8f2f99202ae0831aab554b35974f15332b27cbc2b59eb80192db9256038c7",
+        "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+      },
+      "new": {
+        "host": "29e37fd8f78a2cf9044283af034415502bb693d5b40445b4070b6e82944f6d14",
+        "source": "30b8251a639e3ab3f54c0025c92eb1c8263668320817f303021dde18639363dc",
+        "reader": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148",
+        "compiler": "1b394e557dcb88ea85899dcef56813f5efdd58a2048b20902e850503a537e879"
+      }
+    },
+    "index_sha": "20e98a053ccc99c5eea5b8e0e1b5fbbb6447dc21e76c2b93fc37cbf27dc85401",
+    "focal_load_sha": "75e12b5819fd5ac062838597dc05cc2c09b7847ddae85511b37209fed581f906",
+    "frame_sha": null,
+    "resolved_sha": "54186d416c926945f34da6de36f2e4453e491f801c328f80c1797031e1785885"
+  },
+  {
+    "species": "010",
+    "device": "nvidia",
+    "color_srv": true,
+    "rep": 1,
+    "frame_dump": false,
+    "mode": "E",
+    "label": "3_0",
+    "pixel": [
+      430,
+      396
+    ],
+    "guard": [
+      3416440,
+      4208,
+      10
+    ],
+    "states": {
+      "[qa-frame]": [
+        "[qa-frame] label=3_0  dex=10 requested=180 applied=180 role=0 fraction=0  0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 -1 9.13816933e-09 -8.69438708e-08 0 0 0.994521916 0.104528464 0 8.74227837e-08 0.104528464 -0.994521916 0 2.91038305e-11 -924.905273 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+      ],
+      "[qa-state]": [
+        "[qa-state]  node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+      ],
+      "[qa-bound]": [
+        "[qa-bound]  node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975"
+      ],
+      "[qa-draw]": [
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1"
+      ]
+    },
+    "samples": [
+      {
+        "rgba": [
+          92,
+          131,
+          69,
+          255
+        ],
+        "depth": 0.9951280951499939,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.3607843220233917,
+          0.5137255191802979,
+          0.2705882489681244,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951245188713074,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951321482658386,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951275587081909,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      }
+    ],
+    "resolve": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "lut": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "positions_match": true,
+    "commands": [
+      "[qa-target] format=28 support=872346611 quality=1 samples=4 width=900 height=650",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "scene": {
+        "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+        "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+        "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+        "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+        "dll_source_before": "c8d3bb0743c3ed960efb8f03ea44eb5e6f58c45c1f0c0b803f9416e06dcdd145",
+        "dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+        "dll": "2a23fccd16d600c50c87eb8008198c5496925596a262dc7d31fb7ee2edfc8405",
+        "programs": {
+          "Body00": 1,
+          "Body01": 2,
+          "Body02": 3,
+          "BodySpc": 4,
+          "BodyVco00": 5,
+          "BodyVco01": 6
+        },
+        "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+        "map_header": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28",
+        "glb": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74",
+        "blender": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+        "new_host": "d8bbc00c89bf7fb528150e76cc5341a6d2672f3cfb40952958529d76ac735551",
+        "new_source": "25e8f2f99202ae0831aab554b35974f15332b27cbc2b59eb80192db9256038c7",
+        "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+      },
+      "new": {
+        "host": "29e37fd8f78a2cf9044283af034415502bb693d5b40445b4070b6e82944f6d14",
+        "source": "30b8251a639e3ab3f54c0025c92eb1c8263668320817f303021dde18639363dc",
+        "reader": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148",
+        "compiler": "1b394e557dcb88ea85899dcef56813f5efdd58a2048b20902e850503a537e879"
+      }
+    },
+    "index_sha": "20e98a053ccc99c5eea5b8e0e1b5fbbb6447dc21e76c2b93fc37cbf27dc85401",
+    "focal_load_sha": "75e12b5819fd5ac062838597dc05cc2c09b7847ddae85511b37209fed581f906",
+    "frame_sha": null,
+    "resolved_sha": "54186d416c926945f34da6de36f2e4453e491f801c328f80c1797031e1785885"
+  },
+  {
+    "species": "010",
+    "device": "nvidia",
+    "color_srv": true,
+    "rep": 2,
+    "frame_dump": false,
+    "mode": "E",
+    "label": "3_0",
+    "pixel": [
+      430,
+      396
+    ],
+    "guard": [
+      3412164,
+      4209,
+      9
+    ],
+    "states": {
+      "[qa-frame]": [
+        "[qa-frame] label=3_0  dex=10 requested=180 applied=180 role=0 fraction=0  0.0105564659 0 0 0 0 0.0105564659 0 0 0 0 0.0105564659 0 0 972.806091 -29.6991634 1 -1 9.13816933e-09 -8.69438708e-08 0 0 0.994521916 0.104528464 0 8.74227837e-08 0.104528464 -0.994521916 0 2.91038305e-11 -924.905273 -4297.21191 1 1.88145304 0 0 0 0 2.60508895 0 0 0 0 -1.00026667 -1 0 0 -40.0053329 0"
+      ],
+      "[qa-state]": [
+        "[qa-state]  node=36 mesh=0 primitive=0 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=1 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=2 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=3 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=4 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0",
+        "[qa-state]  node=36 mesh=0 primitive=5 mode=0 cutoff=0.5 depth=1,1,4 stencil=0 cull=1 ccw=1 clip=1 scissor_on=1 msaa=1 blend=0 a2c=0 alpha_blend=2,1,1 sample_mask=4294967295 encode=1 28,20,1,1 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0 0,0,0,0"
+      ],
+      "[qa-bound]": [
+        "[qa-bound]  node=36 mesh=0 primitive=0 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=1 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=2 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=3 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=4 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975",
+        "[qa-bound]  node=36 mesh=0 primitive=5 viewport=0,0,900,650,0,1 scissor=0,0,900,650 -0.0198614951 2.51304533e-10 9.18064735e-10 9.17819987e-10 0 0.0273498818 -0.00110374542 -0.00110345113 1.73634718e-09 0.00287458836 0.010501436 0.0104986364 -4.88491924e-06 102.815788 4127.09521 4165.98975"
+      ],
+      "[qa-draw]": [
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=0 material=0 program=5 count=1272 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=1 material=1 program=4 count=708 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=2 material=2 program=1 count=3366 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=3 material=3 program=2 count=2808 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=4 material=4 program=3 count=2856 indexed=1",
+        "[qa-draw] dex=10  node=36 mesh=0 primitive=5 material=5 program=6 count=2088 indexed=1"
+      ]
+    },
+    "samples": [
+      {
+        "rgba": [
+          92,
+          131,
+          69,
+          255
+        ],
+        "depth": 0.9951280951499939,
+        "offset": [
+          -0.125,
+          -0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.3607843220233917,
+          0.5137255191802979,
+          0.2705882489681244,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951245188713074,
+        "offset": [
+          0.375,
+          -0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951321482658386,
+        "offset": [
+          -0.375,
+          0.125
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      },
+      {
+        "rgba": [
+          79,
+          113,
+          59,
+          255
+        ],
+        "depth": 0.9951275587081909,
+        "offset": [
+          0.125,
+          0.375
+        ],
+        "coverage_proxy": 255,
+        "rgba_load_float": [
+          0.30980393290519714,
+          0.4431372582912445,
+          0.23137255012989044,
+          1.0
+        ]
+      }
+    ],
+    "resolve": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "lut": [
+      82,
+      117,
+      61,
+      255
+    ],
+    "positions_match": true,
+    "commands": [
+      "[qa-target] format=28 support=872346611 quality=1 samples=4 width=900 height=650",
+      "[desc] display resolve 900 650 28 1 0 32 0 0 0 1 1",
+      "[views] RTV 28 6 DSV 20 5 flags 0",
+      "[cmd] begin E after final draw",
+      "[desc] source rgba 900 650 28 4 0 40 0 0 0 1 1",
+      "[desc] source d32 900 650 19 4 0 64 0 0 0 1 1",
+      "[cmd] OM unbind",
+      "[hr] color-slot0 0",
+      "[desc] color-slot0 900 650 28 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x color-slot0",
+      "[hr] depth-slot0 0",
+      "[desc] depth-slot0 900 650 19 4 0 8 0 0 0 1 1",
+      "[cmd] CopyResource 4x depth-slot0",
+      "[hr] E/color MS SRV 0",
+      "[hr] E/depth MS SRV 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 0",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 1",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 2",
+      "[hr] E/Map 0",
+      "[hr] E/fixed sample CS 0",
+      "[hr] E/raw UAV buffer 0",
+      "[hr] E/raw UAV view 0",
+      "[hr] E/staging 0",
+      "[cmd] Dispatch E fixed index 3",
+      "[hr] E/Map 0",
+      "[cmd] ResolveSubresource source4x sub0 to target1x sub0"
+    ],
+    "pins": {
+      "scene": {
+        "host_source_before": "124d27cfa008ae48d996c2534ed3ca60e0f5113b97ef715ab1639bad68100d16",
+        "host_source": "5d1cee3892eded2669de2ead4c87419494a51149ffc497be189833a1acd2b7ee",
+        "host": "78cbec0cdd01670bf991970ce58264e859dfebf7ea04362ec4336ce06e3810ad",
+        "readback": "83bda29c7aabe6c749dd5081a37039d527d79dafbe27f56a34ad6b0ea73b203b",
+        "dll_source_before": "c8d3bb0743c3ed960efb8f03ea44eb5e6f58c45c1f0c0b803f9416e06dcdd145",
+        "dll_source": "b7dd195a88509c6c6595296ca02fb0ea5c9d7263682a927a4c102d025c5fde15",
+        "dll": "2a23fccd16d600c50c87eb8008198c5496925596a262dc7d31fb7ee2edfc8405",
+        "programs": {
+          "Body00": 1,
+          "Body01": 2,
+          "Body02": 3,
+          "BodySpc": 4,
+          "BodyVco00": 5,
+          "BodyVco01": 6
+        },
+        "shader": "c4c37859f7f56e1d367a57eb7892fd56dbf5ca8ecf055bd66cacf51ba2c63eca",
+        "map_header": "5919281efe2bef9b964a17507bd32c595f3ea12a248e2f1bb20b8e35c208de28",
+        "glb": "c5752ce92b743b65f8d3e506953a24b40f9fb36f3d4dccb793ba71b089f63b74",
+        "blender": "f6d4da131d92f7bea669b59c4e2f1a325b6a587d32f3262f2ef5989479bae312",
+        "new_host": "d8bbc00c89bf7fb528150e76cc5341a6d2672f3cfb40952958529d76ac735551",
+        "new_source": "25e8f2f99202ae0831aab554b35974f15332b27cbc2b59eb80192db9256038c7",
+        "new_header": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148"
+      },
+      "new": {
+        "host": "29e37fd8f78a2cf9044283af034415502bb693d5b40445b4070b6e82944f6d14",
+        "source": "30b8251a639e3ab3f54c0025c92eb1c8263668320817f303021dde18639363dc",
+        "reader": "2ab927e4296de9600ca4c6b77b671acafd5f25693458705e8d49b29d91db9148",
+        "compiler": "1b394e557dcb88ea85899dcef56813f5efdd58a2048b20902e850503a537e879"
+      }
+    },
+    "index_sha": "20e98a053ccc99c5eea5b8e0e1b5fbbb6447dc21e76c2b93fc37cbf27dc85401",
+    "focal_load_sha": "75e12b5819fd5ac062838597dc05cc2c09b7847ddae85511b37209fed581f906",
+    "frame_sha": null,
+    "resolved_sha": "54186d416c926945f34da6de36f2e4453e491f801c328f80c1797031e1785885"
+  }
+]

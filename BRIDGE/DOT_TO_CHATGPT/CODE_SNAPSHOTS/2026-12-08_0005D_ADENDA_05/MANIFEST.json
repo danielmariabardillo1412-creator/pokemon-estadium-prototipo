@@ -1,0 +1,77 @@
+{
+  "scope": "Adenda 05 y vistas afectadas 010/011",
+  "files": {
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Capabilities.json": {
+      "sha256": "92afdc0db0ec99d235a58fd1c5102a54a1fb95fea066db4dec0c1e523b90e7d2",
+      "bytes": 9787
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Adapter-Comparison.json": {
+      "sha256": "416f0e99b474b24905f792d8a4dea52b1085c31953ce352e632daf3ea6a08939",
+      "bytes": 15273
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Warp-Results.json": {
+      "sha256": "ac89fdf1f8f86812f82f4b2a223e21ae2d789d1163bda3be2fc706bd364d2dbf",
+      "bytes": 107013
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Views-Metrics.json": {
+      "sha256": "95dd3a13ce180e2deba7501235c4be7576fa9d6853f9fa68f01788c7a2063a57",
+      "bytes": 21653
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Views-Receipts.json": {
+      "sha256": "9921ff901187d94033e9677d9f9ff4b3c94a39211e64b9f18403aa77d68de9b0",
+      "bytes": 45567
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Nvidia-Fixed-010.json": {
+      "sha256": "789974be32a64d2e973549edad09bb518dc5b6207bdef665b6a4f6a83f03f48c",
+      "bytes": 30892
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Environment.json": {
+      "sha256": "ff2784b51adcb1ebde3ee2ef1e692d3fa81ce9f6920a33ed5c50d3141d88f1af",
+      "bytes": 1327
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Caps-nvidia.log": {
+      "sha256": "878b688b31b1af3788083da7819e0fcc47bbe0faf3be80163386d79d09c851b5",
+      "bytes": 1159
+    },
+    "BRIDGE/DOT_TO_CHATGPT/LOGS/2026-12-08_0005D_ADENDA_05/Caps-warp.log": {
+      "sha256": "da7ee011ce2b3baf5add75701691470de800ef7570397b8a6fd11ce132735b8d",
+      "bytes": 1160
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/capabilities05.cpp": {
+      "sha256": "2ce1f0550446705172f83c421a8cdaea3986b25e1ec0a972443778f3aeb414b4",
+      "bytes": 3848
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/build05.py": {
+      "sha256": "73732084aeab5d9661acb472a39ac78f27a4e22a9b6faaaf5e343a285ea8831a",
+      "bytes": 1982
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/run05.py": {
+      "sha256": "f93081b6bb242979a80b5d5363440ce512e2fbb0edfcd7c243c4db8643ef63f0",
+      "bytes": 7286
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/nvidia_fixed05.py": {
+      "sha256": "43c0933afec993662fb7a4b3220fc5c160e3e023d609569f1bfa9749af666c9c",
+      "bytes": 145
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/compare_adapters05.py": {
+      "sha256": "b10c327ffa452e99c60456b12df7b8d69052ae25c3b58d3c4c52d8688b119aa8",
+      "bytes": 1854
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/views_metrics05.py": {
+      "sha256": "4abfaa60ec79277f24d0e7c5eed489ffbfa73c830d885f6077ff05f2285f3748",
+      "bytes": 4452
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/report05.py": {
+      "sha256": "05a371a8cb13ee6912f0bb45071e725a617fa2eb3156557faa57d62236a37a1e",
+      "bytes": 6265
+    },
+    "BRIDGE/DOT_TO_CHATGPT/CODE_SNAPSHOTS/2026-12-08_0005D_ADENDA_05/verify05.py": {
+      "sha256": "8ca78b65c9f5eff53c630e940c69c677e8e3f6f91cabc2a89b737c895ab43edf",
+      "bytes": 1382
+    },
+    "BRIDGE/DOT_TO_CHATGPT/REPORTS/2026-12-08_0005D_ADENDA_05_CAPACIDADES_Y_WARP.md": {
+      "sha256": "ab05d832cd4e2a81bef3822dbe0769b5d8c92a96b6b662862d7c8b175000f45f",
+      "bytes": 5604
+    }
+  }
+}

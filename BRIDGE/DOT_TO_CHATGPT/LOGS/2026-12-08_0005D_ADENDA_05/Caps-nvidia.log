@@ -1,0 +1,56 @@
+device 1 0 45056
+adapter NVIDIA GeForce GTX 1660 Ti
+ids 4318 8578 0 82415 0 9007199255733668
+format 28 0 872346611
+quality1 28 0 1
+quality4 28 0 1
+format 19 0 1183920
+quality1 19 0 1
+quality4 19 0 1
+format 20 0 3346608
+quality1 20 0 1
+quality4 20 0 1
+format 21 0 80877488
+quality1 21 0 1
+quality4 21 0 0
+texture 1 0 32
+desc 1 900 650 28 4 0 32 1 1 0 0 0
+rtv 1 0 28
+texture 2 0 40
+desc 2 900 650 28 4 0 40 1 1 0 0 0
+rtv 2 0 28
+srv 2 0 28
+texture 3 0 64
+desc 3 900 650 19 4 0 64 1 1 0 0 0
+dsv 3 0 20
+texture 4 0 8
+desc 4 900 650 28 4 0 8 1 1 0 0 0
+srv 4 0 28
+texture 5 0 8
+desc 5 900 650 19 4 0 8 1 1 0 0 0
+srv 5 0 21
+texture 6 0 32
+desc 6 900 650 28 1 0 32 1 1 0 0 0
+rtv 6 0 28
+debug_device 1 0 45056
+debug_queue 1 0 0
+debug_begin
+texture 1 0 32
+desc 1 900 650 28 4 0 32 1 1 0 0 0
+rtv 1 0 28
+texture 2 0 40
+desc 2 900 650 28 4 0 40 1 1 0 0 0
+rtv 2 0 28
+srv 2 0 28
+texture 3 0 64
+desc 3 900 650 19 4 0 64 1 1 0 0 0
+dsv 3 0 20
+texture 4 0 8
+desc 4 900 650 28 4 0 8 1 1 0 0 0
+srv 4 0 28
+texture 5 0 8
+desc 5 900 650 19 4 0 8 1 1 0 0 0
+srv 5 0 21
+texture 6 0 32
+desc 6 900 650 28 1 0 32 1 1 0 0 0
+rtv 6 0 28
